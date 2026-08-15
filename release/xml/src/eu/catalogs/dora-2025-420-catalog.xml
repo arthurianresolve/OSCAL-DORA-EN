@@ -1,0 +1,1083 @@
+<?xml version='1.0' encoding='utf-8'?>
+<catalog xmlns="http://csrc.nist.gov/ns/oscal/1.0" uuid="61e6e06e-cbcd-5108-8ea5-e3d452934f43">
+  <metadata>
+    <title>Commission Delegated Regulation (EU) 2025/420 specifying criteria for joint examination teams</title>
+    <published>2025-03-06T00:00:00Z</published>
+    <last-modified>2026-08-15T00:00:00Z</last-modified>
+    <version>2026.08.15-eu-2025-420</version>
+    <oscal-version>1.2.3</oscal-version>
+    <prop name="instrument-id" value="eu-2025-420" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <prop name="instrument-level" value="2" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <prop name="instrument-kind" value="delegated-regulation" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <prop name="instrument-legal-effect" value="binding-directly-applicable" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <prop name="normative-effect" value="Binding regulatory technical standards for Lead Overseers, ESAs, competent authorities and joint examination teams." ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <prop name="status" value="in-force" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <prop name="language" value="en" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <prop name="corpus-as-of" value="2026-08-15" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <prop name="source-sha256" value="81516fa9bad27090777f2ae880e7291df61762b1964c08619e63541ad74c1694" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <prop name="source-checksum-scope" value="normalized-extracted-source-units" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <prop name="coverage-status" value="complete-operative-text" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <prop name="release-readiness" value="blocked-pending-review" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <prop name="pending-review-count" value="46" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <prop name="effective-from" value="2025-03-26" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <link href="https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng" rel="canonical" />
+    <remarks>
+      <p>This catalog is a compliance-engineering source representation. OSCAL validity does not establish DORA compliance, legal applicability, certification, or supervisory acceptance.</p>
+    </remarks>
+  </metadata>
+  <group id="dora-2025-420-operative-provisions" class="legal-structure">
+    <title>Operative provisions and source statements</title>
+    <prop name="instrument-id" value="eu-2025-420" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <control id="dora-2025-420-art-001-par-001" class="legal-authority-duty">
+      <title>Article 1 — Tasks of the members of the joint examination team — paragraph 1</title>
+      <prop name="label" value="Art. 1(1)" />
+      <prop name="legal-effect" value="authority-duty" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="instrument-id" value="eu-2025-420" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="article" value="001" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="paragraph" value="001" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-unit-id" value="2025-420-art-001-par-001" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-status" value="in-force" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-decision" value="include" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-status" value="pending-review" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-proposal-source" value="machine-proposed" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method" value="deterministic-modality-actor-applicability-classifier" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method-version" value="1.0.0" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="joint-examination-team" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="applicability-rule-id" value="critical-ict-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="effective-from" value="2025-03-26" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <link href="https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_1-001" rel="source" />
+      <part id="dora-2025-420-art-001-par-001-smt" name="statement">
+        <p>1. The members of the joint examination team shall perform their tasks under the coordination of the Lead Overseer coordinator. Those tasks shall include the ongoing support of the activities carried out by the Lead Overseer and the execution of specific tasks. Those tasks shall be:</p>
+      </part>
+    </control>
+    <control id="dora-2025-420-art-001-par-001-pt-a" class="legal-authority-duty">
+      <title>Article 1 — Tasks of the members of the joint examination team — point a</title>
+      <prop name="label" value="Art. 1(1)(a)" />
+      <prop name="legal-effect" value="authority-duty" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="instrument-id" value="eu-2025-420" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="article" value="001" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="paragraph" value="001" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="point" value="a" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-unit-id" value="2025-420-art-001-par-001-pt-a" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-status" value="in-force" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-decision" value="include" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-status" value="pending-review" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-proposal-source" value="machine-proposed" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method" value="deterministic-modality-actor-applicability-classifier" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method-version" value="1.0.0" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="lead-overseer" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="applicability-rule-id" value="critical-ict-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="effective-from" value="2025-03-26" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <link href="https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_1-001-a" rel="source" />
+      <part id="dora-2025-420-art-001-par-001-pt-a-smt" name="statement">
+        <p>assist the Lead Overseer in the preparation and drafting of the individual annual oversight plan referred to in Article 33(4) of Regulation (EU) 2022/2554;</p>
+      </part>
+    </control>
+    <control id="dora-2025-420-art-001-par-001-pt-b" class="legal-authority-duty">
+      <title>Article 1 — Tasks of the members of the joint examination team — point b</title>
+      <prop name="label" value="Art. 1(1)(b)" />
+      <prop name="legal-effect" value="authority-duty" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="instrument-id" value="eu-2025-420" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="article" value="001" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="paragraph" value="001" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="point" value="b" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-unit-id" value="2025-420-art-001-par-001-pt-b" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-status" value="in-force" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-decision" value="include" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-status" value="pending-review" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-proposal-source" value="machine-proposed" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method" value="deterministic-modality-actor-applicability-classifier" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method-version" value="1.0.0" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="lead-overseer" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="applicability-rule-id" value="critical-ict-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="effective-from" value="2025-03-26" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <link href="https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_1-001-b" rel="source" />
+      <part id="dora-2025-420-art-001-par-001-pt-b-smt" name="statement">
+        <p>assist the Lead Overseer in performing the assessment referred to in Article 33(2) of Regulation (EU) 2022/2554;</p>
+      </part>
+    </control>
+    <control id="dora-2025-420-art-001-par-001-pt-c" class="legal-authority-duty">
+      <title>Article 1 — Tasks of the members of the joint examination team — point c</title>
+      <prop name="label" value="Art. 1(1)(c)" />
+      <prop name="legal-effect" value="authority-duty" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="instrument-id" value="eu-2025-420" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="article" value="001" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="paragraph" value="001" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="point" value="c" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-unit-id" value="2025-420-art-001-par-001-pt-c" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-status" value="in-force" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-decision" value="include" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-status" value="pending-review" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-proposal-source" value="machine-proposed" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method" value="deterministic-modality-actor-applicability-classifier" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method-version" value="1.0.0" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="lead-overseer" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="ict-third-party-service-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="critical-ict-third-party-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="applicability-rule-id" value="critical-ict-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="effective-from" value="2025-03-26" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <link href="https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_1-001-c" rel="source" />
+      <part id="dora-2025-420-art-001-par-001-pt-c-smt" name="statement">
+        <p>assess the information obtained by the Lead Overseer from the critical ICT third-party service provider under Article 37 of Regulation (EU) 2022/2554 and Chapter II of Commission Delegated Regulation (EU) 2025/295 (7);</p>
+      </part>
+    </control>
+    <control id="dora-2025-420-art-001-par-001-pt-d" class="legal-authority-duty">
+      <title>Article 1 — Tasks of the members of the joint examination team — point d</title>
+      <prop name="label" value="Art. 1(1)(d)" />
+      <prop name="legal-effect" value="authority-duty" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="instrument-id" value="eu-2025-420" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="article" value="001" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="paragraph" value="001" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="point" value="d" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-unit-id" value="2025-420-art-001-par-001-pt-d" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-status" value="in-force" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-decision" value="include" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-status" value="pending-review" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-proposal-source" value="machine-proposed" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method" value="deterministic-modality-actor-applicability-classifier" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method-version" value="1.0.0" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="ict-third-party-service-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="critical-ict-third-party-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="applicability-rule-id" value="critical-ict-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="effective-from" value="2025-03-26" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <link href="https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_1-001-d" rel="source" />
+      <part id="dora-2025-420-art-001-par-001-pt-d-smt" name="statement">
+        <p>conduct general investigations on the critical ICT third-party service providers referred to in Article 38 of Regulation (EU) 2022/2554;</p>
+      </part>
+    </control>
+    <control id="dora-2025-420-art-001-par-001-pt-e" class="legal-authority-duty">
+      <title>Article 1 — Tasks of the members of the joint examination team — point e</title>
+      <prop name="label" value="Art. 1(1)(e)" />
+      <prop name="legal-effect" value="authority-duty" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="instrument-id" value="eu-2025-420" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="article" value="001" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="paragraph" value="001" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="point" value="e" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-unit-id" value="2025-420-art-001-par-001-pt-e" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-status" value="in-force" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-decision" value="include" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-status" value="pending-review" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-proposal-source" value="machine-proposed" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method" value="deterministic-modality-actor-applicability-classifier" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method-version" value="1.0.0" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="joint-examination-team" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="applicability-rule-id" value="critical-ict-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="effective-from" value="2025-03-26" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <link href="https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_1-001-e" rel="source" />
+      <part id="dora-2025-420-art-001-par-001-pt-e-smt" name="statement">
+        <p>conduct the inspections referred to in Article 39(1) of Regulation (EU) 2022/2554;</p>
+      </part>
+    </control>
+    <control id="dora-2025-420-art-001-par-001-pt-f" class="legal-authority-duty">
+      <title>Article 1 — Tasks of the members of the joint examination team — point f</title>
+      <prop name="label" value="Art. 1(1)(f)" />
+      <prop name="legal-effect" value="authority-duty" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="instrument-id" value="eu-2025-420" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="article" value="001" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="paragraph" value="001" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="point" value="f" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-unit-id" value="2025-420-art-001-par-001-pt-f" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-status" value="in-force" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-decision" value="include" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-status" value="pending-review" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-proposal-source" value="machine-proposed" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method" value="deterministic-modality-actor-applicability-classifier" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method-version" value="1.0.0" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="joint-examination-team" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="applicability-rule-id" value="critical-ict-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="effective-from" value="2025-03-26" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <link href="https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_1-001-f" rel="source" />
+      <part id="dora-2025-420-art-001-par-001-pt-f-smt" name="statement">
+        <p>draft the recommendations referred to in Article 35(1), point (d), of Regulation (EU) 2022/2554;</p>
+      </part>
+    </control>
+    <control id="dora-2025-420-art-001-par-001-pt-g" class="legal-authority-duty">
+      <title>Article 1 — Tasks of the members of the joint examination team — point g</title>
+      <prop name="label" value="Art. 1(1)(g)" />
+      <prop name="legal-effect" value="authority-duty" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="instrument-id" value="eu-2025-420" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="article" value="001" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="paragraph" value="001" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="point" value="g" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-unit-id" value="2025-420-art-001-par-001-pt-g" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-status" value="in-force" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-decision" value="include" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-status" value="pending-review" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-proposal-source" value="machine-proposed" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method" value="deterministic-modality-actor-applicability-classifier" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method-version" value="1.0.0" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="joint-examination-team" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="applicability-rule-id" value="critical-ict-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="effective-from" value="2025-03-26" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <link href="https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_1-001-g" rel="source" />
+      <part id="dora-2025-420-art-001-par-001-pt-g-smt" name="statement">
+        <p>assess the remediation plan and the progress reports referred to in Article 4 of Delegated Regulation (EU) 2025/295;</p>
+      </part>
+    </control>
+    <control id="dora-2025-420-art-001-par-001-pt-h" class="legal-authority-duty">
+      <title>Article 1 — Tasks of the members of the joint examination team — point h</title>
+      <prop name="label" value="Art. 1(1)(h)" />
+      <prop name="legal-effect" value="authority-duty" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="instrument-id" value="eu-2025-420" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="article" value="001" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="paragraph" value="001" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="point" value="h" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-unit-id" value="2025-420-art-001-par-001-pt-h" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-status" value="in-force" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-decision" value="include" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-status" value="pending-review" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-proposal-source" value="machine-proposed" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method" value="deterministic-modality-actor-applicability-classifier" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method-version" value="1.0.0" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="joint-examination-team" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="applicability-rule-id" value="critical-ict-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="effective-from" value="2025-03-26" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <link href="https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_1-001-h" rel="source" />
+      <part id="dora-2025-420-art-001-par-001-pt-h-smt" name="statement">
+        <p>prepare and draft the requests and decisions referred to in Article 35(6), Article 37(1), Article 38(4), and Article 39(6) of Regulation (EU) 2022/2554;</p>
+      </part>
+    </control>
+    <control id="dora-2025-420-art-001-par-001-pt-i" class="legal-authority-duty">
+      <title>Article 1 — Tasks of the members of the joint examination team — point i</title>
+      <prop name="label" value="Art. 1(1)(i)" />
+      <prop name="legal-effect" value="authority-duty" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="instrument-id" value="eu-2025-420" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="article" value="001" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="paragraph" value="001" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="point" value="i" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-unit-id" value="2025-420-art-001-par-001-pt-i" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-status" value="in-force" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-decision" value="include" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-status" value="pending-review" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-proposal-source" value="machine-proposed" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method" value="deterministic-modality-actor-applicability-classifier" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method-version" value="1.0.0" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="lead-overseer" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="applicability-rule-id" value="critical-ict-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="effective-from" value="2025-03-26" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <link href="https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_1-001-i" rel="source" />
+      <part id="dora-2025-420-art-001-par-001-pt-i-smt" name="statement">
+        <p>assist the Lead Overseer in its contribution to horizontal oversight activities, including in the development of the comprehensive benchmarks referred to in Article 32(3) of Regulation (EU) 2022/2554;</p>
+      </part>
+    </control>
+    <control id="dora-2025-420-art-001-par-001-pt-j" class="legal-authority-duty">
+      <title>Article 1 — Tasks of the members of the joint examination team — point j</title>
+      <prop name="label" value="Art. 1(1)(j)" />
+      <prop name="legal-effect" value="authority-duty" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="instrument-id" value="eu-2025-420" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="article" value="001" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="paragraph" value="001" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="point" value="j" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-unit-id" value="2025-420-art-001-par-001-pt-j" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-status" value="in-force" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-decision" value="include" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-status" value="pending-review" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-proposal-source" value="machine-proposed" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method" value="deterministic-modality-actor-applicability-classifier" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method-version" value="1.0.0" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="lead-overseer" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="financial-entity" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="ict-third-party-service-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="critical-ict-third-party-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="applicability-rule-id" value="critical-ict-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="effective-from" value="2025-03-26" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <link href="https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_1-001-j" rel="source" />
+      <part id="dora-2025-420-art-001-par-001-pt-j-smt" name="statement">
+        <p>ensure that the relevant information relating to financial entities making use of the services provided by critical ICT third-party service providers are shared with the Lead Overseer;</p>
+      </part>
+    </control>
+    <control id="dora-2025-420-art-001-par-001-pt-k" class="legal-authority-duty">
+      <title>Article 1 — Tasks of the members of the joint examination team — point k</title>
+      <prop name="label" value="Art. 1(1)(k)" />
+      <prop name="legal-effect" value="authority-duty" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="instrument-id" value="eu-2025-420" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="article" value="001" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="paragraph" value="001" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="point" value="k" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-unit-id" value="2025-420-art-001-par-001-pt-k" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-status" value="in-force" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-decision" value="include" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-status" value="pending-review" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-proposal-source" value="machine-proposed" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method" value="deterministic-modality-actor-applicability-classifier" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method-version" value="1.0.0" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="lead-overseer" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="applicability-rule-id" value="critical-ict-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="effective-from" value="2025-03-26" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <link href="https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_1-001-k" rel="source" />
+      <part id="dora-2025-420-art-001-par-001-pt-k-smt" name="statement">
+        <p>assist the Lead Overseer in unplanned ad hoc activities deemed necessary by the Lead Overseer for the purpose of oversight.</p>
+      </part>
+    </control>
+    <control id="dora-2025-420-art-001-par-002" class="legal-authority-duty">
+      <title>Article 1 — Tasks of the members of the joint examination team — paragraph 2</title>
+      <prop name="label" value="Art. 1(2)" />
+      <prop name="legal-effect" value="authority-duty" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="instrument-id" value="eu-2025-420" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="article" value="001" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="paragraph" value="002" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-unit-id" value="2025-420-art-001-par-002" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-status" value="in-force" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-decision" value="include" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-status" value="pending-review" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-proposal-source" value="machine-proposed" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method" value="deterministic-modality-actor-applicability-classifier" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method-version" value="1.0.0" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="lead-overseer" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="applicability-rule-id" value="critical-ict-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="effective-from" value="2025-03-26" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <link href="https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_1-002" rel="source" />
+      <part id="dora-2025-420-art-001-par-002-smt" name="statement">
+        <p>2. Where the Lead Overseer significantly revises the individual annual oversight plan during the year, the Lead Overseer shall involve the members of the joint examination team in the execution of the individual annual oversight plan and in the revision of that.</p>
+      </part>
+    </control>
+    <control id="dora-2025-420-art-002-par-001" class="legal-authority-duty">
+      <title>Article 2 — Establishment of the joint examination team — paragraph 1</title>
+      <prop name="label" value="Art. 2(1)" />
+      <prop name="legal-effect" value="authority-duty" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="instrument-id" value="eu-2025-420" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="article" value="002" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="paragraph" value="001" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-unit-id" value="2025-420-art-002-par-001" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-status" value="in-force" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-decision" value="include" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-status" value="pending-review" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-proposal-source" value="machine-proposed" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method" value="deterministic-modality-actor-applicability-classifier" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method-version" value="1.0.0" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="lead-overseer" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="ict-third-party-service-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="applicability-rule-id" value="critical-ict-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="effective-from" value="2025-03-26" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <link href="https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_2-001" rel="source" />
+      <part id="dora-2025-420-art-002-par-001-smt" name="statement">
+        <p>1. After the first designation of an ICT third-party service provider as critical in accordance with Article 31(1), point (a), of Regulation (EU) 2022/2554, the Lead Overseer, in agreement with the Joint Oversight Network referred to in Article 34(1) of Regulation (EU) 2022/2554, shall establish the joint examination team responsible to carry out the oversight activities over that critical ICT third-party service provider.</p>
+      </part>
+    </control>
+    <control id="dora-2025-420-art-002-par-002" class="legal-authority-duty">
+      <title>Article 2 — Establishment of the joint examination team — paragraph 2</title>
+      <prop name="label" value="Art. 2(2)" />
+      <prop name="legal-effect" value="authority-duty" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="instrument-id" value="eu-2025-420" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="article" value="002" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="paragraph" value="002" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-unit-id" value="2025-420-art-002-par-002" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-status" value="in-force" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-decision" value="include" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-status" value="pending-review" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-proposal-source" value="machine-proposed" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method" value="deterministic-modality-actor-applicability-classifier" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method-version" value="1.0.0" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="lead-overseer" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="joint-examination-team" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="ict-third-party-service-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="critical-ict-third-party-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="applicability-rule-id" value="critical-ict-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="effective-from" value="2025-03-26" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <link href="https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_2-002" rel="source" />
+      <part id="dora-2025-420-art-002-par-002-smt" name="statement">
+        <p>2. Where material changes regarding the situation of the critical ICT third-party service provider occur the Lead Overseer may update, in agreement with the Joint Oversight Network, the composition of the joint examination team responsible to carry out the oversight activities over that critical ICT third-party service provider. For that purpose, material changes regarding the critical ICT third-party service provider shall relate to any of the following:</p>
+      </part>
+    </control>
+    <control id="dora-2025-420-art-002-par-002-pt-a" class="legal-authority-duty">
+      <title>Article 2 — Establishment of the joint examination team — point a</title>
+      <prop name="label" value="Art. 2(2)(a)" />
+      <prop name="legal-effect" value="authority-duty" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="instrument-id" value="eu-2025-420" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="article" value="002" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="paragraph" value="002" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="point" value="a" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-unit-id" value="2025-420-art-002-par-002-pt-a" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-status" value="in-force" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-decision" value="include" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-status" value="pending-review" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-proposal-source" value="machine-proposed" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method" value="deterministic-modality-actor-applicability-classifier" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method-version" value="1.0.0" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="ict-third-party-service-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="critical-ict-third-party-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="applicability-rule-id" value="critical-ict-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="effective-from" value="2025-03-26" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <link href="https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_2-002-a" rel="source" />
+      <part id="dora-2025-420-art-002-par-002-pt-a-smt" name="statement">
+        <p>the services provided by critical ICT third-party service provider;</p>
+      </part>
+    </control>
+    <control id="dora-2025-420-art-002-par-002-pt-b" class="legal-authority-duty">
+      <title>Article 2 — Establishment of the joint examination team — point b</title>
+      <prop name="label" value="Art. 2(2)(b)" />
+      <prop name="legal-effect" value="authority-duty" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="instrument-id" value="eu-2025-420" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="article" value="002" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="paragraph" value="002" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="point" value="b" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-unit-id" value="2025-420-art-002-par-002-pt-b" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-status" value="in-force" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-decision" value="include" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-status" value="pending-review" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-proposal-source" value="machine-proposed" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method" value="deterministic-modality-actor-applicability-classifier" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method-version" value="1.0.0" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="financial-entity" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="ict-third-party-service-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="critical-ict-third-party-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="applicability-rule-id" value="critical-ict-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="effective-from" value="2025-03-26" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <link href="https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_2-002-b" rel="source" />
+      <part id="dora-2025-420-art-002-par-002-pt-b-smt" name="statement">
+        <p>the activities performed by financial entities that are supported by ICT services of the critical ICT third-party service provider;</p>
+      </part>
+    </control>
+    <control id="dora-2025-420-art-002-par-002-pt-c" class="legal-authority-duty">
+      <title>Article 2 — Establishment of the joint examination team — point c</title>
+      <prop name="label" value="Art. 2(2)(c)" />
+      <prop name="legal-effect" value="authority-duty" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="instrument-id" value="eu-2025-420" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="article" value="002" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="paragraph" value="002" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="point" value="c" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-unit-id" value="2025-420-art-002-par-002-pt-c" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-status" value="in-force" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-decision" value="include" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-status" value="pending-review" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-proposal-source" value="machine-proposed" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method" value="deterministic-modality-actor-applicability-classifier" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method-version" value="1.0.0" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="ict-third-party-service-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="critical-ict-third-party-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="applicability-rule-id" value="critical-ict-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="effective-from" value="2025-03-26" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <link href="https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_2-002-c" rel="source" />
+      <part id="dora-2025-420-art-002-par-002-pt-c-smt" name="statement">
+        <p>the list of critical ICT third-party service providers at Union level referred to in Article 31(9) of Regulation (EU) 2022/2554.</p>
+      </part>
+    </control>
+    <control id="dora-2025-420-art-002-par-003" class="legal-obligation">
+      <title>Article 2 — Establishment of the joint examination team — paragraph 3</title>
+      <prop name="label" value="Art. 2(3)" />
+      <prop name="legal-effect" value="obligation" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="instrument-id" value="eu-2025-420" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="article" value="002" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="paragraph" value="003" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-unit-id" value="2025-420-art-002-par-003" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-status" value="in-force" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-decision" value="include" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-status" value="pending-review" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-proposal-source" value="machine-proposed" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method" value="deterministic-modality-actor-applicability-classifier" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method-version" value="1.0.0" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="lead-overseer" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="applicability-rule-id" value="critical-ict-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="effective-from" value="2025-03-26" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <link href="https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_2-003" rel="source" />
+      <part id="dora-2025-420-art-002-par-003-smt" name="statement">
+        <p>3. The authorities referred to in Article 40(2) of Regulation (EU) 2022/2554 shall nominate one or more individuals from their staff to be appointed as members of the joint examination team. An individual may be nominated and appointed as member of one or more joint examination teams.</p>
+      </part>
+    </control>
+    <control id="dora-2025-420-art-002-par-004" class="legal-authority-duty">
+      <title>Article 2 — Establishment of the joint examination team — paragraph 4</title>
+      <prop name="label" value="Art. 2(4)" />
+      <prop name="legal-effect" value="authority-duty" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="instrument-id" value="eu-2025-420" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="article" value="002" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="paragraph" value="004" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-unit-id" value="2025-420-art-002-par-004" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-status" value="in-force" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-decision" value="include" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-status" value="pending-review" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-proposal-source" value="machine-proposed" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method" value="deterministic-modality-actor-applicability-classifier" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method-version" value="1.0.0" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="lead-overseer" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="applicability-rule-id" value="critical-ict-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="effective-from" value="2025-03-26" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <link href="https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_2-004" rel="source" />
+      <part id="dora-2025-420-art-002-par-004-smt" name="statement">
+        <p>4. The Lead Overseer shall appoint the individuals nominated as members of the joint examination team either on a full-time or on a part-time basis, depending on their availability, the specific needs of the Lead Overseer, and the agreement between the nominating authority and the Lead Overseer.</p>
+      </part>
+    </control>
+    <control id="dora-2025-420-art-002-par-005" class="legal-authority-duty">
+      <title>Article 2 — Establishment of the joint examination team — paragraph 5</title>
+      <prop name="label" value="Art. 2(5)" />
+      <prop name="legal-effect" value="authority-duty" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="instrument-id" value="eu-2025-420" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="article" value="002" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="paragraph" value="005" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-unit-id" value="2025-420-art-002-par-005" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-status" value="in-force" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-decision" value="include" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-status" value="pending-review" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-proposal-source" value="machine-proposed" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method" value="deterministic-modality-actor-applicability-classifier" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method-version" value="1.0.0" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="joint-examination-team" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="applicability-rule-id" value="critical-ict-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="effective-from" value="2025-03-26" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <link href="https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_2-005" rel="source" />
+      <part id="dora-2025-420-art-002-par-005-smt" name="statement">
+        <p>5. When nominating the members of the joint examination teams, the authorities referred to in Article 40(2) of Regulation (EU) 2022/2554 shall assess their technical expertise, qualifications and skills in ICT and relevant areas, including communication and collaboration skills, as well as audit and supervision skills.</p>
+      </part>
+    </control>
+    <control id="dora-2025-420-art-002-par-006" class="legal-permission">
+      <title>Article 2 — Establishment of the joint examination team — paragraph 6</title>
+      <prop name="label" value="Art. 2(6)" />
+      <prop name="legal-effect" value="permission" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="instrument-id" value="eu-2025-420" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="article" value="002" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="paragraph" value="006" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-unit-id" value="2025-420-art-002-par-006" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-status" value="in-force" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-decision" value="include" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-status" value="pending-review" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-proposal-source" value="machine-proposed" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method" value="deterministic-modality-actor-applicability-classifier" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method-version" value="1.0.0" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="lead-overseer" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="effective-from" value="2025-03-26" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <link href="https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_2-006" rel="source" />
+      <part id="dora-2025-420-art-002-par-006-smt" name="statement">
+        <p>6. The Lead Overseer may require the nominating authorities to modify their nominations only in justified circumstances and when the profiles of the nominated individuals do not match the profile of the resources needed.</p>
+      </part>
+    </control>
+    <control id="dora-2025-420-art-002-par-007" class="legal-authority-duty">
+      <title>Article 2 — Establishment of the joint examination team — paragraph 7</title>
+      <prop name="label" value="Art. 2(7)" />
+      <prop name="legal-effect" value="authority-duty" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="instrument-id" value="eu-2025-420" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="article" value="002" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="paragraph" value="007" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-unit-id" value="2025-420-art-002-par-007" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-status" value="in-force" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-decision" value="include" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-status" value="pending-review" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-proposal-source" value="machine-proposed" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method" value="deterministic-modality-actor-applicability-classifier" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method-version" value="1.0.0" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="lead-overseer" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="applicability-rule-id" value="critical-ict-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="effective-from" value="2025-03-26" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <link href="https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_2-007" rel="source" />
+      <part id="dora-2025-420-art-002-par-007-smt" name="statement">
+        <p>7. The Lead Overseer and the authorities shall take all appropriate and possible measures to ensure that the joint examination team is staffed adequately in accordance with the annual individual oversight plan.</p>
+      </part>
+    </control>
+    <control id="dora-2025-420-art-003-par-001" class="legal-authority-duty">
+      <title>Article 3 — Members of the joint examination team — paragraph 1</title>
+      <prop name="label" value="Art. 3(1)" />
+      <prop name="legal-effect" value="authority-duty" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="instrument-id" value="eu-2025-420" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="article" value="003" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="paragraph" value="001" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-unit-id" value="2025-420-art-003-par-001" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-status" value="in-force" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-decision" value="include" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-status" value="pending-review" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-proposal-source" value="machine-proposed" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method" value="deterministic-modality-actor-applicability-classifier" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method-version" value="1.0.0" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="lead-overseer" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="applicability-rule-id" value="critical-ict-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="effective-from" value="2025-03-26" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <link href="https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_3-001" rel="source" />
+      <part id="dora-2025-420-art-003-par-001-smt" name="statement">
+        <p>1. The Lead Overseer shall determine the number of members of the joint examination team and its composition in agreement with the Joint Oversight Network referred to in Article 34(1) of Regulation (EU) 2022/2554 and in consultation with the Oversight Forum referred to in Article 32(1) of that Regulation.</p>
+      </part>
+    </control>
+    <control id="dora-2025-420-art-003-par-002" class="legal-authority-duty">
+      <title>Article 3 — Members of the joint examination team — paragraph 2</title>
+      <prop name="label" value="Art. 3(2)" />
+      <prop name="legal-effect" value="authority-duty" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="instrument-id" value="eu-2025-420" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="article" value="003" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="paragraph" value="002" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-unit-id" value="2025-420-art-003-par-002" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-status" value="in-force" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-decision" value="include" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-status" value="pending-review" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-proposal-source" value="machine-proposed" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method" value="deterministic-modality-actor-applicability-classifier" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method-version" value="1.0.0" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="lead-overseer" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="applicability-rule-id" value="critical-ict-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="effective-from" value="2025-03-26" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <link href="https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_3-002" rel="source" />
+      <part id="dora-2025-420-art-003-par-002-smt" name="statement">
+        <p>2. The Lead Overseer shall determine that number as part of the process of the establishment of the joint examination team, and as required over time, taking into account:</p>
+      </part>
+    </control>
+    <control id="dora-2025-420-art-003-par-002-pt-a" class="legal-authority-duty">
+      <title>Article 3 — Members of the joint examination team — point a</title>
+      <prop name="label" value="Art. 3(2)(a)" />
+      <prop name="legal-effect" value="authority-duty" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="instrument-id" value="eu-2025-420" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="article" value="003" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="paragraph" value="002" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="point" value="a" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-unit-id" value="2025-420-art-003-par-002-pt-a" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-status" value="in-force" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-decision" value="include" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-status" value="pending-review" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-proposal-source" value="machine-proposed" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method" value="deterministic-modality-actor-applicability-classifier" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method-version" value="1.0.0" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="joint-examination-team" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="ict-third-party-service-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="critical-ict-third-party-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="applicability-rule-id" value="critical-ict-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="effective-from" value="2025-03-26" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <link href="https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_3-002-a" rel="source" />
+      <part id="dora-2025-420-art-003-par-002-pt-a-smt" name="statement">
+        <p>the tasks included in the individual annual oversight plans drafted for each critical ICT third-party service provider overseen by the joint examination team;</p>
+      </part>
+    </control>
+    <control id="dora-2025-420-art-003-par-002-pt-b" class="legal-authority-duty">
+      <title>Article 3 — Members of the joint examination team — point b</title>
+      <prop name="label" value="Art. 3(2)(b)" />
+      <prop name="legal-effect" value="authority-duty" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="instrument-id" value="eu-2025-420" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="article" value="003" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="paragraph" value="002" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="point" value="b" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-unit-id" value="2025-420-art-003-par-002-pt-b" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-status" value="in-force" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-decision" value="include" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-status" value="pending-review" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-proposal-source" value="machine-proposed" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method" value="deterministic-modality-actor-applicability-classifier" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method-version" value="1.0.0" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="joint-examination-team" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="ict-third-party-service-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="critical-ict-third-party-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="applicability-rule-id" value="critical-ict-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="effective-from" value="2025-03-26" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <link href="https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_3-002-b" rel="source" />
+      <part id="dora-2025-420-art-003-par-002-pt-b-smt" name="statement">
+        <p>the strategic objectives of the multi-annual oversight plan drafted for all critical ICT third-party service providers overseen by all the joint examination teams.</p>
+      </part>
+    </control>
+    <control id="dora-2025-420-art-003-par-003" class="legal-authority-duty">
+      <title>Article 3 — Members of the joint examination team — paragraph 3</title>
+      <prop name="label" value="Art. 3(3)" />
+      <prop name="legal-effect" value="authority-duty" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="instrument-id" value="eu-2025-420" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="article" value="003" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="paragraph" value="003" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-unit-id" value="2025-420-art-003-par-003" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-status" value="in-force" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-decision" value="include" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-status" value="pending-review" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-proposal-source" value="machine-proposed" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method" value="deterministic-modality-actor-applicability-classifier" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method-version" value="1.0.0" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="lead-overseer" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="joint-examination-team" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="applicability-rule-id" value="critical-ict-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="effective-from" value="2025-03-26" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <link href="https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_3-003" rel="source" />
+      <part id="dora-2025-420-art-003-par-003-smt" name="statement">
+        <p>3. To determine the number and the composition of members in the joint examination team, the Lead Overseer shall consider at least all of the following:</p>
+      </part>
+    </control>
+    <control id="dora-2025-420-art-003-par-003-pt-a" class="legal-authority-duty">
+      <title>Article 3 — Members of the joint examination team — point a</title>
+      <prop name="label" value="Art. 3(3)(a)" />
+      <prop name="legal-effect" value="authority-duty" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="instrument-id" value="eu-2025-420" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="article" value="003" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="paragraph" value="003" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="point" value="a" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-unit-id" value="2025-420-art-003-par-003-pt-a" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-status" value="in-force" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-decision" value="include" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-status" value="pending-review" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-proposal-source" value="machine-proposed" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method" value="deterministic-modality-actor-applicability-classifier" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method-version" value="1.0.0" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="ict-third-party-service-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="critical-ict-third-party-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="applicability-rule-id" value="critical-ict-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="effective-from" value="2025-03-26" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <link href="https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_3-003-a" rel="source" />
+      <part id="dora-2025-420-art-003-par-003-pt-a-smt" name="statement">
+        <p>the envisaged level of intensity of oversight activities to be performed in relation to all critical ICT third-party service providers;</p>
+      </part>
+    </control>
+    <control id="dora-2025-420-art-003-par-003-pt-b" class="legal-authority-duty">
+      <title>Article 3 — Members of the joint examination team — point b</title>
+      <prop name="label" value="Art. 3(3)(b)" />
+      <prop name="legal-effect" value="authority-duty" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="instrument-id" value="eu-2025-420" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="article" value="003" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="paragraph" value="003" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="point" value="b" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-unit-id" value="2025-420-art-003-par-003-pt-b" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-status" value="in-force" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-decision" value="include" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-status" value="pending-review" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-proposal-source" value="machine-proposed" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method" value="deterministic-modality-actor-applicability-classifier" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method-version" value="1.0.0" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="lead-overseer" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="joint-examination-team" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="european-supervisory-authorities" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="ict-third-party-service-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="applicability-rule-id" value="critical-ict-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="effective-from" value="2025-03-26" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <link href="https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_3-003-b" rel="source" />
+      <part id="dora-2025-420-art-003-par-003-pt-b-smt" name="statement">
+        <p>the size and complexity of the ICT third-party service provider overseen by the joint examination team and by the ESAs as Lead Overseers;</p>
+      </part>
+    </control>
+    <control id="dora-2025-420-art-003-par-003-pt-c" class="legal-authority-duty">
+      <title>Article 3 — Members of the joint examination team — point c</title>
+      <prop name="label" value="Art. 3(3)(c)" />
+      <prop name="legal-effect" value="authority-duty" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="instrument-id" value="eu-2025-420" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="article" value="003" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="paragraph" value="003" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="point" value="c" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-unit-id" value="2025-420-art-003-par-003-pt-c" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-status" value="in-force" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-decision" value="include" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-status" value="pending-review" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-proposal-source" value="machine-proposed" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method" value="deterministic-modality-actor-applicability-classifier" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method-version" value="1.0.0" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="lead-overseer" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="ict-third-party-service-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="critical-ict-third-party-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="applicability-rule-id" value="critical-ict-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="effective-from" value="2025-03-26" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <link href="https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_3-003-c" rel="source" />
+      <part id="dora-2025-420-art-003-par-003-pt-c-smt" name="statement">
+        <p>the specific individual oversight needs related to the specific critical ICT third-party service provider, as assessed by the Lead Overseer;</p>
+      </part>
+    </control>
+    <control id="dora-2025-420-art-003-par-003-pt-d" class="legal-authority-duty">
+      <title>Article 3 — Members of the joint examination team — point d</title>
+      <prop name="label" value="Art. 3(3)(d)" />
+      <prop name="legal-effect" value="authority-duty" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="instrument-id" value="eu-2025-420" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="article" value="003" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="paragraph" value="003" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="point" value="d" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-unit-id" value="2025-420-art-003-par-003-pt-d" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-status" value="in-force" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-decision" value="include" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-status" value="pending-review" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-proposal-source" value="machine-proposed" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method" value="deterministic-modality-actor-applicability-classifier" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method-version" value="1.0.0" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="joint-examination-team" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="applicability-rule-id" value="critical-ict-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="effective-from" value="2025-03-26" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <link href="https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_3-003-d" rel="source" />
+      <part id="dora-2025-420-art-003-par-003-pt-d-smt" name="statement">
+        <p>the stability of the composition of the joint examination team, ensuring a proper knowledge retention;</p>
+      </part>
+    </control>
+    <control id="dora-2025-420-art-003-par-003-pt-e" class="legal-authority-duty">
+      <title>Article 3 — Members of the joint examination team — point e</title>
+      <prop name="label" value="Art. 3(3)(e)" />
+      <prop name="legal-effect" value="authority-duty" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="instrument-id" value="eu-2025-420" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="article" value="003" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="paragraph" value="003" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="point" value="e" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-unit-id" value="2025-420-art-003-par-003-pt-e" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-status" value="in-force" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-decision" value="include" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-status" value="pending-review" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-proposal-source" value="machine-proposed" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method" value="deterministic-modality-actor-applicability-classifier" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method-version" value="1.0.0" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="joint-examination-team" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="applicability-rule-id" value="critical-ict-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="effective-from" value="2025-03-26" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <link href="https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_3-003-e" rel="source" />
+      <part id="dora-2025-420-art-003-par-003-pt-e-smt" name="statement">
+        <p>the necessary skills required for the execution of the tasks by the joint examination team, considering the technical and non-technical ICT knowledge requirements;</p>
+      </part>
+    </control>
+    <control id="dora-2025-420-art-003-par-003-pt-f" class="legal-authority-duty">
+      <title>Article 3 — Members of the joint examination team — point f</title>
+      <prop name="label" value="Art. 3(3)(f)" />
+      <prop name="legal-effect" value="authority-duty" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="instrument-id" value="eu-2025-420" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="article" value="003" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="paragraph" value="003" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="point" value="f" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-unit-id" value="2025-420-art-003-par-003-pt-f" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-status" value="in-force" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-decision" value="include" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-status" value="pending-review" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-proposal-source" value="machine-proposed" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method" value="deterministic-modality-actor-applicability-classifier" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method-version" value="1.0.0" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="member-state" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="competent-authority" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="financial-entity" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="ict-third-party-service-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="critical-ict-third-party-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="applicability-rule-id" value="critical-ict-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="applicability-rule-id" value="critical-or-important-functions" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="effective-from" value="2025-03-26" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <link href="https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_3-003-f" rel="source" />
+      <part id="dora-2025-420-art-003-par-003-pt-f-smt" name="statement">
+        <p>the Member States in which the critical ICT third-party service provider provides ICT services supporting critical or important functions of the financial entities, and the competent authorities which supervise the financial entities making use of those services;</p>
+      </part>
+    </control>
+    <control id="dora-2025-420-art-003-par-003-pt-g" class="legal-authority-duty">
+      <title>Article 3 — Members of the joint examination team — point g</title>
+      <prop name="label" value="Art. 3(3)(g)" />
+      <prop name="legal-effect" value="authority-duty" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="instrument-id" value="eu-2025-420" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="article" value="003" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="paragraph" value="003" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="point" value="g" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-unit-id" value="2025-420-art-003-par-003-pt-g" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-status" value="in-force" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-decision" value="include" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-status" value="pending-review" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-proposal-source" value="machine-proposed" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method" value="deterministic-modality-actor-applicability-classifier" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method-version" value="1.0.0" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="financial-entity" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="ict-third-party-service-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="critical-ict-third-party-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="applicability-rule-id" value="critical-ict-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="applicability-rule-id" value="critical-or-important-functions" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="effective-from" value="2025-03-26" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <link href="https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_3-003-g" rel="source" />
+      <part id="dora-2025-420-art-003-par-003-pt-g-smt" name="statement">
+        <p>the different types, sizes, and numbers of financial entities to which the critical ICT third-party service provider provides ICT services supporting critical or important functions;</p>
+      </part>
+    </control>
+    <control id="dora-2025-420-art-003-par-003-pt-h" class="legal-authority-duty">
+      <title>Article 3 — Members of the joint examination team — point h</title>
+      <prop name="label" value="Art. 3(3)(h)" />
+      <prop name="legal-effect" value="authority-duty" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="instrument-id" value="eu-2025-420" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="article" value="003" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="paragraph" value="003" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="point" value="h" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-unit-id" value="2025-420-art-003-par-003-pt-h" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-status" value="in-force" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-decision" value="include" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-status" value="pending-review" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-proposal-source" value="machine-proposed" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method" value="deterministic-modality-actor-applicability-classifier" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method-version" value="1.0.0" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="competent-authority" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="financial-entity" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="ict-third-party-service-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="critical-ict-third-party-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="applicability-rule-id" value="critical-ict-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="effective-from" value="2025-03-26" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <link href="https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_3-003-h" rel="source" />
+      <part id="dora-2025-420-art-003-par-003-pt-h-smt" name="statement">
+        <p>the competent authorities which supervise the financial entities that are the most dependent on the ICT services provided by the critical ICT third-party service providers;</p>
+      </part>
+    </control>
+    <control id="dora-2025-420-art-003-par-003-pt-i" class="legal-authority-duty">
+      <title>Article 3 — Members of the joint examination team — point i</title>
+      <prop name="label" value="Art. 3(3)(i)" />
+      <prop name="legal-effect" value="authority-duty" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="instrument-id" value="eu-2025-420" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="article" value="003" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="paragraph" value="003" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="point" value="i" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-unit-id" value="2025-420-art-003-par-003-pt-i" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-status" value="in-force" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-decision" value="include" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-status" value="pending-review" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-proposal-source" value="machine-proposed" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method" value="deterministic-modality-actor-applicability-classifier" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method-version" value="1.0.0" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="joint-examination-team" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="applicability-rule-id" value="critical-ict-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="effective-from" value="2025-03-26" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <link href="https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_3-003-i" rel="source" />
+      <part id="dora-2025-420-art-003-par-003-pt-i-smt" name="statement">
+        <p>a proportionate cross-sectoral representation of the nominating authorities of the joint examination team.</p>
+      </part>
+    </control>
+    <control id="dora-2025-420-art-003-par-004" class="legal-authority-duty">
+      <title>Article 3 — Members of the joint examination team — paragraph 4</title>
+      <prop name="label" value="Art. 3(4)" />
+      <prop name="legal-effect" value="authority-duty" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="instrument-id" value="eu-2025-420" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="article" value="003" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="paragraph" value="004" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-unit-id" value="2025-420-art-003-par-004" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-status" value="in-force" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-decision" value="include" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-status" value="pending-review" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-proposal-source" value="machine-proposed" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method" value="deterministic-modality-actor-applicability-classifier" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method-version" value="1.0.0" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="joint-examination-team" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="applicability-rule-id" value="critical-ict-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="effective-from" value="2025-03-26" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <link href="https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_3-004" rel="source" />
+      <part id="dora-2025-420-art-003-par-004-smt" name="statement">
+        <p>4. When nominating members of the joint examination team, the authorities referred to in Article 40(2) of Regulation (EU) 2022/2554 shall consider at least points (c), (d), (e), (g) and (h) of paragraph 3.</p>
+      </part>
+    </control>
+    <control id="dora-2025-420-art-004-par-001" class="legal-authority-duty">
+      <title>Article 4 — Change of the membership in the joint examination team — paragraph 1</title>
+      <prop name="label" value="Art. 4(1)" />
+      <prop name="legal-effect" value="authority-duty" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="instrument-id" value="eu-2025-420" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="article" value="004" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="paragraph" value="001" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-unit-id" value="2025-420-art-004-par-001" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-status" value="in-force" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-decision" value="include" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-status" value="pending-review" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-proposal-source" value="machine-proposed" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method" value="deterministic-modality-actor-applicability-classifier" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method-version" value="1.0.0" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="lead-overseer" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="joint-examination-team" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="applicability-rule-id" value="critical-ict-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="effective-from" value="2025-03-26" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <link href="https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_4-001" rel="source" />
+      <part id="dora-2025-420-art-004-par-001-smt" name="statement">
+        <p>Periodically, or where the Lead Overseer changes, or where material changes as specified in Article 2(2) occur, the Lead Overseer, after having consulted the members of the joint examination team, shall assess the results of the members of the joint examination team. Both the nominating authorities and Lead Overseer shall use the results of that assessment to decide whether it is appropriate to change the membership of the joint examination team.</p>
+      </part>
+    </control>
+    <control id="dora-2025-420-art-005-par-001" class="legal-authority-duty">
+      <title>Article 5 — Working arrangements of the members of the joint examination team — paragraph 1</title>
+      <prop name="label" value="Art. 5(1)" />
+      <prop name="legal-effect" value="authority-duty" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="instrument-id" value="eu-2025-420" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="article" value="005" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="paragraph" value="001" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-unit-id" value="2025-420-art-005-par-001" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-status" value="in-force" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-decision" value="include" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-status" value="pending-review" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-proposal-source" value="machine-proposed" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method" value="deterministic-modality-actor-applicability-classifier" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method-version" value="1.0.0" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="joint-examination-team" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="applicability-rule-id" value="critical-ict-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="effective-from" value="2025-03-26" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <link href="https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_5-001" rel="source" />
+      <part id="dora-2025-420-art-005-par-001-smt" name="statement">
+        <p>1. The members of the joint examination team shall carry out their tasks identified in the individual annual oversight plan with due skill, care, and diligence, without any bias and in accordance with the instructions of the Lead Overseer coordinator referred to in Article 40(2), second subparagraph of Regulation (EU) 2022/2554.</p>
+      </part>
+    </control>
+    <control id="dora-2025-420-art-005-par-002" class="legal-authority-duty">
+      <title>Article 5 — Working arrangements of the members of the joint examination team — paragraph 2</title>
+      <prop name="label" value="Art. 5(2)" />
+      <prop name="legal-effect" value="authority-duty" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="instrument-id" value="eu-2025-420" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="article" value="005" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="paragraph" value="002" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-unit-id" value="2025-420-art-005-par-002" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-status" value="in-force" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-decision" value="include" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-status" value="pending-review" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-proposal-source" value="machine-proposed" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method" value="deterministic-modality-actor-applicability-classifier" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method-version" value="1.0.0" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="joint-examination-team" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="applicability-rule-id" value="critical-ict-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="effective-from" value="2025-03-26" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <link href="https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_5-002" rel="source" />
+      <part id="dora-2025-420-art-005-par-002-smt" name="statement">
+        <p>2. When carrying out oversight tasks, the members of the joint examination team shall follow oversight procedures drafted jointly by the European Supervisory Authorities in relation to the conduct of oversight activities and any relevant operational area, including specifications relating to the use of IT tools and equipment and time management.</p>
+      </part>
+    </control>
+    <control id="dora-2025-420-art-005-par-003" class="legal-authority-duty">
+      <title>Article 5 — Working arrangements of the members of the joint examination team — paragraph 3</title>
+      <prop name="label" value="Art. 5(3)" />
+      <prop name="legal-effect" value="authority-duty" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="instrument-id" value="eu-2025-420" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="article" value="005" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="paragraph" value="003" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-unit-id" value="2025-420-art-005-par-003" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-status" value="in-force" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-decision" value="include" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-status" value="pending-review" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-proposal-source" value="machine-proposed" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method" value="deterministic-modality-actor-applicability-classifier" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method-version" value="1.0.0" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="joint-examination-team" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="applicability-rule-id" value="critical-ict-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="effective-from" value="2025-03-26" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <link href="https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_5-003" rel="source" />
+      <part id="dora-2025-420-art-005-par-003-smt" name="statement">
+        <p>3. The members of the joint examination team shall follow the information and data handling specifications and instructions provided by the Lead Overseer coordinator referred to in Article 40(2), second subparagraph of Regulation (EU) 2022/2554 and shall comply with the confidentiality regime of the European Supervisory Authorities.</p>
+      </part>
+    </control>
+    <control id="dora-2025-420-art-005-par-004" class="legal-authority-duty">
+      <title>Article 5 — Working arrangements of the members of the joint examination team — paragraph 4</title>
+      <prop name="label" value="Art. 5(4)" />
+      <prop name="legal-effect" value="authority-duty" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="instrument-id" value="eu-2025-420" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="article" value="005" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="paragraph" value="004" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-unit-id" value="2025-420-art-005-par-004" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-status" value="in-force" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-decision" value="include" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-status" value="pending-review" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-proposal-source" value="machine-proposed" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method" value="deterministic-modality-actor-applicability-classifier" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method-version" value="1.0.0" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="lead-overseer" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="applicability-rule-id" value="critical-ict-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="effective-from" value="2025-03-26" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <link href="https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_5-004" rel="source" />
+      <part id="dora-2025-420-art-005-par-004-smt" name="statement">
+        <p>4. The Lead Overseer and the nominating authorities shall establish arrangements to implement the requirements laid down in this Regulation, including arrangements on the time spent and estimated costs related to the oversight activities performed by the joint examination team, training, and ethical and conduct considerations in relation to the role of the members of the joint examination team, where appropriate.</p>
+      </part>
+    </control>
+    <control id="dora-2025-420-art-005-par-005" class="legal-authority-duty">
+      <title>Article 5 — Working arrangements of the members of the joint examination team — paragraph 5</title>
+      <prop name="label" value="Art. 5(5)" />
+      <prop name="legal-effect" value="authority-duty" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="instrument-id" value="eu-2025-420" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="article" value="005" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="paragraph" value="005" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-unit-id" value="2025-420-art-005-par-005" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-status" value="in-force" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-decision" value="include" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-status" value="pending-review" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-proposal-source" value="machine-proposed" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method" value="deterministic-modality-actor-applicability-classifier" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method-version" value="1.0.0" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="lead-overseer" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="applicability-rule-id" value="critical-ict-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="effective-from" value="2025-03-26" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <link href="https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_5-005" rel="source" />
+      <part id="dora-2025-420-art-005-par-005-smt" name="statement">
+        <p>5. The Lead Overseer and the nominating authorities shall ensure that the arrangements referred to in paragraph 4 are timely implemented, reviewed, and kept up to date.</p>
+      </part>
+    </control>
+    <control id="dora-2025-420-art-006-par-001" class="legal-obligation">
+      <title>Article 6 — Entry into force — paragraph 1</title>
+      <prop name="label" value="Art. 6(1)" />
+      <prop name="legal-effect" value="obligation" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="instrument-id" value="eu-2025-420" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="article" value="006" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="paragraph" value="001" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-unit-id" value="2025-420-art-006-par-001" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-status" value="in-force" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-decision" value="include" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-status" value="pending-review" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-proposal-source" value="machine-proposed" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method" value="deterministic-modality-actor-applicability-classifier" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method-version" value="1.0.0" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="lead-overseer" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="applicability-rule-id" value="critical-ict-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="effective-from" value="2025-03-26" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <link href="https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_6-001" rel="source" />
+      <part id="dora-2025-420-art-006-par-001-smt" name="statement">
+        <p>This Regulation shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union.</p>
+      </part>
+    </control>
+  </group>
+</catalog>

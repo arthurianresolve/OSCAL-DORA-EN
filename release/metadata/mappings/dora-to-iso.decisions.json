@@ -1,0 +1,11 @@
+{
+  "$schema": "dora-to-iso.decisions.schema.json",
+  "schemaVersion": "1.0.0",
+  "mapping": {
+    "id": "dora-to-iso-iec-27001-2022",
+    "title": "DORA to ISO/IEC 27001:2022+A1:2024 identifier mapping",
+    "version": "1.0.0",
+    "lastModified": "2026-08-15T00:00:00Z"
+  },
+  "decisions": []
+}

@@ -1,0 +1,357 @@
+{
+  "$schema": "../source-snapshot.schema.json",
+  "schema-version": "1.0.0",
+  "instrument-id": "eu-2025-420",
+  "as-of": "2026-08-15",
+  "source-uri": "https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng",
+  "source-representation-sha256": "97de14e981c8dd0dcd4803768226a8cea9ace382e39aecb1f73b2a3a7d9624c5",
+  "normalized-content-sha256": "81516fa9bad27090777f2ae880e7291df61762b1964c08619e63541ad74c1694",
+  "extraction-basis": "official-eur-lex-html",
+  "articles": [
+    {
+      "number": "1",
+      "title": "Tasks of the members of the joint examination team",
+      "chapter": null,
+      "chapter-title": null,
+      "section": null,
+      "section-title": null,
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_1",
+      "units": [
+        {
+          "paragraph": "001",
+          "point": null,
+          "text": "1. The members of the joint examination team shall perform their tasks under the coordination of the Lead Overseer coordinator. Those tasks shall include the ongoing support of the activities carried out by the Lead Overseer and the execution of specific tasks. Those tasks shall be:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_1-001"
+        },
+        {
+          "paragraph": "001",
+          "point": "a",
+          "text": "assist the Lead Overseer in the preparation and drafting of the individual annual oversight plan referred to in Article 33(4) of Regulation (EU) 2022/2554;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_1-001-a"
+        },
+        {
+          "paragraph": "001",
+          "point": "b",
+          "text": "assist the Lead Overseer in performing the assessment referred to in Article 33(2) of Regulation (EU) 2022/2554;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_1-001-b"
+        },
+        {
+          "paragraph": "001",
+          "point": "c",
+          "text": "assess the information obtained by the Lead Overseer from the critical ICT third-party service provider under Article 37 of Regulation (EU) 2022/2554 and Chapter II of Commission Delegated Regulation (EU) 2025/295 (7);",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_1-001-c"
+        },
+        {
+          "paragraph": "001",
+          "point": "d",
+          "text": "conduct general investigations on the critical ICT third-party service providers referred to in Article 38 of Regulation (EU) 2022/2554;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_1-001-d"
+        },
+        {
+          "paragraph": "001",
+          "point": "e",
+          "text": "conduct the inspections referred to in Article 39(1) of Regulation (EU) 2022/2554;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_1-001-e"
+        },
+        {
+          "paragraph": "001",
+          "point": "f",
+          "text": "draft the recommendations referred to in Article 35(1), point (d), of Regulation (EU) 2022/2554;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_1-001-f"
+        },
+        {
+          "paragraph": "001",
+          "point": "g",
+          "text": "assess the remediation plan and the progress reports referred to in Article 4 of Delegated Regulation (EU) 2025/295;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_1-001-g"
+        },
+        {
+          "paragraph": "001",
+          "point": "h",
+          "text": "prepare and draft the requests and decisions referred to in Article 35(6), Article 37(1), Article 38(4), and Article 39(6) of Regulation (EU) 2022/2554;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_1-001-h"
+        },
+        {
+          "paragraph": "001",
+          "point": "i",
+          "text": "assist the Lead Overseer in its contribution to horizontal oversight activities, including in the development of the comprehensive benchmarks referred to in Article 32(3) of Regulation (EU) 2022/2554;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_1-001-i"
+        },
+        {
+          "paragraph": "001",
+          "point": "j",
+          "text": "ensure that the relevant information relating to financial entities making use of the services provided by critical ICT third-party service providers are shared with the Lead Overseer;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_1-001-j"
+        },
+        {
+          "paragraph": "001",
+          "point": "k",
+          "text": "assist the Lead Overseer in unplanned ad hoc activities deemed necessary by the Lead Overseer for the purpose of oversight.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_1-001-k"
+        },
+        {
+          "paragraph": "002",
+          "point": null,
+          "text": "2. Where the Lead Overseer significantly revises the individual annual oversight plan during the year, the Lead Overseer shall involve the members of the joint examination team in the execution of the individual annual oversight plan and in the revision of that.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_1-002"
+        }
+      ]
+    },
+    {
+      "number": "2",
+      "title": "Establishment of the joint examination team",
+      "chapter": null,
+      "chapter-title": null,
+      "section": null,
+      "section-title": null,
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_2",
+      "units": [
+        {
+          "paragraph": "001",
+          "point": null,
+          "text": "1. After the first designation of an ICT third-party service provider as critical in accordance with Article 31(1), point (a), of Regulation (EU) 2022/2554, the Lead Overseer, in agreement with the Joint Oversight Network referred to in Article 34(1) of Regulation (EU) 2022/2554, shall establish the joint examination team responsible to carry out the oversight activities over that critical ICT third-party service provider.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_2-001"
+        },
+        {
+          "paragraph": "002",
+          "point": null,
+          "text": "2. Where material changes regarding the situation of the critical ICT third-party service provider occur the Lead Overseer may update, in agreement with the Joint Oversight Network, the composition of the joint examination team responsible to carry out the oversight activities over that critical ICT third-party service provider. For that purpose, material changes regarding the critical ICT third-party service provider shall relate to any of the following:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_2-002"
+        },
+        {
+          "paragraph": "002",
+          "point": "a",
+          "text": "the services provided by critical ICT third-party service provider;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_2-002-a"
+        },
+        {
+          "paragraph": "002",
+          "point": "b",
+          "text": "the activities performed by financial entities that are supported by ICT services of the critical ICT third-party service provider;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_2-002-b"
+        },
+        {
+          "paragraph": "002",
+          "point": "c",
+          "text": "the list of critical ICT third-party service providers at Union level referred to in Article 31(9) of Regulation (EU) 2022/2554.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_2-002-c"
+        },
+        {
+          "paragraph": "003",
+          "point": null,
+          "text": "3. The authorities referred to in Article 40(2) of Regulation (EU) 2022/2554 shall nominate one or more individuals from their staff to be appointed as members of the joint examination team. An individual may be nominated and appointed as member of one or more joint examination teams.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_2-003"
+        },
+        {
+          "paragraph": "004",
+          "point": null,
+          "text": "4. The Lead Overseer shall appoint the individuals nominated as members of the joint examination team either on a full-time or on a part-time basis, depending on their availability, the specific needs of the Lead Overseer, and the agreement between the nominating authority and the Lead Overseer.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_2-004"
+        },
+        {
+          "paragraph": "005",
+          "point": null,
+          "text": "5. When nominating the members of the joint examination teams, the authorities referred to in Article 40(2) of Regulation (EU) 2022/2554 shall assess their technical expertise, qualifications and skills in ICT and relevant areas, including communication and collaboration skills, as well as audit and supervision skills.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_2-005"
+        },
+        {
+          "paragraph": "006",
+          "point": null,
+          "text": "6. The Lead Overseer may require the nominating authorities to modify their nominations only in justified circumstances and when the profiles of the nominated individuals do not match the profile of the resources needed.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_2-006"
+        },
+        {
+          "paragraph": "007",
+          "point": null,
+          "text": "7. The Lead Overseer and the authorities shall take all appropriate and possible measures to ensure that the joint examination team is staffed adequately in accordance with the annual individual oversight plan.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_2-007"
+        }
+      ]
+    },
+    {
+      "number": "3",
+      "title": "Members of the joint examination team",
+      "chapter": null,
+      "chapter-title": null,
+      "section": null,
+      "section-title": null,
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_3",
+      "units": [
+        {
+          "paragraph": "001",
+          "point": null,
+          "text": "1. The Lead Overseer shall determine the number of members of the joint examination team and its composition in agreement with the Joint Oversight Network referred to in Article 34(1) of Regulation (EU) 2022/2554 and in consultation with the Oversight Forum referred to in Article 32(1) of that Regulation.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_3-001"
+        },
+        {
+          "paragraph": "002",
+          "point": null,
+          "text": "2. The Lead Overseer shall determine that number as part of the process of the establishment of the joint examination team, and as required over time, taking into account:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_3-002"
+        },
+        {
+          "paragraph": "002",
+          "point": "a",
+          "text": "the tasks included in the individual annual oversight plans drafted for each critical ICT third-party service provider overseen by the joint examination team;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_3-002-a"
+        },
+        {
+          "paragraph": "002",
+          "point": "b",
+          "text": "the strategic objectives of the multi-annual oversight plan drafted for all critical ICT third-party service providers overseen by all the joint examination teams.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_3-002-b"
+        },
+        {
+          "paragraph": "003",
+          "point": null,
+          "text": "3. To determine the number and the composition of members in the joint examination team, the Lead Overseer shall consider at least all of the following:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_3-003"
+        },
+        {
+          "paragraph": "003",
+          "point": "a",
+          "text": "the envisaged level of intensity of oversight activities to be performed in relation to all critical ICT third-party service providers;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_3-003-a"
+        },
+        {
+          "paragraph": "003",
+          "point": "b",
+          "text": "the size and complexity of the ICT third-party service provider overseen by the joint examination team and by the ESAs as Lead Overseers;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_3-003-b"
+        },
+        {
+          "paragraph": "003",
+          "point": "c",
+          "text": "the specific individual oversight needs related to the specific critical ICT third-party service provider, as assessed by the Lead Overseer;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_3-003-c"
+        },
+        {
+          "paragraph": "003",
+          "point": "d",
+          "text": "the stability of the composition of the joint examination team, ensuring a proper knowledge retention;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_3-003-d"
+        },
+        {
+          "paragraph": "003",
+          "point": "e",
+          "text": "the necessary skills required for the execution of the tasks by the joint examination team, considering the technical and non-technical ICT knowledge requirements;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_3-003-e"
+        },
+        {
+          "paragraph": "003",
+          "point": "f",
+          "text": "the Member States in which the critical ICT third-party service provider provides ICT services supporting critical or important functions of the financial entities, and the competent authorities which supervise the financial entities making use of those services;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_3-003-f"
+        },
+        {
+          "paragraph": "003",
+          "point": "g",
+          "text": "the different types, sizes, and numbers of financial entities to which the critical ICT third-party service provider provides ICT services supporting critical or important functions;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_3-003-g"
+        },
+        {
+          "paragraph": "003",
+          "point": "h",
+          "text": "the competent authorities which supervise the financial entities that are the most dependent on the ICT services provided by the critical ICT third-party service providers;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_3-003-h"
+        },
+        {
+          "paragraph": "003",
+          "point": "i",
+          "text": "a proportionate cross-sectoral representation of the nominating authorities of the joint examination team.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_3-003-i"
+        },
+        {
+          "paragraph": "004",
+          "point": null,
+          "text": "4. When nominating members of the joint examination team, the authorities referred to in Article 40(2) of Regulation (EU) 2022/2554 shall consider at least points (c), (d), (e), (g) and (h) of paragraph 3.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_3-004"
+        }
+      ]
+    },
+    {
+      "number": "4",
+      "title": "Change of the membership in the joint examination team",
+      "chapter": null,
+      "chapter-title": null,
+      "section": null,
+      "section-title": null,
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_4",
+      "units": [
+        {
+          "paragraph": "001",
+          "point": null,
+          "text": "Periodically, or where the Lead Overseer changes, or where material changes as specified in Article 2(2) occur, the Lead Overseer, after having consulted the members of the joint examination team, shall assess the results of the members of the joint examination team. Both the nominating authorities and Lead Overseer shall use the results of that assessment to decide whether it is appropriate to change the membership of the joint examination team.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_4-001"
+        }
+      ]
+    },
+    {
+      "number": "5",
+      "title": "Working arrangements of the members of the joint examination team",
+      "chapter": null,
+      "chapter-title": null,
+      "section": null,
+      "section-title": null,
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_5",
+      "units": [
+        {
+          "paragraph": "001",
+          "point": null,
+          "text": "1. The members of the joint examination team shall carry out their tasks identified in the individual annual oversight plan with due skill, care, and diligence, without any bias and in accordance with the instructions of the Lead Overseer coordinator referred to in Article 40(2), second subparagraph of Regulation (EU) 2022/2554.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_5-001"
+        },
+        {
+          "paragraph": "002",
+          "point": null,
+          "text": "2. When carrying out oversight tasks, the members of the joint examination team shall follow oversight procedures drafted jointly by the European Supervisory Authorities in relation to the conduct of oversight activities and any relevant operational area, including specifications relating to the use of IT tools and equipment and time management.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_5-002"
+        },
+        {
+          "paragraph": "003",
+          "point": null,
+          "text": "3. The members of the joint examination team shall follow the information and data handling specifications and instructions provided by the Lead Overseer coordinator referred to in Article 40(2), second subparagraph of Regulation (EU) 2022/2554 and shall comply with the confidentiality regime of the European Supervisory Authorities.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_5-003"
+        },
+        {
+          "paragraph": "004",
+          "point": null,
+          "text": "4. The Lead Overseer and the nominating authorities shall establish arrangements to implement the requirements laid down in this Regulation, including arrangements on the time spent and estimated costs related to the oversight activities performed by the joint examination team, training, and ethical and conduct considerations in relation to the role of the members of the joint examination team, where appropriate.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_5-004"
+        },
+        {
+          "paragraph": "005",
+          "point": null,
+          "text": "5. The Lead Overseer and the nominating authorities shall ensure that the arrangements referred to in paragraph 4 are timely implemented, reviewed, and kept up to date.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_5-005"
+        }
+      ]
+    },
+    {
+      "number": "6",
+      "title": "Entry into force",
+      "chapter": null,
+      "chapter-title": null,
+      "section": null,
+      "section-title": null,
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_6",
+      "units": [
+        {
+          "paragraph": "001",
+          "point": null,
+          "text": "This Regulation shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng#art_6-001"
+        }
+      ]
+    }
+  ],
+  "supplemental-units": [
+    {
+      "id": "recitals",
+      "title": "Recitals",
+      "coverage": "All recitals in the official source; recorded as contextual material, not independently testable obligations.",
+      "disposition": "recital",
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/420/oj/eng"
+    }
+  ]
+}

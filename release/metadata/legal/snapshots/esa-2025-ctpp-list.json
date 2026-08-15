@@ -1,0 +1,38 @@
+{
+  "$schema": "../source-snapshot.schema.json",
+  "schema-version": "1.0.0",
+  "instrument-id": "esa-2025-ctpp-list",
+  "as-of": "2026-08-15",
+  "source-uri": "https://www.eiopa.europa.eu/european-supervisory-authorities-designate-critical-ict-third-party-providers-under-digital-2025-11-18_en",
+  "source-representation-sha256": "f010b04355106c2cb0183af15b0190f8804151f1eaa845cf7113452c42ade828",
+  "normalized-content-sha256": "04f90516389b3dfe6b95303cd0a48433c427d5a7d12176edbf3b7be74b9229e9",
+  "extraction-basis": "curated-official-source-seed",
+  "articles": [
+    {
+      "number": "1",
+      "title": "Designation-list boundary",
+      "chapter": null,
+      "chapter-title": null,
+      "section": null,
+      "section-title": null,
+      "source-anchor": "https://www.eiopa.europa.eu/european-supervisory-authorities-designate-critical-ict-third-party-providers-under-digital-2025-11-18_en#section-1",
+      "units": [
+        {
+          "paragraph": "001",
+          "point": null,
+          "text": "The published list records providers designated by separate provider-specific decisions as of the snapshot date. The list can change and is not represented as the underlying designation decisions.",
+          "source-anchor": "https://www.eiopa.europa.eu/european-supervisory-authorities-designate-critical-ict-third-party-providers-under-digital-2025-11-18_en#section-1"
+        }
+      ]
+    }
+  ],
+  "supplemental-units": [
+    {
+      "id": "official-document",
+      "title": "Official Level 3 document",
+      "coverage": "The complete official document remains authoritative and is linked as a native artifact; catalog prose is a bounded status-aware engineering locator.",
+      "disposition": "informative-material",
+      "source-anchor": "https://www.eiopa.europa.eu/european-supervisory-authorities-designate-critical-ict-third-party-providers-under-digital-2025-11-18_en"
+    }
+  ]
+}

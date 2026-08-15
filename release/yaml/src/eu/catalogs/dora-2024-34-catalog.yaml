@@ -1,0 +1,161 @@
+catalog:
+  uuid: d92ba439-4848-5b10-b0bf-bb853371d835
+  metadata:
+    title: Joint Guidelines on the estimation of aggregated annual costs and losses caused by major ICT-related incidents
+    published: '2024-07-17T00:00:00Z'
+    last-modified: '2026-08-15T00:00:00Z'
+    version: 2026.08.15-esa-2024-34
+    oscal-version: 1.2.3
+    props:
+    - name: instrument-id
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: esa-2024-34
+    - name: instrument-level
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: '3'
+    - name: instrument-kind
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: joint-guidelines
+    - name: instrument-legal-effect
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: non-binding-guideline
+    - name: normative-effect
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: Level 3 supervisory-convergence guidance; not legislation and not represented as a directly binding company control.
+    - name: status
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: final
+    - name: language
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: en
+    - name: corpus-as-of
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: '2026-08-15'
+    - name: source-sha256
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: 6de17f6217ca05da100272f7bef8e6f318d860483af72891c0583611b0b11647
+    - name: source-checksum-scope
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: bounded-source-snapshot
+    - name: coverage-status
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: bounded-curated-source
+    - name: release-readiness
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: blocked-pending-review
+    - name: pending-review-count
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: '1'
+    links:
+    - href: https://www.eiopa.europa.eu/document/download/f92c9ae0-889f-45ed-89bc-7123012e0417_en?filename=JC%202024-34_Guidelines%20on%20costs%20and%20losses_DORA.pdf
+      rel: canonical
+    - href: https://www.eiopa.europa.eu/document/download/f92c9ae0-889f-45ed-89bc-7123012e0417_en?filename=JC%202024-34_Guidelines%20on%20costs%20and%20losses_DORA.pdf
+      rel: native-legal-artifact
+    remarks: This catalog is a compliance-engineering source representation. OSCAL validity does not establish DORA compliance, legal applicability, certification, or supervisory acceptance.
+  groups:
+  - id: dora-2024-34-operative-provisions
+    class: legal-structure
+    title: Operative provisions and source statements
+    props:
+    - name: instrument-id
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: esa-2024-34
+    controls:
+    - id: dora-2024-34-art-001-par-001
+      class: legal-informative-material
+      title: Article 1 — Status and scope — paragraph 1
+      props:
+      - name: label
+        value: Art. 1(1)
+      - name: legal-effect
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: informative-material
+      - name: instrument-id
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: esa-2024-34
+      - name: article
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '001'
+      - name: paragraph
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '001'
+      - name: source-unit-id
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 2024-34-art-001-par-001
+      - name: source-status
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: final
+      - name: review-decision
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: include
+      - name: review-status
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: accepted
+      - name: review-proposal-source
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: curated-source-seed
+      - name: review-method
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: curated-level3-source-unit-decision
+      - name: review-method-version
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 1.0.0
+      - name: actor
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: financial-entity
+      links:
+      - href: https://www.eiopa.europa.eu/document/download/f92c9ae0-889f-45ed-89bc-7123012e0417_en?filename=JC%202024-34_Guidelines%20on%20costs%20and%20losses_DORA.pdf#section-1
+        rel: source
+      parts:
+      - id: dora-2024-34-art-001-par-001-smt
+        name: statement
+        prose: The joint guidelines provide a supervisory-convergence method for estimating aggregated annual costs and losses caused by major ICT-related incidents. They are Level 3 guidance, not directly applicable legislation.
+    - id: dora-2024-34-art-002-par-001
+      class: legal-informative-material
+      title: Article 2 — Native reporting information — paragraph 1
+      props:
+      - name: label
+        value: Art. 2(1)
+      - name: legal-effect
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: informative-material
+      - name: instrument-id
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: esa-2024-34
+      - name: article
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '002'
+      - name: paragraph
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '001'
+      - name: source-unit-id
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 2024-34-art-002-par-001
+      - name: source-status
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: final
+      - name: review-decision
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: include
+      - name: review-status
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: accepted
+      - name: review-proposal-source
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: curated-source-seed
+      - name: review-method
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: curated-level3-source-unit-decision
+      - name: review-method-version
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 1.0.0
+      - name: actor
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: financial-entity
+      links:
+      - href: https://www.eiopa.europa.eu/document/download/f92c9ae0-889f-45ed-89bc-7123012e0417_en?filename=JC%202024-34_Guidelines%20on%20costs%20and%20losses_DORA.pdf#section-2
+        rel: source
+      parts:
+      - id: dora-2024-34-art-002-par-001-smt
+        name: statement
+        prose: Implementations should retain the guideline's calculation and reporting material in its official form and link it as an external artifact rather than treating this OSCAL paraphrase as authoritative text.

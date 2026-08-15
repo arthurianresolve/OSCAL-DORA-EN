@@ -1,0 +1,23 @@
+{
+  "$schema": "../../rules/applicability-context.schema.json",
+  "schemaVersion": "1.0.0",
+  "profile": {
+    "id": "dora-critical-provider",
+    "title": "DORA EU profile - critical ICT third-party service provider",
+    "version": "1.0.0",
+    "lastModified": "2026-08-15T00:00:00Z"
+  },
+  "actor": "critical-ict-third-party-provider",
+  "financialEntityType": null,
+  "article2Exclusion": { "excluded": false, "basis": null },
+  "memberState": null,
+  "competentAuthority": null,
+  "microenterprise": false,
+  "article16Eligible": false,
+  "groupLevel": "entity",
+  "paymentServices": false,
+  "tlptDesignated": true,
+  "criticalIctProviderDesignated": true,
+  "article45Participant": false,
+  "criticalOrImportantFunctions": true
+}

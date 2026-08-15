@@ -1,0 +1,151 @@
+{
+  "component-definition": {
+    "uuid": "24e8bb1c-dce9-4246-970f-15b3af4bd613",
+    "metadata": {
+      "title": "Full-scope financial entity - Component Definition (sanitized example)",
+      "published": "2026-08-15T00:00:00Z",
+      "last-modified": "2026-08-15T00:00:00Z",
+      "version": "1.0.0-example",
+      "oscal-version": "1.2.3",
+      "props": [
+        {
+          "name": "sample-data",
+          "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+          "value": "true"
+        },
+        {
+          "name": "scenario",
+          "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+          "value": "full-scope"
+        },
+        {
+          "name": "actor",
+          "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+          "value": "financial-entity"
+        },
+        {
+          "name": "entity-type",
+          "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+          "value": "credit-institution"
+        }
+      ],
+      "roles": [
+        {
+          "id": "system-owner",
+          "title": "Fictional system owner"
+        }
+      ],
+      "parties": [
+        {
+          "uuid": "88d5fdc6-1165-4255-a2b7-40eb38aeec22",
+          "type": "organization",
+          "name": "Fictional Financial Entity A"
+        }
+      ],
+      "responsible-parties": [
+        {
+          "role-id": "system-owner",
+          "party-uuids": [
+            "88d5fdc6-1165-4255-a2b7-40eb38aeec22"
+          ]
+        }
+      ],
+      "remarks": "This artifact is fictional and sanitized. It contains no production configuration, personal data, secrets, supervisory decision, or evidence of compliance."
+    },
+    "components": [
+      {
+        "uuid": "31ec0209-0a39-4dc3-bbd2-13d685f564e5",
+        "type": "service",
+        "title": "Fictional Enterprise Resilience Service",
+        "description": "A fictional service used to demonstrate portable DORA implementation statements. It is not a product endorsement or a deployable configuration.",
+        "purpose": "Demonstrate reusable, non-sensitive OSCAL implementation content.",
+        "props": [
+          {
+            "name": "entity-type",
+            "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+            "value": "credit-institution"
+          }
+        ],
+        "responsible-roles": [
+          {
+            "role-id": "system-owner",
+            "party-uuids": [
+              "88d5fdc6-1165-4255-a2b7-40eb38aeec22"
+            ]
+          }
+        ],
+        "control-implementations": [
+          {
+            "uuid": "28677be7-ff81-4035-b1bf-0cb8c72a44d4",
+            "source": "#24d202a3-9a03-4e26-85b1-74d09235cebc",
+            "description": "Example implementation statements for the selected DORA profile.",
+            "implemented-requirements": [
+              {
+                "uuid": "fce25404-c5e4-4c2c-b93d-d47a7c5ac53a",
+                "control-id": "dora-2022-2554-art-005-par-002-pt-a",
+                "description": "The fictional entity assigns documented ICT risk-management accountability and links the resulting records to its governance evidence index.",
+                "props": [
+                  {
+                    "name": "implementation-provenance",
+                    "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                    "value": "fictional-example"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "uuid": "6ea25036-2513-4f73-b2d0-9af565d6a1c9",
+            "source": "#eda94f7e-ad50-45fe-85a2-aa7481828a73",
+            "description": "Identifier-only ISO/IEC 27001 reuse marker; licensed control text is intentionally omitted.",
+            "implemented-requirements": [
+              {
+                "uuid": "cd78b64a-718f-46bd-8142-b765022b6507",
+                "control-id": "iso27001-2022-a-5.30",
+                "description": "Existing organizational implementation is referenced only by its ISO control identifier. Licensed text is intentionally omitted, and the reference does not establish DORA compliance.",
+                "props": [
+                  {
+                    "name": "iso-control-id",
+                    "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                    "value": "iso27001-2022-a-5.30"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "back-matter": {
+      "resources": [
+        {
+          "uuid": "24d202a3-9a03-4e26-85b1-74d09235cebc",
+          "title": "Planned resolved Full-scope financial entity DORA profile",
+          "rlinks": [
+            {
+              "href": "../../profiles/generated/dora-financial-entity-full_profile.json",
+              "media-type": "application/oscal.profile+json"
+            }
+          ]
+        },
+        {
+          "uuid": "eda94f7e-ad50-45fe-85a2-aa7481828a73",
+          "title": "ISO/IEC 27001:2022 identifier-only locator",
+          "props": [
+            {
+              "name": "licensed-text-included",
+              "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+              "value": "false"
+            }
+          ],
+          "rlinks": [
+            {
+              "href": "../../mappings/generated/iso-iec-27001-2022_identifier_catalog.json",
+              "media-type": "application/oscal.catalog+json"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

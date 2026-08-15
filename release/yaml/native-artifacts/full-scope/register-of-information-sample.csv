@@ -1,0 +1,2 @@
+artifact_id,entity_id,contract_ref,provider_ref,service_type,critical_or_important_function,data_classification,sample,contains_real_data
+DORA-NATIVE-FULL-ROI-001,FICT-FE-001,CONTRACT-EXAMPLE-001,PROVIDER-EXAMPLE-001,managed-hosting,payments-clearing,confidential,true,false

@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://arthurianresolve.github.io/OSCAL-DORA-EN/schema/secondary-crosswalk-observations.schema.json",
+  "title": "Non-authoritative DORA to ISO crosswalk observations",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["$schema", "schemaVersion", "observedAt", "policy", "sources"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "schemaVersion": { "type": "string", "const": "1.0.0" },
+    "observedAt": { "type": "string", "format": "date" },
+    "policy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["authority", "use", "prohibitedTransformations"],
+      "properties": {
+        "authority": { "type": "string", "const": "non-authoritative-secondary-observation" },
+        "use": { "type": "string" },
+        "prohibitedTransformations": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "type": "string" }
+        }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "title",
+          "publisher",
+          "url",
+          "status",
+          "authoritative",
+          "evidenceBasis",
+          "scope",
+          "granularity",
+          "isoVersion",
+          "rights",
+          "limitations"
+        ],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+          "title": { "type": "string", "minLength": 1 },
+          "publisher": { "type": "string", "minLength": 1 },
+          "url": { "type": "string", "format": "uri", "pattern": "^https://" },
+          "status": { "type": "string", "const": "unreviewed-candidate-source" },
+          "authoritative": { "type": "boolean", "const": false },
+          "evidenceBasis": { "type": "string", "minLength": 1 },
+          "observedContentSha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+          "scope": { "type": "string", "minLength": 1 },
+          "granularity": { "type": "string", "minLength": 1 },
+          "isoVersion": { "type": "string", "minLength": 1 },
+          "rights": { "type": "string", "minLength": 1 },
+          "limitations": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": { "type": "string", "minLength": 1 }
+          }
+        }
+      }
+    }
+  }
+}

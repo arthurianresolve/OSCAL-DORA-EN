@@ -1,0 +1,38 @@
+{
+  "$schema": "../source-snapshot.schema.json",
+  "schema-version": "1.0.0",
+  "instrument-id": "eu-2024-1774-corr-2025-05-15",
+  "as-of": "2026-08-15",
+  "source-uri": "https://eur-lex.europa.eu/eli/reg_del/2024/1774/corrigendum/2025-05-15/oj/eng",
+  "source-representation-sha256": "8b5ad251d584098874163c70e169e3f5cd058afc61920c9c6c7ec26d357942c2",
+  "normalized-content-sha256": "6a3d6c2fbfaf3edc77dbeac55a145c7f64e4465d3e6e4729166aac6be4a9f605",
+  "extraction-basis": "official-eur-lex-html",
+  "articles": [
+    {
+      "number": "22",
+      "title": "ICT-related incident management policy — corrected point (d)",
+      "chapter": null,
+      "chapter-title": null,
+      "section": null,
+      "section-title": null,
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1774/corrigendum/2025-05-15/oj/eng",
+      "units": [
+        {
+          "paragraph": "001",
+          "point": "d",
+          "text": "On page 23, in Article 22 (‘ICT-related incident management policy’), first subparagraph, point (d): for: ‘(d) retain all evidence relating to ICT-related incidents for a period that shall be no longer than necessary for the purposes for which the data are collected, commensurate with the criticality of the affected business functions, supporting processes, and ICT and information assets, in accordance with Article 15 of Commission Delegated Regulation (EU) 2024/1772 (12) and with any applicable retention requirement pursuant to Union law;’, read: ‘(d) retain all evidence relating to ICT-related incidents for a period that shall be no longer than necessary for the purposes for which the data are collected, commensurate with the criticality of the affected business functions, supporting processes, and ICT and information assets, in accordance with Article 8(2) of Commission Delegated Regulation (EU) 2024/1772 (12) and with any applicable retention requirement pursuant to Union law;’.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1774/corrigendum/2025-05-15/oj/eng"
+        }
+      ]
+    }
+  ],
+  "supplemental-units": [
+    {
+      "id": "recitals",
+      "title": "Recitals",
+      "coverage": "All recitals in the official source; recorded as contextual material, not independently testable obligations.",
+      "disposition": "recital",
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1774/corrigendum/2025-05-15/oj/eng"
+    }
+  ]
+}

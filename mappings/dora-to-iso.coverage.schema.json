@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://arthurianresolve.github.io/OSCAL-DORA-EN/schema/dora-to-iso-coverage.json",
+  "title": "DORA to ISO mapping disposition coverage",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "complete",
+    "releaseBlocking",
+    "sourceControlCount",
+    "coveredSourceControlCount",
+    "unreviewedSourceControlCount",
+    "equalToDecisionCount",
+    "target",
+    "sources",
+    "errors",
+    "releaseBlockers"
+  ],
+  "properties": {
+    "$schema": { "type": "string" },
+    "schemaVersion": { "const": "1.0.0" },
+    "complete": { "type": "boolean" },
+    "releaseBlocking": { "type": "boolean" },
+    "sourceControlCount": { "type": "integer", "minimum": 0 },
+    "coveredSourceControlCount": { "type": "integer", "minimum": 0 },
+    "unreviewedSourceControlCount": { "type": "integer", "minimum": 0 },
+    "equalToDecisionCount": { "type": "integer", "minimum": 0 },
+    "target": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["designation", "identifierCount", "contentPolicy"],
+      "properties": {
+        "designation": { "const": "ISO/IEC 27001:2022+A1:2024" },
+        "identifierCount": { "const": 137 },
+        "contentPolicy": { "const": "identifier-only" }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "controlId",
+          "catalog",
+          "catalogVersion",
+          "catalogSha256",
+          "dispositionCount",
+          "status"
+        ],
+        "properties": {
+          "controlId": { "type": "string", "pattern": "^dora-[a-z0-9-]+-art-[0-9]{3}-par-[0-9]{3}(?:-pt-[a-z0-9-]+)?$" },
+          "catalog": { "type": "string", "minLength": 1 },
+          "catalogVersion": { "type": "string", "minLength": 1 },
+          "catalogSha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+          "dispositionCount": { "type": "integer", "minimum": 0 },
+          "status": { "enum": ["reviewed", "unreviewed"] }
+        }
+      }
+    },
+    "errors": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/issue" }
+    },
+    "releaseBlockers": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/issue" }
+    }
+  },
+  "$defs": {
+    "issue": {
+      "type": "object",
+      "required": ["kind", "message"],
+      "properties": {
+        "kind": { "type": "string", "minLength": 1 },
+        "message": { "type": "string", "minLength": 1 },
+        "sourceControlId": { "type": "string" }
+      }
+    }
+  }
+}

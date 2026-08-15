@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<catalog xmlns="http://csrc.nist.gov/ns/oscal/1.0" uuid="2916f4bc-e47a-5ab8-a760-9b3a003c50c6">
+  <metadata>
+    <title>Joint Guidelines on oversight cooperation and information exchange between the ESAs and competent authorities under DORA</title>
+    <published>2024-11-06T00:00:00Z</published>
+    <last-modified>2026-08-15T00:00:00Z</last-modified>
+    <version>2026.08.15-esa-2024-36</version>
+    <oscal-version>1.2.3</oscal-version>
+    <prop name="instrument-id" value="esa-2024-36" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <prop name="instrument-level" value="3" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <prop name="instrument-kind" value="joint-guidelines" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <prop name="instrument-legal-effect" value="non-binding-guideline" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <prop name="normative-effect" value="Level 3 comply-or-explain guidance addressed to competent authorities; not directly binding legislation for financial entities." ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <prop name="status" value="final" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <prop name="language" value="en" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <prop name="corpus-as-of" value="2026-08-15" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <prop name="source-sha256" value="91e366e86c14110942d4c8e6727b43ce7dc1741129a650ae31d65ba35583474b" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <prop name="source-checksum-scope" value="bounded-source-snapshot" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <prop name="coverage-status" value="bounded-curated-source" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <prop name="release-readiness" value="blocked-pending-review" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <prop name="pending-review-count" value="1" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <link href="https://www.eiopa.europa.eu/publications/joint-guidelines-oversight-cooperation-and-information-exchange-between-esas-and-competent_en" rel="canonical" />
+    <link href="https://www.eiopa.europa.eu/publications/joint-guidelines-oversight-cooperation-and-information-exchange-between-esas-and-competent_en" rel="native-legal-artifact" />
+    <remarks>
+      <p>This catalog is a compliance-engineering source representation. OSCAL validity does not establish DORA compliance, legal applicability, certification, or supervisory acceptance.</p>
+    </remarks>
+  </metadata>
+  <group id="dora-2024-36-operative-provisions" class="legal-structure">
+    <title>Operative provisions and source statements</title>
+    <prop name="instrument-id" value="esa-2024-36" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <control id="dora-2024-36-art-001-par-001" class="legal-informative-material">
+      <title>Article 1 — Status and addressees — paragraph 1</title>
+      <prop name="label" value="Art. 1(1)" />
+      <prop name="legal-effect" value="informative-material" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="instrument-id" value="esa-2024-36" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="article" value="001" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="paragraph" value="001" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-unit-id" value="2024-36-art-001-par-001" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-status" value="final" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-decision" value="include" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-status" value="accepted" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-proposal-source" value="curated-source-seed" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method" value="curated-level3-source-unit-decision" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method-version" value="1.0.0" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="competent-authority" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="actor" value="european-supervisory-authorities" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="applicability-rule-id" value="critical-ict-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <link href="https://www.eiopa.europa.eu/publications/joint-guidelines-oversight-cooperation-and-information-exchange-between-esas-and-competent_en#section-1" rel="source" />
+      <part id="dora-2024-36-art-001-par-001-smt" name="statement">
+        <p>The joint guidelines support oversight cooperation and information exchange between the ESAs and competent authorities. They are Level 3 comply-or-explain guidance addressed to competent authorities, not directly binding company requirements.</p>
+      </part>
+    </control>
+  </group>
+</catalog>

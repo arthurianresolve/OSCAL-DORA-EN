@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<catalog xmlns="http://csrc.nist.gov/ns/oscal/1.0" uuid="bd1b5e23-5de5-57a8-9d4f-5151932ac90b">
+  <metadata>
+    <title>Joint ESAs questions and answers concerning DORA</title>
+    <published>2026-08-15T00:00:00Z</published>
+    <last-modified>2026-08-15T00:00:00Z</last-modified>
+    <version>2026.08.15-esa-2026-dora-qas</version>
+    <oscal-version>1.2.3</oscal-version>
+    <prop name="instrument-id" value="esa-2026-dora-qas" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <prop name="instrument-level" value="3" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <prop name="instrument-kind" value="qa-collection" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <prop name="instrument-legal-effect" value="non-binding-interpretive" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <prop name="normative-effect" value="Dynamic interpretive Q&amp;A collection with mixed final, revised, under-review and rejected statuses; no answer is promoted to legislation." ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <prop name="status" value="current-dynamic-snapshot" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <prop name="language" value="en" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <prop name="corpus-as-of" value="2026-08-15" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <prop name="source-sha256" value="694b5c73b1fe201dc3cd79d6eac7955ecd1f83e705ef8bb41176e603cef1bc09" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <prop name="source-checksum-scope" value="bounded-source-snapshot" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <prop name="coverage-status" value="bounded-dynamic-snapshot" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <prop name="release-readiness" value="blocked-pending-review" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <prop name="pending-review-count" value="1" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <prop name="dynamic-source" value="true" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <link href="https://www.eiopa.europa.eu/about/governance-structure/joint-committee/joint-qas_en" rel="canonical" />
+    <link href="https://www.eiopa.europa.eu/about/governance-structure/joint-committee/joint-qas_en" rel="native-legal-artifact" />
+    <remarks>
+      <p>This catalog is a compliance-engineering source representation. OSCAL validity does not establish DORA compliance, legal applicability, certification, or supervisory acceptance.</p>
+    </remarks>
+  </metadata>
+  <group id="dora-2026-qas-operative-provisions" class="legal-structure">
+    <title>Operative provisions and source statements</title>
+    <prop name="instrument-id" value="esa-2026-dora-qas" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <control id="dora-2026-qas-art-001-par-001" class="legal-informative-material">
+      <title>Article 1 — Dynamic Q&amp;A collection boundary — paragraph 1</title>
+      <prop name="label" value="Art. 1(1)" />
+      <prop name="legal-effect" value="informative-material" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="instrument-id" value="esa-2026-dora-qas" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="article" value="001" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="paragraph" value="001" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-unit-id" value="2026-qas-art-001-par-001" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="source-status" value="current-dynamic-snapshot" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-decision" value="include" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-status" value="accepted" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-proposal-source" value="curated-source-seed" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method" value="curated-level3-source-unit-decision" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="review-method-version" value="1.0.0" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <link href="https://www.eiopa.europa.eu/about/governance-structure/joint-committee/joint-qas_en#section-1" rel="source" />
+      <part id="dora-2026-qas-art-001-par-001-smt" name="statement">
+        <p>The Joint ESAs Q&amp;A register is dynamic and contains questions with differing statuses, including final, revised, under-review and rejected. Each answer must retain its own identifier, status and update date; the collection is non-binding interpretive material and is not a substitute for the legal acts.</p>
+      </part>
+    </control>
+  </group>
+</catalog>

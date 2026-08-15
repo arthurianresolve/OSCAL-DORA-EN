@@ -1,0 +1,38 @@
+{
+  "$schema": "../source-snapshot.schema.json",
+  "schema-version": "1.0.0",
+  "instrument-id": "esa-2024-22",
+  "as-of": "2026-08-15",
+  "source-uri": "https://www.eiopa.europa.eu/publications/esas-decision-reporting-competent-authorities-esas-information-necessary-designation-critical-ict_en",
+  "source-representation-sha256": "eb5cea7cef937ea15dbb35cac8a9541f02ccfb1cde93c8e7525328041c91fcdf",
+  "normalized-content-sha256": "fa5ab100fdee5ca08b0447181698ba0ea298acbeb85742bf2ea0f5cd1f6a3ff6",
+  "extraction-basis": "curated-official-source-seed",
+  "articles": [
+    {
+      "number": "1",
+      "title": "Reporting framework",
+      "chapter": null,
+      "chapter-title": null,
+      "section": null,
+      "section-title": null,
+      "source-anchor": "https://www.eiopa.europa.eu/publications/esas-decision-reporting-competent-authorities-esas-information-necessary-designation-critical-ict_en#section-1",
+      "units": [
+        {
+          "paragraph": "001",
+          "point": null,
+          "text": "Competent authorities report to the ESAs the information needed for critical ICT third-party provider designation using the decision's timelines, frequency, reference dates, submission, quality-assurance, revision, confidentiality and access arrangements.",
+          "source-anchor": "https://www.eiopa.europa.eu/publications/esas-decision-reporting-competent-authorities-esas-information-necessary-designation-critical-ict_en#section-1"
+        }
+      ]
+    }
+  ],
+  "supplemental-units": [
+    {
+      "id": "official-document",
+      "title": "Official Level 3 document",
+      "coverage": "The complete official document remains authoritative and is linked as a native artifact; catalog prose is a bounded status-aware engineering locator.",
+      "disposition": "informative-material",
+      "source-anchor": "https://www.eiopa.europa.eu/publications/esas-decision-reporting-competent-authorities-esas-information-necessary-designation-critical-ict_en"
+    }
+  ]
+}

@@ -1,0 +1,422 @@
+{
+  "$schema": "../source-snapshot.schema.json",
+  "schema-version": "1.0.0",
+  "instrument-id": "eu-2025-532",
+  "as-of": "2026-08-15",
+  "source-uri": "https://eur-lex.europa.eu/eli/reg_del/2025/532/oj/eng",
+  "source-representation-sha256": "7ab9fc07680ebf4996ccae9adf5d238ea84f5aa4a9de90921a251c15aaa25206",
+  "normalized-content-sha256": "371d83f7e5d5e7f16152a8013fbe9873855d555c1657e70c02abf405970c9277",
+  "extraction-basis": "official-eur-lex-html",
+  "articles": [
+    {
+      "number": "1",
+      "title": "Overall risk profile and complexity",
+      "chapter": null,
+      "chapter-title": null,
+      "section": null,
+      "section-title": null,
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/532/oj/eng#art_1",
+      "units": [
+        {
+          "paragraph": "001",
+          "point": null,
+          "text": "Financial entities shall take into account their size and their overall risk profile and the nature, scale, and elements of increased or reduced complexity of their services, activities and operations, including elements relating to:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/532/oj/eng#art_1-001"
+        },
+        {
+          "paragraph": "001",
+          "point": "a",
+          "text": "the type of ICT services that support critical or important functions covered by the contractual arrangement between the financial entity and the ICT third-party service provider;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/532/oj/eng#art_1-001-a"
+        },
+        {
+          "paragraph": "001",
+          "point": "b",
+          "text": "the type of ICT services covered by the contractual arrangement between the ICT-third party service provider and its subcontractors;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/532/oj/eng#art_1-001-b"
+        },
+        {
+          "paragraph": "001",
+          "point": "c",
+          "text": "the location of the ICT subcontractor providing ICT services that support critical or important functions or a material part thereof, or of its parent company;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/532/oj/eng#art_1-001-c"
+        },
+        {
+          "paragraph": "001",
+          "point": "d",
+          "text": "the length and complexity of the chain of subcontractors providing ICT services that support critical or important functions or material parts thereof used by the ICT third-party service provider;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/532/oj/eng#art_1-001-d"
+        },
+        {
+          "paragraph": "001",
+          "point": "e",
+          "text": "the nature of the data shared with the ICT subcontractors providing ICT services that support critical or important functions or material parts thereof;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/532/oj/eng#art_1-001-e"
+        },
+        {
+          "paragraph": "001",
+          "point": "f",
+          "text": "whether the ICT services that support critical or important functions or material parts thereof are provided by subcontractors, located within a Member State or in a third country, including the location where the ICT services are actually provided from and the location where the data are actually processed and stored;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/532/oj/eng#art_1-001-f"
+        },
+        {
+          "paragraph": "001",
+          "point": "g",
+          "text": "whether the ICT subcontractors providing ICT services that support critical or important functions or material parts thereof are part of the same group as the financial entity to which those services are provided;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/532/oj/eng#art_1-001-g"
+        },
+        {
+          "paragraph": "001",
+          "point": "h",
+          "text": "whether the ICT subcontractors providing ICT services that support critical or important functions or material parts thereof are authorised, registered or subject to supervision or oversight by a competent authority in a Member State, or are subject to the oversight framework under Chapter V, Section II, of Regulation (EU) 2022/2554;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/532/oj/eng#art_1-001-h"
+        },
+        {
+          "paragraph": "001",
+          "point": "i",
+          "text": "whether the ICT third-party service providers that support critical or important functions or material parts thereof are authorised, registered or subject to supervision or oversight by a supervisory authority from a third country;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/532/oj/eng#art_1-001-i"
+        },
+        {
+          "paragraph": "001",
+          "point": "j",
+          "text": "whether the provision of ICT services supporting critical or important functions or material parts thereof is concentrated to a single subcontractor of an ICT third-party service provider or a small number of such subcontractors;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/532/oj/eng#art_1-001-j"
+        },
+        {
+          "paragraph": "001",
+          "point": "k",
+          "text": "whether the subcontracting of ICT services that support critical or important functions or material parts would impact the transferability of those ICT services to another ICT third-party service provider;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/532/oj/eng#art_1-001-k"
+        },
+        {
+          "paragraph": "001",
+          "point": "l",
+          "text": "the potential impact of disruptions on the continuity and availability of the ICT services that support critical or important functions or material parts thereof provided by the ICT third-party service provider when using a subcontractor providing ICT services that support critical or important functions or material parts thereof.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/532/oj/eng#art_1-001-l"
+        }
+      ]
+    },
+    {
+      "number": "2",
+      "title": "Group application",
+      "chapter": null,
+      "chapter-title": null,
+      "section": null,
+      "section-title": null,
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/532/oj/eng#art_2",
+      "units": [
+        {
+          "paragraph": "001",
+          "point": null,
+          "text": "Where this Regulation applies on a sub-consolidated or consolidated basis, the parent undertaking that is responsible for providing the consolidated or sub-consolidated financial statements for the group shall ensure that the conditions for subcontracting the use of ICT services that support critical or important functions or material parts thereof, where such subcontracting is permitted under the contractual arrangements on the use of ICT services, are implemented consistently in all financial entities that are part of the group and are adequate for the effective application of this Regulation at all relevant levels.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/532/oj/eng#art_2-001"
+        }
+      ]
+    },
+    {
+      "number": "3",
+      "title": "Due diligence and risk assessment regarding the use of subcontractors that support critical or important functions",
+      "chapter": null,
+      "chapter-title": null,
+      "section": null,
+      "section-title": null,
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/532/oj/eng#art_3",
+      "units": [
+        {
+          "paragraph": "001",
+          "point": null,
+          "text": "1. A financial entity shall, before entering into a contractual arrangement with an ICT third-party service provider, decide whether that ICT third-party service provider may subcontract an ICT service that supports critical or important functions or material parts thereof. The financial entity shall only enter into such contractual arrangement where it has assessed that all of the following conditions have been complied with:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/532/oj/eng#art_3-001"
+        },
+        {
+          "paragraph": "001",
+          "point": "a",
+          "text": "the due diligence processes on the ICT third-party service provider ensure that it is able to select and assess the operational and financial abilities of potential ICT subcontractors to provide the ICT services that support critical or important functions or material parts thereof, including by participating, when required to do so by the financial entity, in digital operational resilience testing as referred to in Chapter IV of Regulation (EU) 2022/2554;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/532/oj/eng#art_3-001-a"
+        },
+        {
+          "paragraph": "001",
+          "point": "b",
+          "text": "the ICT third-party service provider is able to identify all subcontractors that provide ICT services that support critical or important functions or material parts thereof, to notify and inform the financial entity of those subcontractors, and is able to provide to the financial entity all information that may be necessary for the assessment of the conditions under this Article;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/532/oj/eng#art_3-001-b"
+        },
+        {
+          "paragraph": "001",
+          "point": "c",
+          "text": "the ICT third-party service provider ensures that the contractual arrangements with the subcontractors that provide ICT services that support critical or important functions or material parts thereof enable the financial entity to comply with its own obligations stemming from Regulation (EU) 2022/2554 and applicable Union and national legislation;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/532/oj/eng#art_3-001-c"
+        },
+        {
+          "paragraph": "001",
+          "point": "d",
+          "text": "the subcontractor grants the financial entity and competent and resolution authorities the same contractual rights of access and inspection as those granted by the ICT third-party service provider;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/532/oj/eng#art_3-001-d"
+        },
+        {
+          "paragraph": "001",
+          "point": "e",
+          "text": "without prejudice to the financial entity’s final responsibility to comply with its legal and regulatory obligations, the ICT third-party service provider itself has sufficient ability, expertise, and adequate financial, human, and technical resources to monitor the ICT risks at the level of subcontractors, including by applying appropriate information security standards and by having in place an appropriate organisational structure, risk management and internal controls, and incidents reporting and responses;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/532/oj/eng#art_3-001-e"
+        },
+        {
+          "paragraph": "001",
+          "point": "f",
+          "text": "the financial entity has sufficient abilities, expertise, and adequate financial, human and technical resources to monitor the ICT risks relating to the service supporting critical or important functions or material parts thereof that has been subcontracted, including by applying appropriate information security standards and by having in place an appropriate organisational structure and risk management, incident response, business continuity management and internal controls;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/532/oj/eng#art_3-001-f"
+        },
+        {
+          "paragraph": "001",
+          "point": "g",
+          "text": "the financial entity has assessed the impact on the financial entity’s digital operational resilience and financial soundness of a possible failure of a subcontractor that provides ICT services that support critical or important functions or a material part thereof;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/532/oj/eng#art_3-001-g"
+        },
+        {
+          "paragraph": "001",
+          "point": "h",
+          "text": "the financial entity has assessed the risks associated with the location of the potential subcontractors in relation to the ICT services that support critical or important functions or a material part thereof provided by the ICT third-party service provider;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/532/oj/eng#art_3-001-h"
+        },
+        {
+          "paragraph": "001",
+          "point": "i",
+          "text": "the financial entity has assessed the ICT concentration risks at entity level in accordance with Article 29 of Regulation (EU) 2022/2554;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/532/oj/eng#art_3-001-i"
+        },
+        {
+          "paragraph": "001",
+          "point": "j",
+          "text": "the financial entity has assessed whether there are any obstacles to the exercise of audit, inspection and access rights by the competent authorities, resolution authorities, or the financial entity, including persons appointed by them.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/532/oj/eng#art_3-001-j"
+        },
+        {
+          "paragraph": "002",
+          "point": null,
+          "text": "2. Financial entities that use ICT third-party service providers that subcontract ICT services that support critical or important functions or material parts thereof shall periodically carry out the risk assessment referred to in paragraph 1, points (f) to (j), against possible changes in their business environment, including against changes in the supported business functions, in risk assessments including ICT threats, ICT concentration risks, and geopolitical risks.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/532/oj/eng#art_3-002"
+        },
+        {
+          "paragraph": "003",
+          "point": null,
+          "text": "3. Reliance on the results of the risk assessment carried out by their ICT third-party service providers on their subcontractors in complying with the obligations set out in this article shall not limit the final responsibility of financial entities to comply with their legal and regulatory obligations under Regulation (EU) 2022/2554.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/532/oj/eng#art_3-003"
+        }
+      ]
+    },
+    {
+      "number": "4",
+      "title": "Conditions under which ICT services that support critical or important functions or a material part thereof may be subcontracted",
+      "chapter": null,
+      "chapter-title": null,
+      "section": null,
+      "section-title": null,
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/532/oj/eng#art_4",
+      "units": [
+        {
+          "paragraph": "001",
+          "point": null,
+          "text": "1. The contractual arrangement concluded between the financial entity and the ICT third-party service provider shall identify which ICT services that support critical or important functions or material parts thereof are eligible for subcontracting and under which conditions. That contract shall specify:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/532/oj/eng#art_4-001"
+        },
+        {
+          "paragraph": "001",
+          "point": "a",
+          "text": "that the ICT third-party service provider is responsible for the provision of the services provided by the subcontractors;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/532/oj/eng#art_4-001-a"
+        },
+        {
+          "paragraph": "001",
+          "point": "b",
+          "text": "that the ICT third-party service provider is required to monitor all subcontracted ICT services that support critical or important functions or material parts thereof to ensure that its contractual obligations with the financial entity are continuously met;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/532/oj/eng#art_4-001-b"
+        },
+        {
+          "paragraph": "001",
+          "point": "c",
+          "text": "the monitoring and reporting obligations of the ICT third-party service provider towards the financial entity regarding subcontractors that provide ICT services that support critical or important functions or material parts thereof;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/532/oj/eng#art_4-001-c"
+        },
+        {
+          "paragraph": "001",
+          "point": "d",
+          "text": "that the ICT third-party service provider is to assess all risks associated with the location of the current or potential subcontractors that provide ICT service that support critical or important functions or material parts thereof, and their parent company and with the location where the ICT service concerned is provided from;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/532/oj/eng#art_4-001-d"
+        },
+        {
+          "paragraph": "001",
+          "point": "e",
+          "text": "the location of data processed or stored by the subcontractor, where relevant;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/532/oj/eng#art_4-001-e"
+        },
+        {
+          "paragraph": "001",
+          "point": "f",
+          "text": "that the ICT third-party service provider is to specify in its contract with its subcontractors the monitoring and reporting obligations of that subcontractor towards the ICT third-party service provider, and where agreed, towards the financial entity;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/532/oj/eng#art_4-001-f"
+        },
+        {
+          "paragraph": "001",
+          "point": "g",
+          "text": "that the ICT third-party service provider is to ensure the continuity of the ICT services that support critical or important functions throughout the chain of subcontractors in case of failure by an ICT subcontractor to meet its contractual obligations;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/532/oj/eng#art_4-001-g"
+        },
+        {
+          "paragraph": "001",
+          "point": "h",
+          "text": "that the contractual arrangement between the ICT third-party service provider and its subcontractors contains the requirements on business contingency plans referred to in Article 30(3), point (c), of Regulation (EU) 2022/2554 and specifies the service levels to be met by the ICT subcontractors in relation to those plans;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/532/oj/eng#art_4-001-h"
+        },
+        {
+          "paragraph": "001",
+          "point": "i",
+          "text": "that the contractual arrangement between the ICT third-party service provider and its subcontractors specifies the ICT security standards and any additional security requirements referred to in Article 30(3), point (c), of Regulation (EU) 2022/2554;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/532/oj/eng#art_4-001-i"
+        },
+        {
+          "paragraph": "001",
+          "point": "j",
+          "text": "that the subcontractor is to grant to the financial entity and relevant competent and resolution authorities the same rights of access, inspection, and audit as those referred to in Article 30(3), point (e), of Regulation (EU) 2022/2554;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/532/oj/eng#art_4-001-j"
+        },
+        {
+          "paragraph": "001",
+          "point": "k",
+          "text": "that the ICT third-party service provider is to notify the financial entity of any material change to subcontracting arrangements;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/532/oj/eng#art_4-001-k"
+        },
+        {
+          "paragraph": "001",
+          "point": "l",
+          "text": "that the financial entity has the right to terminate the contract with the ICT third-party service provider when the conditions laid down in either Article 6 of this Regulation or the conditions laid down in Article 28(7) of Regulation (EU) 2022/2554 have been fulfilled.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/532/oj/eng#art_4-001-l"
+        },
+        {
+          "paragraph": "002",
+          "point": null,
+          "text": "2. Changes relative to contractual agreements between the financial entity and ICT third-party service providers that provide an ICT service supporting critical or important functions or material parts thereof, made necessary to comply with this Regulation, shall be implemented in a timely manner and as soon as it is possible. The financial entity shall document the planned timeline for the implementation.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/532/oj/eng#art_4-002"
+        }
+      ]
+    },
+    {
+      "number": "5",
+      "title": "Material changes to subcontracting arrangements of ICT services that support critical or important functions or material parts thereof",
+      "chapter": null,
+      "chapter-title": null,
+      "section": null,
+      "section-title": null,
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/532/oj/eng#art_5",
+      "units": [
+        {
+          "paragraph": "001",
+          "point": null,
+          "text": "1. The contractual arrangement shall provide that the ICT third-party service provider shall inform the financial entity about any intended material changes to its subcontracting arrangements well in time to enable the financial entity to assess:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/532/oj/eng#art_5-001"
+        },
+        {
+          "paragraph": "001",
+          "point": "a",
+          "text": "the impact on the risks it is or might be exposed to;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/532/oj/eng#art_5-001-a"
+        },
+        {
+          "paragraph": "001",
+          "point": "b",
+          "text": "whether such material changes might affect the ability of the ICT third-party service provider to meet its contractual obligations vis-a-vis the financial entity.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/532/oj/eng#art_5-001-b"
+        },
+        {
+          "paragraph": "002",
+          "point": null,
+          "text": "2. The contractual arrangement shall contain a reasonable notice period by which the financial entity is to approve or object to the changes.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/532/oj/eng#art_5-002"
+        },
+        {
+          "paragraph": "003",
+          "point": null,
+          "text": "3. The ICT third-party service provider shall only implement the material changes to its subcontracting arrangements after the financial entity has either approved or not objected to the changes by the end of the notice period.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/532/oj/eng#art_5-003"
+        },
+        {
+          "paragraph": "004",
+          "point": null,
+          "text": "4. Where the financial entity is of the opinion that the material changes referred to in paragraph 1 exceed the financial entity’s risk tolerance, the financial entity shall, before the end of the notice period:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/532/oj/eng#art_5-004"
+        },
+        {
+          "paragraph": "004",
+          "point": "a",
+          "text": "inform the ICT third-party service provider thereof;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/532/oj/eng#art_5-004-a"
+        },
+        {
+          "paragraph": "004",
+          "point": "b",
+          "text": "object to the changes and request modifications to those changes before they are implemented.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/532/oj/eng#art_5-004-b"
+        }
+      ]
+    },
+    {
+      "number": "6",
+      "title": "Termination of the contract between the financial entity and the ICT third-party service provider",
+      "chapter": null,
+      "chapter-title": null,
+      "section": null,
+      "section-title": null,
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/532/oj/eng#art_6",
+      "units": [
+        {
+          "paragraph": "001",
+          "point": null,
+          "text": "The financial entity shall have the right to provide in the contractual arrangement with the ICT third-party service provider that the contractual arrangement is to terminate in each of the following cases:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/532/oj/eng#art_6-001"
+        },
+        {
+          "paragraph": "001",
+          "point": "a",
+          "text": "the financial entity has objected to material changes to the subcontracting arrangements supporting critical or important functions and requested for modifications to those arrangements, but the ICT third-party service provider has nevertheless implemented those material changes;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/532/oj/eng#art_6-001-a"
+        },
+        {
+          "paragraph": "001",
+          "point": "b",
+          "text": "the ICT third-party service provider has implemented material changes to subcontracting arrangements supporting critical or important functions or material parts thereof before the end of the notice period without approval by the financial entity;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/532/oj/eng#art_6-001-b"
+        },
+        {
+          "paragraph": "001",
+          "point": "c",
+          "text": "the ICT third-party service provider subcontracts an ICT service that supports a critical or important function or material part thereof not explicitly permitted to be subcontracted by the contract between the financial entity and the ICT third-party service provider.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/532/oj/eng#art_6-001-c"
+        }
+      ]
+    },
+    {
+      "number": "7",
+      "title": "Entry into force",
+      "chapter": null,
+      "chapter-title": null,
+      "section": null,
+      "section-title": null,
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/532/oj/eng#art_7",
+      "units": [
+        {
+          "paragraph": "001",
+          "point": null,
+          "text": "This Regulation shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/532/oj/eng#art_7-001"
+        }
+      ]
+    }
+  ],
+  "supplemental-units": [
+    {
+      "id": "recitals",
+      "title": "Recitals",
+      "coverage": "All recitals in the official source; recorded as contextual material, not independently testable obligations.",
+      "disposition": "recital",
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/532/oj/eng"
+    }
+  ]
+}

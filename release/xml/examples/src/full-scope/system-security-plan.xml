@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<system-security-plan xmlns="http://csrc.nist.gov/ns/oscal/1.0" uuid="36500568-d500-4675-99de-1ff3e88d9bb0">
+  <metadata>
+    <title>Full-scope financial entity - System Security Plan (sanitized example)</title>
+    <published>2026-08-15T00:00:00Z</published>
+    <last-modified>2026-08-15T00:00:00Z</last-modified>
+    <version>1.0.0-example</version>
+    <oscal-version>1.2.3</oscal-version>
+    <prop name="sample-data" value="true" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <prop name="scenario" value="full-scope" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <prop name="actor" value="financial-entity" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <prop name="entity-type" value="credit-institution" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <role id="system-owner">
+      <title>Fictional system owner</title>
+    </role>
+    <party uuid="88d5fdc6-1165-4255-a2b7-40eb38aeec22" type="organization">
+      <name>Fictional Financial Entity A</name>
+    </party>
+    <responsible-party role-id="system-owner">
+      <party-uuid>88d5fdc6-1165-4255-a2b7-40eb38aeec22</party-uuid>
+    </responsible-party>
+    <remarks>
+      <p>This artifact is fictional and sanitized. It contains no production configuration, personal data, secrets, supervisory decision, or evidence of compliance.</p>
+    </remarks>
+  </metadata>
+  <import-profile href="../../../profiles/generated/dora-financial-entity-full_profile.xml" />
+  <system-characteristics>
+    <system-id identifier-type="http://ietf.org/rfc/rfc4122">27e3d6df-34d3-4b25-b553-e1113ebec8b2</system-id>
+    <system-name>Fictional Payments Platform</system-name>
+    <description>
+      <p>A sanitized reference boundary used only to demonstrate the OSCAL system lifecycle for DORA.</p>
+    </description>
+    <date-authorized>2026-01-01</date-authorized>
+    <security-sensitivity-level>moderate</security-sensitivity-level>
+    <system-information>
+      <information-type uuid="3a487f10-782e-4d70-9d34-b053a354f7f9">
+        <title>Fictional operational resilience records</title>
+        <description>
+          <p>Synthetic records that contain no customer, employee, provider, or supervisory data.</p>
+        </description>
+        <confidentiality-impact>
+          <base>fips-199-low</base>
+        </confidentiality-impact>
+        <integrity-impact>
+          <base>fips-199-moderate</base>
+        </integrity-impact>
+        <availability-impact>
+          <base>fips-199-moderate</base>
+        </availability-impact>
+      </information-type>
+    </system-information>
+    <security-impact-level>
+      <security-objective-confidentiality>low</security-objective-confidentiality>
+      <security-objective-integrity>moderate</security-objective-integrity>
+      <security-objective-availability>moderate</security-objective-availability>
+    </security-impact-level>
+    <status state="operational" />
+    <authorization-boundary>
+      <description>
+        <p>The example boundary contains only the fictional service represented by the linked component definition.</p>
+      </description>
+    </authorization-boundary>
+  </system-characteristics>
+  <system-implementation>
+    <component uuid="31ec0209-0a39-4dc3-bbd2-13d685f564e5" type="service">
+      <title>Fictional Enterprise Resilience Service</title>
+      <description>
+        <p>Instantiation of the sanitized reference component.</p>
+      </description>
+      <prop name="source-component-definition" value="full-scope_component-definition.xml" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <status state="operational" />
+      <responsible-role role-id="system-owner">
+        <party-uuid>88d5fdc6-1165-4255-a2b7-40eb38aeec22</party-uuid>
+      </responsible-role>
+    </component>
+  </system-implementation>
+  <control-implementation>
+    <description>
+      <p>Sanitized system-level implementation of one representative obligation from the imported DORA profile.</p>
+    </description>
+    <implemented-requirement uuid="8440994a-6771-44a6-a9d3-07443a96f2e0" control-id="dora-2022-2554-art-005-par-002-pt-a">
+      <prop name="external-entity-id" value="FICT-FE-001" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="iso-control-id" value="iso27001-2022-a-5.30" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="iso-reuse-claim" value="supporting-implementation-only" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <by-component uuid="db8e996b-c4df-47db-a36f-2145b09d7196" component-uuid="31ec0209-0a39-4dc3-bbd2-13d685f564e5">
+        <description>
+          <p>The fictional entity assigns documented ICT risk-management accountability and links the resulting records to its governance evidence index.</p>
+        </description>
+        <implementation-status state="partial" />
+      </by-component>
+    </implemented-requirement>
+  </control-implementation>
+  <back-matter>
+    <resource uuid="e6447342-954d-484f-b930-c07df6ba8cec">
+      <title>Full-scope financial entity component definition</title>
+      <rlink href="../../../components/src/full-scope_component-definition.xml" media-type="application/oscal.component-definition+xml">
+        <hash algorithm="SHA-256">8adedbfc46e70a697f474615d01baca524b7999af92cd42ba750d451cf14cf01</hash>
+      </rlink>
+    </resource>
+    <resource uuid="080582be-761a-4617-967a-67273a82dcd0">
+      <title>Sanitized register of information sample</title>
+      <prop name="external-artifact-id" value="DORA-NATIVE-FULL-ROI-001" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="sample-data" value="true" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <rlink href="../../../native-artifacts/full-scope/register-of-information-sample.csv" media-type="text/csv">
+        <hash algorithm="SHA-256">7292d45723cf59053ff521072d1adc8bb932ac64cd04e5342f09b1236d6969c3</hash>
+      </rlink>
+    </resource>
+    <resource uuid="3df05eaf-26f7-4f16-85a3-40a366d8817c">
+      <title>Sanitized ICT contract register sample</title>
+      <prop name="external-artifact-id" value="DORA-NATIVE-FULL-CONTRACT-001" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="sample-data" value="true" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <rlink href="../../../native-artifacts/full-scope/ict-contract-register-sample.csv" media-type="text/csv">
+        <hash algorithm="SHA-256">c02217deefb511871d9da6796511a98033520e66fd66c1d7f13ee573f451eef8</hash>
+      </rlink>
+    </resource>
+  </back-matter>
+</system-security-plan>

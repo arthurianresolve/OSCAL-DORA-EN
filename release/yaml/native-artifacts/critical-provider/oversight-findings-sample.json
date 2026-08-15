@@ -1,0 +1,9 @@
+{
+  "artifact_id": "DORA-NATIVE-CTPP-FINDINGS-001",
+  "sample": true,
+  "contains_real_data": false,
+  "provider_id": "FICT-CTPP-001",
+  "examination_id": "EXAM-EXAMPLE-001",
+  "finding": "Synthetic remediation-plan timeline was not documented.",
+  "status": "sample-open"
+}

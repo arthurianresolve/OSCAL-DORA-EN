@@ -1,0 +1,227 @@
+{
+  "format-version": 1,
+  "observed-at": "2026-08-15T00:00:00Z",
+  "extension-namespace": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+  "oscal": {
+    "version": "1.2.3",
+    "namespace": "http://csrc.nist.gov/ns/oscal/1.0",
+    "tag": "v1.2.3",
+    "release-commit": "e061961c7702afeabffdf5e59894d35e748dade1",
+    "release-page": "https://github.com/usnistgov/OSCAL/releases/tag/v1.2.3",
+    "published-at": "2026-08-07T03:33:33Z"
+  },
+  "assets": [
+    {
+      "id": "oscal-release-archive",
+      "group": "archive",
+      "role": "complete OSCAL 1.2.3 release archive",
+      "path": "v1.2.3/oscal-1.2.3.zip",
+      "url": "https://github.com/usnistgov/OSCAL/releases/download/v1.2.3/oscal-1.2.3.zip",
+      "sha256": "eefb4ec5b1383d3b15fca27e0b63bc84b8661d6ee17e4f92acb437606e9ee982",
+      "size": 749779,
+      "required": false
+    },
+    {
+      "id": "complete-xsd",
+      "group": "schema",
+      "role": "OSCAL unified XML Schema",
+      "path": "v1.2.3/schema/oscal_complete_schema.xsd",
+      "url": "https://github.com/usnistgov/OSCAL/releases/download/v1.2.3/oscal_complete_schema.xsd",
+      "sha256": "c7bccd69cfe1e7e9fbc225f5969bf021d09476fc8d3a3842250d10dc77d3f003",
+      "size": 571954,
+      "required": true
+    },
+    {
+      "id": "complete-json-schema",
+      "group": "schema",
+      "role": "OSCAL unified JSON Schema",
+      "path": "v1.2.3/schema/oscal_complete_schema.json",
+      "url": "https://github.com/usnistgov/OSCAL/releases/download/v1.2.3/oscal_complete_schema.json",
+      "sha256": "384324105c7a817af0f65b120a963146caa0e0d55d969cf0daf60e063b87a206",
+      "size": 267764,
+      "required": true
+    },
+    {
+      "id": "complete-xml-to-json",
+      "group": "converter",
+      "role": "OSCAL unified XML-to-JSON converter",
+      "path": "v1.2.3/converter/oscal_complete_xml-to-json-converter.xsl",
+      "url": "https://github.com/usnistgov/OSCAL/releases/download/v1.2.3/oscal_complete_xml-to-json-converter.xsl",
+      "sha256": "113a686bee1f3db93e2b8d8529064a4e11e38d6474aeee12419a4a916228028b",
+      "size": 1308425,
+      "required": true
+    },
+    {
+      "id": "complete-json-to-xml",
+      "group": "converter",
+      "role": "OSCAL unified JSON-to-XML converter",
+      "path": "v1.2.3/converter/oscal_complete_json-to-xml-converter.xsl",
+      "url": "https://github.com/usnistgov/OSCAL/releases/download/v1.2.3/oscal_complete_json-to-xml-converter.xsl",
+      "sha256": "16667e159815effff2b188cecafe518123e9a4bc0c74d992dd4c33680b71b9a2",
+      "size": 1726555,
+      "required": true
+    },
+    {
+      "id": "resolver-entrypoint",
+      "group": "resolver",
+      "role": "NIST OSCAL 1.2.3 profile resolver entrypoint",
+      "path": "v1.2.3/resolver/oscal-profile-RESOLVE.xsl",
+      "url": "https://raw.githubusercontent.com/usnistgov/OSCAL/e061961c7702afeabffdf5e59894d35e748dade1/src/utils/resolver-pipeline/oscal-profile-RESOLVE.xsl",
+      "sha256": "dddc744201461fd2b2980d115ab14b93afb23efff4afacdb9f41a8f717c4f118",
+      "size": 8667,
+      "required": true
+    },
+    {
+      "id": "resolver-finish",
+      "group": "resolver",
+      "role": "NIST OSCAL profile resolver stage",
+      "path": "v1.2.3/resolver/oscal-profile-resolve-finish.xsl",
+      "url": "https://raw.githubusercontent.com/usnistgov/OSCAL/e061961c7702afeabffdf5e59894d35e748dade1/src/utils/resolver-pipeline/oscal-profile-resolve-finish.xsl",
+      "sha256": "76f5fda2e7b6ccabcee948bf8fcea0369acd981c85805c1b8ddb27c4456728c2",
+      "size": 6251,
+      "required": true
+    },
+    {
+      "id": "resolver-functions",
+      "group": "resolver",
+      "role": "NIST OSCAL profile resolver library",
+      "path": "v1.2.3/resolver/oscal-profile-resolve-functions.xsl",
+      "url": "https://raw.githubusercontent.com/usnistgov/OSCAL/e061961c7702afeabffdf5e59894d35e748dade1/src/utils/resolver-pipeline/oscal-profile-resolve-functions.xsl",
+      "sha256": "03e7e609a05771fdd374c1ef5de42a4e8386063423eccce5c6540eae2311a532",
+      "size": 1231,
+      "required": true
+    },
+    {
+      "id": "resolver-merge",
+      "group": "resolver",
+      "role": "NIST OSCAL profile resolver stage",
+      "path": "v1.2.3/resolver/oscal-profile-resolve-merge.xsl",
+      "url": "https://raw.githubusercontent.com/usnistgov/OSCAL/e061961c7702afeabffdf5e59894d35e748dade1/src/utils/resolver-pipeline/oscal-profile-resolve-merge.xsl",
+      "sha256": "6e821dd0c7141e8f2fd613e72eace7d8d99991ee09c45ed0d98e5f7ba9a34056",
+      "size": 13544,
+      "required": true
+    },
+    {
+      "id": "resolver-metadata",
+      "group": "resolver",
+      "role": "NIST OSCAL profile resolver stage",
+      "path": "v1.2.3/resolver/oscal-profile-resolve-metadata.xsl",
+      "url": "https://raw.githubusercontent.com/usnistgov/OSCAL/e061961c7702afeabffdf5e59894d35e748dade1/src/utils/resolver-pipeline/oscal-profile-resolve-metadata.xsl",
+      "sha256": "900ece31e5abea6ae8229aff5886d2dff0b49b72d58cddda5dc879125c6da466",
+      "size": 5754,
+      "required": true
+    },
+    {
+      "id": "resolver-modify",
+      "group": "resolver",
+      "role": "NIST OSCAL profile resolver stage",
+      "path": "v1.2.3/resolver/oscal-profile-resolve-modify.xsl",
+      "url": "https://raw.githubusercontent.com/usnistgov/OSCAL/e061961c7702afeabffdf5e59894d35e748dade1/src/utils/resolver-pipeline/oscal-profile-resolve-modify.xsl",
+      "sha256": "9803c636884d4e2a4e8efe0bb681ac159a4c7a766c5a141df271d0faef709dd0",
+      "size": 11123,
+      "required": true
+    },
+    {
+      "id": "resolver-select",
+      "group": "resolver",
+      "role": "NIST OSCAL profile resolver stage",
+      "path": "v1.2.3/resolver/oscal-profile-resolve-select.xsl",
+      "url": "https://raw.githubusercontent.com/usnistgov/OSCAL/e061961c7702afeabffdf5e59894d35e748dade1/src/utils/resolver-pipeline/oscal-profile-resolve-select.xsl",
+      "sha256": "6df4aa33bdbd23f1c78a5de012b3799d473b2e2367e821b5f80ac9f3588ead07",
+      "size": 9354,
+      "required": true
+    },
+    {
+      "id": "resolver-message-handler",
+      "group": "resolver",
+      "role": "NIST OSCAL profile resolver library",
+      "path": "v1.2.3/resolver/message-handler.xsl",
+      "url": "https://raw.githubusercontent.com/usnistgov/OSCAL/e061961c7702afeabffdf5e59894d35e748dade1/src/utils/resolver-pipeline/message-handler.xsl",
+      "sha256": "9c79b46ca7e9f034fa29a5343aadf60ced6711b2d1408d384a77d443b32b4a22",
+      "size": 769,
+      "required": true
+    },
+    {
+      "id": "resolver-random-util",
+      "group": "resolver",
+      "role": "NIST OSCAL profile resolver library",
+      "path": "v1.2.3/resolver/random-util.xsl",
+      "url": "https://raw.githubusercontent.com/usnistgov/OSCAL/e061961c7702afeabffdf5e59894d35e748dade1/src/utils/resolver-pipeline/random-util.xsl",
+      "sha256": "e1b5d4cc25921a40a2449761c2499008529f6a920b6175be6d0c4ef4e176b3ab",
+      "size": 5971,
+      "required": true
+    },
+    {
+      "id": "resolver-custom-merge",
+      "group": "resolver",
+      "role": "NIST OSCAL profile resolver library",
+      "path": "v1.2.3/resolver/select-or-custom-merge.xsl",
+      "url": "https://raw.githubusercontent.com/usnistgov/OSCAL/e061961c7702afeabffdf5e59894d35e748dade1/src/utils/resolver-pipeline/select-or-custom-merge.xsl",
+      "sha256": "762a567910fd5f7417967d55ca620a20170b5f3647dee3d22317a34b1fc9f3c5",
+      "size": 5100,
+      "required": true
+    },
+    {
+      "id": "resolver-uuid-method",
+      "group": "resolver",
+      "role": "NIST OSCAL profile resolver library",
+      "path": "v1.2.3/resolver/uuid-method-choice.xsl",
+      "url": "https://raw.githubusercontent.com/usnistgov/OSCAL/e061961c7702afeabffdf5e59894d35e748dade1/src/utils/resolver-pipeline/uuid-method-choice.xsl",
+      "sha256": "cbaaed639225e59f7346a812c7fa2a7adfa3bc264d3d61db2040893c413fd42e",
+      "size": 5009,
+      "required": true
+    },
+    {
+      "id": "resolver-version-util",
+      "group": "resolver",
+      "role": "NIST OSCAL profile resolver library",
+      "path": "v1.2.3/resolver/version-util.xsl",
+      "url": "https://raw.githubusercontent.com/usnistgov/OSCAL/e061961c7702afeabffdf5e59894d35e748dade1/src/utils/resolver-pipeline/version-util.xsl",
+      "sha256": "13c44c0001ae9fb32f8d05b09a5b6d696413b529122a0b5d46e3935d73c6c3a4",
+      "size": 18831,
+      "required": true
+    },
+    {
+      "id": "saxon-he",
+      "group": "runtime",
+      "role": "XSLT 3 processor used by the OSCAL 1.2.3 NIST build",
+      "path": "runtime/saxon/Saxon-HE-11.5.jar",
+      "url": "https://repo1.maven.org/maven2/net/sf/saxon/Saxon-HE/11.5/Saxon-HE-11.5.jar",
+      "sha256": "77caec6ca2753321d40f5e203abdda2172b15c5d40643cafedc87e1b979da82d",
+      "size": 5098540,
+      "required": true
+    },
+    {
+      "id": "xmlresolver",
+      "group": "runtime",
+      "role": "Saxon XML resolver dependency",
+      "path": "runtime/saxon/xmlresolver-4.6.4.jar",
+      "url": "https://repo1.maven.org/maven2/org/xmlresolver/xmlresolver/4.6.4/xmlresolver-4.6.4.jar",
+      "sha256": "4a4b2be65e4d4e91cd7a15228600241bae001b9f70b01c7032af583f3b272408",
+      "size": 157695,
+      "required": true
+    },
+    {
+      "id": "xmlresolver-data",
+      "group": "runtime",
+      "role": "Saxon XML resolver catalog data",
+      "path": "runtime/saxon/xmlresolver-4.6.4-data.jar",
+      "url": "https://repo1.maven.org/maven2/org/xmlresolver/xmlresolver/4.6.4/xmlresolver-4.6.4-data.jar",
+      "sha256": "77cab8112605782e8967cbd4db3723b9132db43c86317ca379171e6b524d5eb4",
+      "size": 1027769,
+      "required": true
+    },
+    {
+      "id": "oscal-cli",
+      "group": "cli",
+      "role": "NIST Java CLI provenance pin; compatibility diagnostics only",
+      "path": "cli/v1.0.3/cli-core-1.0.3-oscal-cli.zip",
+      "url": "https://repo1.maven.org/maven2/gov/nist/secauto/oscal/tools/oscal-cli/cli-core/1.0.3/cli-core-1.0.3-oscal-cli.zip",
+      "sha256": "c90166b6f94a8b32a4c0012bb3f3d32dfa54b950aed31ac1a4902ce75fc6a57e",
+      "size": 26421611,
+      "required": false,
+      "embedded-oscal-version": "1.1.2",
+      "usage-boundary": "Not an OSCAL 1.2.3 schema authority"
+    }
+  ]
+}

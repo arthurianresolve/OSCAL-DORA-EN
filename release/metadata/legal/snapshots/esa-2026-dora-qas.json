@@ -1,0 +1,38 @@
+{
+  "$schema": "../source-snapshot.schema.json",
+  "schema-version": "1.0.0",
+  "instrument-id": "esa-2026-dora-qas",
+  "as-of": "2026-08-15",
+  "source-uri": "https://www.eiopa.europa.eu/about/governance-structure/joint-committee/joint-qas_en",
+  "source-representation-sha256": "96551c296fc09de11e870c8613cd4db6eb615c7cfda203b088db903634548a47",
+  "normalized-content-sha256": "694b5c73b1fe201dc3cd79d6eac7955ecd1f83e705ef8bb41176e603cef1bc09",
+  "extraction-basis": "curated-official-source-seed",
+  "articles": [
+    {
+      "number": "1",
+      "title": "Dynamic Q&A collection boundary",
+      "chapter": null,
+      "chapter-title": null,
+      "section": null,
+      "section-title": null,
+      "source-anchor": "https://www.eiopa.europa.eu/about/governance-structure/joint-committee/joint-qas_en#section-1",
+      "units": [
+        {
+          "paragraph": "001",
+          "point": null,
+          "text": "The Joint ESAs Q&A register is dynamic and contains questions with differing statuses, including final, revised, under-review and rejected. Each answer must retain its own identifier, status and update date; the collection is non-binding interpretive material and is not a substitute for the legal acts.",
+          "source-anchor": "https://www.eiopa.europa.eu/about/governance-structure/joint-committee/joint-qas_en#section-1"
+        }
+      ]
+    }
+  ],
+  "supplemental-units": [
+    {
+      "id": "official-document",
+      "title": "Official Level 3 document",
+      "coverage": "The complete official document remains authoritative and is linked as a native artifact; catalog prose is a bounded status-aware engineering locator.",
+      "disposition": "informative-material",
+      "source-anchor": "https://www.eiopa.europa.eu/about/governance-structure/joint-committee/joint-qas_en"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+assessment-results:
+  uuid: 817a3f05-e7c6-42ec-b405-a54b0c19ddbf
+  metadata:
+    title: Critical ICT third-party provider oversight - Assessment Results (sanitized example)
+    published: '2026-08-15T00:00:00Z'
+    last-modified: '2026-08-15T00:00:00Z'
+    version: 1.0.0-example
+    oscal-version: 1.2.3
+    props:
+    - name: sample-data
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: 'true'
+    - name: scenario
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: critical-provider
+    - name: actor
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: critical-ict-third-party-service-provider
+    - name: entity-type
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: critical-ict-third-party-service-provider
+    roles:
+    - id: assessor
+      title: Fictional assessor
+    parties:
+    - uuid: 35835cc4-cdff-4c1e-a0dc-10679d673dca
+      type: organization
+      name: Fictional Critical ICT Provider C
+    responsible-parties:
+    - role-id: assessor
+      party-uuids:
+      - 35835cc4-cdff-4c1e-a0dc-10679d673dca
+    remarks: This artifact is fictional and sanitized. It contains no production configuration, personal data, secrets, supervisory decision, or evidence of compliance.
+  import-ap:
+    href: assessment-plan.yaml
+  results:
+  - uuid: 659e6976-44cf-4b1f-bd95-c27899ff605e
+    title: Sanitized representative assessment result
+    description: Synthetic result demonstrating observation, risk, and finding traceability.
+    start: '2026-08-01T09:00:00Z'
+    end: '2026-08-01T10:00:00Z'
+    reviewed-controls:
+      control-selections:
+      - include-controls:
+        - control-id: dora-2025-295-art-003-par-001
+    observations:
+    - uuid: 08cfbddc-1c59-4fd8-922b-086488dd0536
+      title: Synthetic implementation observation
+      description: The synthetic examination found that the oversight timeline was not documented.
+      methods:
+      - EXAMINE
+      types:
+      - finding
+      subjects:
+      - subject-uuid: 00568702-3108-47a4-a20e-ff5c1656f1d5
+        type: component
+      collected: '2026-08-01T09:30:00Z'
+    risks:
+    - uuid: a622cede-199b-4008-b2cb-07cd337df078
+      title: Synthetic evidence-maintenance risk
+      description: An undocumented timeline could impair monitoring of a fictional remediation plan.
+      statement: This sample risk is illustrative and is not a risk determination about any entity.
+      status: open
+      deadline: '2026-12-31T23:59:59Z'
+      related-observations:
+      - observation-uuid: 08cfbddc-1c59-4fd8-922b-086488dd0536
+    findings:
+    - uuid: 793accb6-3068-4507-8288-c75655ece709
+      title: Synthetic representative finding
+      description: The synthetic examination found that the oversight timeline was not documented.
+      target:
+        type: objective-id
+        target-id: dora-2025-295-art-003-par-001_obj
+        description: The fictional assessment objective was not fully satisfied.
+        status:
+          state: not-satisfied
+      implementation-statement-uuid: 29856607-29a6-4f3d-b798-8519f65ff77b
+      related-observations:
+      - observation-uuid: 08cfbddc-1c59-4fd8-922b-086488dd0536
+      related-risks:
+      - risk-uuid: a622cede-199b-4008-b2cb-07cd337df078
+  back-matter:
+    resources:
+    - uuid: e6bd359f-ea35-480c-bb0a-81f0c3784254
+      title: Sanitized oversight findings sample
+      props:
+      - name: external-artifact-id
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: DORA-NATIVE-CTPP-FINDINGS-001
+      - name: sample-data
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 'true'
+      rlinks:
+      - href: ../../../native-artifacts/critical-provider/oversight-findings-sample.json
+        media-type: application/json
+        hashes:
+        - algorithm: SHA-256
+          value: f5b7183b669c65487ce64ec80b56bad2055cbfbaaba060971939f78c6d1ba022

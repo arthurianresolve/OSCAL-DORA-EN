@@ -1,0 +1,115 @@
+catalog:
+  uuid: c868b495-638c-5dfc-9ae4-9c3ea8bf223e
+  metadata:
+    title: ESAs Decision on reporting information necessary for designation of critical ICT third-party service providers
+    published: '2024-11-15T00:00:00Z'
+    last-modified: '2026-08-15T00:00:00Z'
+    version: 2026.08.15-esa-2024-22
+    oscal-version: 1.2.3
+    props:
+    - name: instrument-id
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: esa-2024-22
+    - name: instrument-level
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: '3'
+    - name: instrument-kind
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: esa-decision
+    - name: instrument-legal-effect
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: binding-on-addressees
+    - name: normative-effect
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: Administrative ESA decision governing reporting by its competent-authority addressees; not a general company obligation.
+    - name: status
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: final
+    - name: language
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: en
+    - name: corpus-as-of
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: '2026-08-15'
+    - name: source-sha256
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: fa5ab100fdee5ca08b0447181698ba0ea298acbeb85742bf2ea0f5cd1f6a3ff6
+    - name: source-checksum-scope
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: bounded-source-snapshot
+    - name: coverage-status
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: bounded-curated-source
+    - name: release-readiness
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: blocked-pending-review
+    - name: pending-review-count
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: '1'
+    links:
+    - href: https://www.eiopa.europa.eu/publications/esas-decision-reporting-competent-authorities-esas-information-necessary-designation-critical-ict_en
+      rel: canonical
+    - href: https://www.eiopa.europa.eu/publications/esas-decision-reporting-competent-authorities-esas-information-necessary-designation-critical-ict_en
+      rel: native-legal-artifact
+    remarks: This catalog is a compliance-engineering source representation. OSCAL validity does not establish DORA compliance, legal applicability, certification, or supervisory acceptance.
+  groups:
+  - id: dora-2024-22-operative-provisions
+    class: legal-structure
+    title: Operative provisions and source statements
+    props:
+    - name: instrument-id
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: esa-2024-22
+    controls:
+    - id: dora-2024-22-art-001-par-001
+      class: legal-authority-duty
+      title: Article 1 — Reporting framework — paragraph 1
+      props:
+      - name: label
+        value: Art. 1(1)
+      - name: legal-effect
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: authority-duty
+      - name: instrument-id
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: esa-2024-22
+      - name: article
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '001'
+      - name: paragraph
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '001'
+      - name: source-unit-id
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 2024-22-art-001-par-001
+      - name: source-status
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: final
+      - name: review-decision
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: include
+      - name: review-status
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: accepted
+      - name: review-proposal-source
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: curated-source-seed
+      - name: review-method
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: curated-level3-source-unit-decision
+      - name: review-method-version
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 1.0.0
+      - name: actor
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: competent-authority
+      - name: applicability-rule-id
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: critical-ict-provider
+      links:
+      - href: https://www.eiopa.europa.eu/publications/esas-decision-reporting-competent-authorities-esas-information-necessary-designation-critical-ict_en#section-1
+        rel: source
+      parts:
+      - id: dora-2024-22-art-001-par-001-smt
+        name: statement
+        prose: Competent authorities report to the ESAs the information needed for critical ICT third-party provider designation using the decision's timelines, frequency, reference dates, submission, quality-assurance, revision, confidentiality and access arrangements.

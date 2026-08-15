@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://arthurianresolve.github.io/OSCAL-DORA-EN/schema/source-snapshot.schema.json",
+  "title": "Normalized legal source snapshot",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema-version", "instrument-id", "as-of", "source-uri", "source-representation-sha256",
+    "normalized-content-sha256", "extraction-basis", "articles", "supplemental-units"
+  ],
+  "properties": {
+    "$schema": { "type": "string" },
+    "schema-version": { "const": "1.0.0" },
+    "instrument-id": { "type": "string" },
+    "as-of": { "type": "string", "format": "date" },
+    "source-uri": { "type": "string", "format": "uri" },
+    "source-representation-sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "normalized-content-sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "extraction-basis": {
+      "enum": ["official-eur-lex-html", "curated-official-source-seed"]
+    },
+    "articles": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/article" }
+    },
+    "supplemental-units": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/supplemental" }
+    }
+  },
+  "$defs": {
+    "article": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["number", "title", "chapter", "section", "source-anchor", "units"],
+      "properties": {
+        "number": { "type": "string", "pattern": "^[0-9]+$" },
+        "title": { "type": "string" },
+        "chapter": { "type": ["string", "null"] },
+        "chapter-title": { "type": ["string", "null"] },
+        "section": { "type": ["string", "null"] },
+        "section-title": { "type": ["string", "null"] },
+        "source-anchor": { "type": "string", "format": "uri" },
+        "units": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/unit" } }
+      }
+    },
+    "unit": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["paragraph", "point", "text", "source-anchor"],
+      "properties": {
+        "paragraph": { "type": "string", "pattern": "^[0-9]{3}$" },
+        "point": {
+          "anyOf": [
+            { "type": "string", "pattern": "^[a-z0-9-]+$" },
+            { "type": "null" }
+          ]
+        },
+        "text": { "type": "string", "minLength": 1 },
+        "source-anchor": { "type": "string", "format": "uri" }
+      }
+    },
+    "supplemental": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "title", "coverage", "disposition", "source-anchor"],
+      "properties": {
+        "id": { "type": "string" },
+        "title": { "type": "string" },
+        "coverage": { "type": "string" },
+        "disposition": { "enum": ["recital", "informative-material", "amendment"] },
+        "source-anchor": { "type": "string", "format": "uri" }
+      }
+    }
+  }
+}

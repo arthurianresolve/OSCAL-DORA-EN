@@ -1,0 +1,9 @@
+{
+  "artifact_id": "DORA-NATIVE-CTPP-PLAN-001",
+  "sample": true,
+  "contains_real_data": false,
+  "provider_id": "FICT-CTPP-001",
+  "examination_id": "EXAM-EXAMPLE-001",
+  "scope": "Fictional resilience testing governance",
+  "planned_start": "2026-07-01T08:00:00Z"
+}

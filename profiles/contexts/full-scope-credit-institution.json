@@ -1,0 +1,23 @@
+{
+  "$schema": "../../rules/applicability-context.schema.json",
+  "schemaVersion": "1.0.0",
+  "profile": {
+    "id": "dora-financial-entity-full",
+    "title": "DORA EU profile - full-scope credit institution",
+    "version": "1.0.0",
+    "lastModified": "2026-08-15T00:00:00Z"
+  },
+  "actor": "financial-entity",
+  "financialEntityType": "credit-institution",
+  "article2Exclusion": { "excluded": false, "basis": null },
+  "memberState": null,
+  "competentAuthority": null,
+  "microenterprise": false,
+  "article16Eligible": false,
+  "groupLevel": "entity",
+  "paymentServices": true,
+  "tlptDesignated": true,
+  "criticalIctProviderDesignated": false,
+  "article45Participant": false,
+  "criticalOrImportantFunctions": true
+}

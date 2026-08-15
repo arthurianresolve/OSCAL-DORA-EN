@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<assessment-plan xmlns="http://csrc.nist.gov/ns/oscal/1.0" uuid="14f1fc11-29c2-421a-ac90-049572fb458b">
+  <metadata>
+    <title>Critical ICT third-party provider oversight - Assessment Plan (sanitized example)</title>
+    <published>2026-08-15T00:00:00Z</published>
+    <last-modified>2026-08-15T00:00:00Z</last-modified>
+    <version>1.0.0-example</version>
+    <oscal-version>1.2.3</oscal-version>
+    <prop name="sample-data" value="true" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <prop name="scenario" value="critical-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <prop name="actor" value="critical-ict-third-party-service-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <prop name="entity-type" value="critical-ict-third-party-service-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <role id="assessor">
+      <title>Fictional assessor</title>
+    </role>
+    <party uuid="35835cc4-cdff-4c1e-a0dc-10679d673dca" type="organization">
+      <name>Fictional Critical ICT Provider C</name>
+    </party>
+    <responsible-party role-id="assessor">
+      <party-uuid>35835cc4-cdff-4c1e-a0dc-10679d673dca</party-uuid>
+    </responsible-party>
+    <remarks>
+      <p>This artifact is fictional and sanitized. It contains no production configuration, personal data, secrets, supervisory decision, or evidence of compliance.</p>
+    </remarks>
+  </metadata>
+  <import-ssp href="system-security-plan.xml" />
+  <local-definitions>
+    <activity uuid="2afc9020-db5a-4577-ae97-15dfd2530906">
+      <title>Review representative DORA implementation</title>
+      <description>
+        <p>Examine the remediation report and test retrieval of its oversight timeline.</p>
+      </description>
+      <prop name="method" value="EXAMINE" />
+      <related-controls>
+        <control-selection>
+          <include-control control-id="dora-2025-295-art-003-par-001" />
+        </control-selection>
+      </related-controls>
+      <responsible-role role-id="assessor">
+        <party-uuid>35835cc4-cdff-4c1e-a0dc-10679d673dca</party-uuid>
+      </responsible-role>
+    </activity>
+  </local-definitions>
+  <reviewed-controls>
+    <control-selection>
+      <include-control control-id="dora-2025-295-art-003-par-001" />
+    </control-selection>
+    <control-objective-selection>
+      <include-all />
+    </control-objective-selection>
+  </reviewed-controls>
+  <assessment-subject type="component">
+    <description>
+      <p>The fictional service component is the only assessment subject.</p>
+    </description>
+    <include-subject subject-uuid="00568702-3108-47a4-a20e-ff5c1656f1d5" type="component" />
+  </assessment-subject>
+  <task uuid="cd12a13c-9ccc-4866-9ad0-cad2402e9983" type="action">
+    <title>Execute the sanitized assessment activity</title>
+    <description>
+      <p>Perform the examination without accessing production systems or real evidence.</p>
+    </description>
+    <associated-activity activity-uuid="2afc9020-db5a-4577-ae97-15dfd2530906">
+      <subject type="component">
+        <include-subject subject-uuid="00568702-3108-47a4-a20e-ff5c1656f1d5" type="component" />
+      </subject>
+    </associated-activity>
+    <responsible-role role-id="assessor" />
+  </task>
+  <back-matter>
+    <resource uuid="f773f2e4-8084-40cf-9c02-fb01b66aa123">
+      <title>Sanitized oversight examination plan sample</title>
+      <prop name="external-artifact-id" value="DORA-NATIVE-CTPP-PLAN-001" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="sample-data" value="true" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <rlink href="../../../native-artifacts/critical-provider/oversight-examination-plan-sample.json" media-type="application/json">
+        <hash algorithm="SHA-256">581f846183aaccc49427bf70e6c4ef9864d58ea702158e3c43a14a9af24d9cbe</hash>
+      </rlink>
+    </resource>
+    <resource uuid="7df3116a-293d-474c-ba3a-4b166c036141">
+      <title>Sanitized oversight evidence index sample</title>
+      <prop name="external-artifact-id" value="DORA-NATIVE-CTPP-EVIDENCE-001" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="sample-data" value="true" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <rlink href="../../../native-artifacts/critical-provider/evidence-index-sample.json" media-type="application/json">
+        <hash algorithm="SHA-256">e6589218e966ba3cd664f0e35fd9d53bb2f747399771d7240c9423eb5def7001</hash>
+      </rlink>
+    </resource>
+  </back-matter>
+</assessment-plan>

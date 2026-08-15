@@ -1,0 +1,66 @@
+component-definition:
+  uuid: 9d3959de-5369-4bba-9a0d-1cef1df9f8a3
+  metadata:
+    title: Article 16 simplified-framework financial entity - Component Definition (sanitized example)
+    published: '2026-08-15T00:00:00Z'
+    last-modified: '2026-08-15T00:00:00Z'
+    version: 1.0.0-example
+    oscal-version: 1.2.3
+    props:
+    - name: sample-data
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: 'true'
+    - name: scenario
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: article-16
+    - name: actor
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: financial-entity
+    - name: entity-type
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: article-16-eligible-financial-entity
+    roles:
+    - id: system-owner
+      title: Fictional system owner
+    parties:
+    - uuid: d1f2ce15-4ccf-4f80-bd37-b4fd23ff3007
+      type: organization
+      name: Fictional Financial Entity B
+    responsible-parties:
+    - role-id: system-owner
+      party-uuids:
+      - d1f2ce15-4ccf-4f80-bd37-b4fd23ff3007
+    remarks: This artifact is fictional and sanitized. It contains no production configuration, personal data, secrets, supervisory decision, or evidence of compliance.
+  components:
+  - uuid: 55993abe-da12-4b87-8981-de826dc7336d
+    type: service
+    title: Fictional Simplified ICT Risk Service
+    description: A fictional service used to demonstrate portable DORA implementation statements. It is not a product endorsement or a deployable configuration.
+    purpose: Demonstrate reusable, non-sensitive OSCAL implementation content.
+    props:
+    - name: entity-type
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: article-16-eligible-financial-entity
+    responsible-roles:
+    - role-id: system-owner
+      party-uuids:
+      - d1f2ce15-4ccf-4f80-bd37-b4fd23ff3007
+    control-implementations:
+    - uuid: 615494fa-1ea7-4ed1-a1dd-abcf4567c539
+      source: '#8742a3b5-a9e4-4a5e-86b4-63228cc4a8ac'
+      description: Example implementation statements for the selected DORA profile.
+      implemented-requirements:
+      - uuid: 73e0517a-1101-4bdc-93cb-a67f55236084
+        control-id: dora-2022-2554-art-016-par-001
+        description: The fictional entity operates a simplified ICT risk-management process and records backup exercises in a bounded evidence index.
+        props:
+        - name: implementation-provenance
+          ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+          value: fictional-example
+  back-matter:
+    resources:
+    - uuid: 8742a3b5-a9e4-4a5e-86b4-63228cc4a8ac
+      title: Planned resolved Article 16 simplified-framework financial entity DORA profile
+      rlinks:
+      - href: ../../profiles/generated/dora-article-16_profile.yaml
+        media-type: application/oscal.profile+yaml

@@ -1,0 +1,55 @@
+{
+  "$schema": "../source-snapshot.schema.json",
+  "schema-version": "1.0.0",
+  "instrument-id": "esa-2024-34",
+  "as-of": "2026-08-15",
+  "source-uri": "https://www.eiopa.europa.eu/document/download/f92c9ae0-889f-45ed-89bc-7123012e0417_en?filename=JC%202024-34_Guidelines%20on%20costs%20and%20losses_DORA.pdf",
+  "source-representation-sha256": "b7265d0588df39b22da4b43119e69381c98bcc840befdae0da2e6b456e8034f4",
+  "normalized-content-sha256": "6de17f6217ca05da100272f7bef8e6f318d860483af72891c0583611b0b11647",
+  "extraction-basis": "curated-official-source-seed",
+  "articles": [
+    {
+      "number": "1",
+      "title": "Status and scope",
+      "chapter": null,
+      "chapter-title": null,
+      "section": null,
+      "section-title": null,
+      "source-anchor": "https://www.eiopa.europa.eu/document/download/f92c9ae0-889f-45ed-89bc-7123012e0417_en?filename=JC%202024-34_Guidelines%20on%20costs%20and%20losses_DORA.pdf#section-1",
+      "units": [
+        {
+          "paragraph": "001",
+          "point": null,
+          "text": "The joint guidelines provide a supervisory-convergence method for estimating aggregated annual costs and losses caused by major ICT-related incidents. They are Level 3 guidance, not directly applicable legislation.",
+          "source-anchor": "https://www.eiopa.europa.eu/document/download/f92c9ae0-889f-45ed-89bc-7123012e0417_en?filename=JC%202024-34_Guidelines%20on%20costs%20and%20losses_DORA.pdf#section-1"
+        }
+      ]
+    },
+    {
+      "number": "2",
+      "title": "Native reporting information",
+      "chapter": null,
+      "chapter-title": null,
+      "section": null,
+      "section-title": null,
+      "source-anchor": "https://www.eiopa.europa.eu/document/download/f92c9ae0-889f-45ed-89bc-7123012e0417_en?filename=JC%202024-34_Guidelines%20on%20costs%20and%20losses_DORA.pdf#section-2",
+      "units": [
+        {
+          "paragraph": "001",
+          "point": null,
+          "text": "Implementations should retain the guideline's calculation and reporting material in its official form and link it as an external artifact rather than treating this OSCAL paraphrase as authoritative text.",
+          "source-anchor": "https://www.eiopa.europa.eu/document/download/f92c9ae0-889f-45ed-89bc-7123012e0417_en?filename=JC%202024-34_Guidelines%20on%20costs%20and%20losses_DORA.pdf#section-2"
+        }
+      ]
+    }
+  ],
+  "supplemental-units": [
+    {
+      "id": "official-document",
+      "title": "Official Level 3 document",
+      "coverage": "The complete official document remains authoritative and is linked as a native artifact; catalog prose is a bounded status-aware engineering locator.",
+      "disposition": "informative-material",
+      "source-anchor": "https://www.eiopa.europa.eu/document/download/f92c9ae0-889f-45ed-89bc-7123012e0417_en?filename=JC%202024-34_Guidelines%20on%20costs%20and%20losses_DORA.pdf"
+    }
+  ]
+}

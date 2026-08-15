@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://arthurianresolve.github.io/OSCAL-DORA-EN/schema/inventory-observation.schema.json",
+  "title": "Pinned EIOPA DORA inventory observation",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema-version", "as-of", "source-uri", "normalization-method",
+    "normalized-link-set-sha256", "links"
+  ],
+  "properties": {
+    "$schema": { "type": "string" },
+    "schema-version": { "const": "1.0.0" },
+    "as-of": { "type": "string", "format": "date" },
+    "source-uri": { "type": "string", "format": "uri" },
+    "normalization-method": { "const": "eiopa-dora-legal-provisions-link-set-v1" },
+    "normalized-link-set-sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "links": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "format": "uri" },
+      "uniqueItems": true
+    }
+  }
+}

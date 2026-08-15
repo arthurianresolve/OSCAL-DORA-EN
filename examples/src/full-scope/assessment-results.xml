@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<assessment-results xmlns="http://csrc.nist.gov/ns/oscal/1.0" uuid="544ec9fa-517e-4f8f-a201-f6464901ccf6">
+  <metadata>
+    <title>Full-scope financial entity - Assessment Results (sanitized example)</title>
+    <published>2026-08-15T00:00:00Z</published>
+    <last-modified>2026-08-15T00:00:00Z</last-modified>
+    <version>1.0.0-example</version>
+    <oscal-version>1.2.3</oscal-version>
+    <prop name="sample-data" value="true" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <prop name="scenario" value="full-scope" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <prop name="actor" value="financial-entity" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <prop name="entity-type" value="credit-institution" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <role id="assessor">
+      <title>Fictional assessor</title>
+    </role>
+    <party uuid="28ddd7e7-38c2-4e01-9630-2a49219b81ba" type="organization">
+      <name>Fictional Financial Entity A</name>
+    </party>
+    <responsible-party role-id="assessor">
+      <party-uuid>28ddd7e7-38c2-4e01-9630-2a49219b81ba</party-uuid>
+    </responsible-party>
+    <remarks>
+      <p>This artifact is fictional and sanitized. It contains no production configuration, personal data, secrets, supervisory decision, or evidence of compliance.</p>
+    </remarks>
+  </metadata>
+  <import-ap href="assessment-plan.xml" />
+  <result uuid="3fd869cd-749f-428d-bdc1-d30dc43c0856">
+    <title>Sanitized representative assessment result</title>
+    <description>
+      <p>Synthetic result demonstrating observation, risk, and finding traceability.</p>
+    </description>
+    <start>2026-08-01T09:00:00Z</start>
+    <end>2026-08-01T10:00:00Z</end>
+    <reviewed-controls>
+      <control-selection>
+        <include-control control-id="dora-2022-2554-art-005-par-002-pt-a" />
+      </control-selection>
+    </reviewed-controls>
+    <observation uuid="2dafb5a7-e6b2-4646-b5a1-9d49db56261f">
+      <title>Synthetic implementation observation</title>
+      <description>
+        <p>The synthetic exercise found that one governance record lacked its scheduled review date.</p>
+      </description>
+      <method>EXAMINE</method>
+      <type>finding</type>
+      <subject subject-uuid="31ec0209-0a39-4dc3-bbd2-13d685f564e5" type="component" />
+      <collected>2026-08-01T09:30:00Z</collected>
+    </observation>
+    <risk uuid="02b8558e-6323-49c9-87f1-e8d3a001cf9d">
+      <title>Synthetic evidence-maintenance risk</title>
+      <description>
+        <p>A missing review date could allow a fictional governance record to become stale.</p>
+      </description>
+      <statement>
+        <p>This sample risk is illustrative and is not a risk determination about any entity.</p>
+      </statement>
+      <status>open</status>
+      <deadline>2026-12-31T23:59:59Z</deadline>
+      <related-observation observation-uuid="2dafb5a7-e6b2-4646-b5a1-9d49db56261f" />
+    </risk>
+    <finding uuid="a2d99510-732e-4bab-add8-375d9f8b9232">
+      <title>Synthetic representative finding</title>
+      <description>
+        <p>The synthetic exercise found that one governance record lacked its scheduled review date.</p>
+      </description>
+      <target type="objective-id" target-id="dora-2022-2554-art-005-par-002-pt-a_obj">
+        <description>
+          <p>The fictional assessment objective was not fully satisfied.</p>
+        </description>
+        <status state="not-satisfied" />
+      </target>
+      <implementation-statement-uuid>db8e996b-c4df-47db-a36f-2145b09d7196</implementation-statement-uuid>
+      <related-observation observation-uuid="2dafb5a7-e6b2-4646-b5a1-9d49db56261f" />
+      <associated-risk risk-uuid="02b8558e-6323-49c9-87f1-e8d3a001cf9d" />
+    </finding>
+  </result>
+  <back-matter>
+    <resource uuid="d5222187-2a94-46e8-9312-8c5ce513c25d">
+      <title>Sanitized major ICT incident report sample</title>
+      <prop name="external-artifact-id" value="DORA-NATIVE-FULL-INCIDENT-001" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="sample-data" value="true" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <rlink href="../../../native-artifacts/full-scope/major-ict-incident-report-sample.json" media-type="application/json">
+        <hash algorithm="SHA-256">4f69661481c9ec173a0c61bd748ce7aea9ae8a859423a5bedd36f43aedf8c3f3</hash>
+      </rlink>
+    </resource>
+  </back-matter>
+</assessment-results>

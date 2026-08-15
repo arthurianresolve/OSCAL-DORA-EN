@@ -1,0 +1,66 @@
+component-definition:
+  uuid: b3cfc14c-68ef-4d06-af12-80946c5078b4
+  metadata:
+    title: Critical ICT third-party provider oversight - Component Definition (sanitized example)
+    published: '2026-08-15T00:00:00Z'
+    last-modified: '2026-08-15T00:00:00Z'
+    version: 1.0.0-example
+    oscal-version: 1.2.3
+    props:
+    - name: sample-data
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: 'true'
+    - name: scenario
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: critical-provider
+    - name: actor
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: critical-ict-third-party-service-provider
+    - name: entity-type
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: critical-ict-third-party-service-provider
+    roles:
+    - id: system-owner
+      title: Fictional system owner
+    parties:
+    - uuid: 65bcab62-6fd8-4618-a8bf-b50f7ac4cae8
+      type: organization
+      name: Fictional Critical ICT Provider C
+    responsible-parties:
+    - role-id: system-owner
+      party-uuids:
+      - 65bcab62-6fd8-4618-a8bf-b50f7ac4cae8
+    remarks: This artifact is fictional and sanitized. It contains no production configuration, personal data, secrets, supervisory decision, or evidence of compliance.
+  components:
+  - uuid: 00568702-3108-47a4-a20e-ff5c1656f1d5
+    type: service
+    title: Fictional Oversight Evidence Service
+    description: A fictional service used to demonstrate portable DORA implementation statements. It is not a product endorsement or a deployable configuration.
+    purpose: Demonstrate reusable, non-sensitive OSCAL implementation content.
+    props:
+    - name: entity-type
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: critical-ict-third-party-service-provider
+    responsible-roles:
+    - role-id: system-owner
+      party-uuids:
+      - 65bcab62-6fd8-4618-a8bf-b50f7ac4cae8
+    control-implementations:
+    - uuid: 539a9016-69b5-4506-9ed9-f6f1edf2c823
+      source: '#65e2437b-7b1f-4ad9-be48-28761c0cc887'
+      description: Example implementation statements for the selected DORA profile.
+      implemented-requirements:
+      - uuid: b5ee2997-6cc2-418b-9c02-43d40edde2ed
+        control-id: dora-2025-295-art-003-par-001
+        description: The fictional provider maintains a remediation-reporting service through which a plan and its Lead Overseer timeline can be recorded and retrieved.
+        props:
+        - name: implementation-provenance
+          ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+          value: fictional-example
+  back-matter:
+    resources:
+    - uuid: 65e2437b-7b1f-4ad9-be48-28761c0cc887
+      title: Planned resolved Critical ICT third-party provider oversight DORA profile
+      rlinks:
+      - href: ../../profiles/generated/dora-critical-provider_profile.yaml
+        media-type: application/oscal.profile+yaml

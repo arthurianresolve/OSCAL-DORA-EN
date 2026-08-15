@@ -1,0 +1,119 @@
+catalog:
+  uuid: 98b51c31-0b5d-552d-b657-0cec5e48d447
+  metadata:
+    title: Corrigendum to Commission Delegated Regulation (EU) 2024/1774
+    published: '2025-05-15T00:00:00Z'
+    last-modified: '2026-08-15T00:00:00Z'
+    version: 2026.08.15-eu-2024-1774-corr-2025-05-15
+    oscal-version: 1.2.3
+    props:
+    - name: instrument-id
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: eu-2024-1774-corr-2025-05-15
+    - name: instrument-level
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: '2'
+    - name: instrument-kind
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: corrigendum
+    - name: instrument-legal-effect
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: binding-corrigendum
+    - name: normative-effect
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: Binding correction replacing the Article 22(d) cross-reference to Article 15 of Regulation 2024/1772 with Article 8(2).
+    - name: status
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: in-force
+    - name: language
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: en
+    - name: corpus-as-of
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: '2026-08-15'
+    - name: source-sha256
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: 6a3d6c2fbfaf3edc77dbeac55a145c7f64e4465d3e6e4729166aac6be4a9f605
+    - name: source-checksum-scope
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: normalized-extracted-source-units
+    - name: coverage-status
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: complete-operative-text
+    - name: release-readiness
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: blocked-pending-review
+    - name: pending-review-count
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: '2'
+    - name: effective-from
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: '2025-05-15'
+    - name: corrects
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: eu-2024-1774
+    links:
+    - href: https://eur-lex.europa.eu/eli/reg_del/2024/1774/corrigendum/2025-05-15/oj/eng
+      rel: canonical
+    remarks: This catalog is a compliance-engineering source representation. OSCAL validity does not establish DORA compliance, legal applicability, certification, or supervisory acceptance.
+  groups:
+  - id: dora-2024-1774-corr-2025-05-15-operative-provisions
+    class: legal-structure
+    title: Operative provisions and source statements
+    props:
+    - name: instrument-id
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: eu-2024-1774-corr-2025-05-15
+    controls:
+    - id: dora-2024-1774-corr-2025-05-15-art-022-par-001-pt-d
+      class: legal-amendment
+      title: Article 22 — ICT-related incident management policy — corrected point (d) — point d
+      props:
+      - name: label
+        value: Art. 22(1)(d)
+      - name: legal-effect
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: amendment
+      - name: instrument-id
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: eu-2024-1774-corr-2025-05-15
+      - name: article
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '022'
+      - name: paragraph
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '001'
+      - name: point
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: d
+      - name: source-unit-id
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 2024-1774-corr-2025-05-15-art-022-par-001-pt-d
+      - name: source-status
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: in-force
+      - name: review-decision
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: include
+      - name: review-status
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: pending-review
+      - name: review-proposal-source
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: machine-proposed
+      - name: review-method
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: deterministic-modality-actor-applicability-classifier
+      - name: review-method-version
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 1.0.0
+      - name: effective-from
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '2025-05-15'
+      links:
+      - href: https://eur-lex.europa.eu/eli/reg_del/2024/1774/corrigendum/2025-05-15/oj/eng
+        rel: source
+      parts:
+      - id: dora-2024-1774-corr-2025-05-15-art-022-par-001-pt-d-smt
+        name: statement
+        prose: 'On page 23, in Article 22 (‘ICT-related incident management policy’), first subparagraph, point (d): for: ‘(d) retain all evidence relating to ICT-related incidents for a period that shall be no longer than necessary for the purposes for which the data are collected, commensurate with the criticality of the affected business functions, supporting processes, and ICT and information assets, in accordance with Article 15 of Commission Delegated Regulation (EU) 2024/1772 (12) and with any applicable retention requirement pursuant to Union law;’, read: ‘(d) retain all evidence relating to ICT-related incidents for a period that shall be no longer than necessary for the purposes for which the data are collected, commensurate with the criticality of the affected business functions, supporting processes, and ICT and information assets, in accordance with Article 8(2) of Commission Delegated Regulation (EU) 2024/1772 (12) and with any applicable retention requirement pursuant to Union law;’.'

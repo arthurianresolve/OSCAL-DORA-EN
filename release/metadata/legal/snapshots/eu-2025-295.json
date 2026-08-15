@@ -1,0 +1,669 @@
+{
+  "$schema": "../source-snapshot.schema.json",
+  "schema-version": "1.0.0",
+  "instrument-id": "eu-2025-295",
+  "as-of": "2026-08-15",
+  "source-uri": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng",
+  "source-representation-sha256": "f6a1a76c6a0a88292bde91d340a6196045792ec637cb930b9592e13474f6b487",
+  "normalized-content-sha256": "5baea2189850adcd10b7a1345bfb9186a43a960aaf7eb59578db9f5a468b2e9d",
+  "extraction-basis": "official-eur-lex-html",
+  "articles": [
+    {
+      "number": "1",
+      "title": "Information to be provided by ICT third-party service provider in the application to be designated as critical",
+      "chapter": null,
+      "chapter-title": null,
+      "section": null,
+      "section-title": null,
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_1",
+      "units": [
+        {
+          "paragraph": "001",
+          "point": null,
+          "text": "1. The information and communication technology (ICT) third-party service provider shall submit the following information in the reasoned application for a voluntary request under Article 31(11) of Regulation (EU) 2022/2554 to be designated as critical pursuant to Article 31(1), point (a), of Regulation (EU) 2022/2554:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_1-001"
+        },
+        {
+          "paragraph": "001",
+          "point": "a",
+          "text": "name of the legal entity;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_1-001-a"
+        },
+        {
+          "paragraph": "001",
+          "point": "b",
+          "text": "legal entity identification code;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_1-001-b"
+        },
+        {
+          "paragraph": "001",
+          "point": "c",
+          "text": "name of contact person and contact details of the critical ICT third-party service provider;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_1-001-c"
+        },
+        {
+          "paragraph": "001",
+          "point": "d",
+          "text": "country where the legal entity has registered office;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_1-001-d"
+        },
+        {
+          "paragraph": "001",
+          "point": "e",
+          "text": "description of the corporate structure including at least information on its parent company and other related undertakings providing ICT services to Union financial entities. That information shall include where applicable;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_1-001-e"
+        },
+        {
+          "paragraph": "001",
+          "point": "e-i",
+          "text": "name of the legal entities;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_1-001-e-i"
+        },
+        {
+          "paragraph": "001",
+          "point": "e-ii",
+          "text": "legal entity identification code;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_1-001-e-ii"
+        },
+        {
+          "paragraph": "001",
+          "point": "e-iii",
+          "text": "country where the legal entity has registered office;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_1-001-e-iii"
+        },
+        {
+          "paragraph": "001",
+          "point": "i",
+          "text": "name of the legal entities;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_1-001-i"
+        },
+        {
+          "paragraph": "001",
+          "point": "ii",
+          "text": "legal entity identification code;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_1-001-ii"
+        },
+        {
+          "paragraph": "001",
+          "point": "iii",
+          "text": "country where the legal entity has registered office;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_1-001-iii"
+        },
+        {
+          "paragraph": "001",
+          "point": "f",
+          "text": "an estimation of the market share of the ICT third-party service provider in the Union financial sector and estimation of the market share per type of financial entity as referred to in Article 2(1) of Regulation (EU) 2022/2554 as of the year of submission of the application to be designated as critical and the year before that application;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_1-001-f"
+        },
+        {
+          "paragraph": "001",
+          "point": "g",
+          "text": "a description of each ICT service provided to Union financial entities including:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_1-001-g"
+        },
+        {
+          "paragraph": "001",
+          "point": "g-i",
+          "text": "a description of the nature of business and the type of ICT services provided to financial entities;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_1-001-g-i"
+        },
+        {
+          "paragraph": "001",
+          "point": "g-ii",
+          "text": "a list of the functions of financial entities supported by the ICT services provided, where available;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_1-001-g-ii"
+        },
+        {
+          "paragraph": "001",
+          "point": "g-iii",
+          "text": "information whether the ICT services provided to financial entities support critical or important functions, where available;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_1-001-g-iii"
+        },
+        {
+          "paragraph": "001",
+          "point": "i-02",
+          "text": "a description of the nature of business and the type of ICT services provided to financial entities;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_1-001-i"
+        },
+        {
+          "paragraph": "001",
+          "point": "ii-02",
+          "text": "a list of the functions of financial entities supported by the ICT services provided, where available;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_1-001-ii"
+        },
+        {
+          "paragraph": "001",
+          "point": "iii-02",
+          "text": "information whether the ICT services provided to financial entities support critical or important functions, where available;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_1-001-iii"
+        },
+        {
+          "paragraph": "001",
+          "point": "h",
+          "text": "a list of financial entities that make use of the ICT services provided by the ICT third-party service provider, including the following information for each of the financial entity serviced, where available:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_1-001-h"
+        },
+        {
+          "paragraph": "001",
+          "point": "h-i",
+          "text": "name of the legal entity;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_1-001-h-i"
+        },
+        {
+          "paragraph": "001",
+          "point": "h-ii",
+          "text": "legal entity identification code, where known to the ICT third-party service provider;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_1-001-h-ii"
+        },
+        {
+          "paragraph": "001",
+          "point": "h-iii",
+          "text": "type of financial entity as specified in Article 2(1) of Regulation (EU) 2022/2554;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_1-001-h-iii"
+        },
+        {
+          "paragraph": "001",
+          "point": "h-iv",
+          "text": "the geographic location from which the ICT services are provided to that specific legal entity;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_1-001-h-iv"
+        },
+        {
+          "paragraph": "001",
+          "point": "i-03",
+          "text": "name of the legal entity;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_1-001-i"
+        },
+        {
+          "paragraph": "001",
+          "point": "ii-03",
+          "text": "legal entity identification code, where known to the ICT third-party service provider;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_1-001-ii"
+        },
+        {
+          "paragraph": "001",
+          "point": "iii-03",
+          "text": "type of financial entity as specified in Article 2(1) of Regulation (EU) 2022/2554;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_1-001-iii"
+        },
+        {
+          "paragraph": "001",
+          "point": "iv",
+          "text": "the geographic location from which the ICT services are provided to that specific legal entity;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_1-001-iv"
+        },
+        {
+          "paragraph": "001",
+          "point": "i-04",
+          "text": "a list of the critical ICT third-party service providers included in the latest available list of such providers published by the ESAs pursuant to Article 31(9) of Regulation (EU) 2022/2554 that rely on the services provided by the applicant where available;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_1-001-i"
+        },
+        {
+          "paragraph": "001",
+          "point": "j",
+          "text": "a self-assessment as regards the following:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_1-001-j"
+        },
+        {
+          "paragraph": "001",
+          "point": "j-i",
+          "text": "the degree of substitutability for each ICT service provided by the applicant considering the following:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_1-001-j-i"
+        },
+        {
+          "paragraph": "001",
+          "point": "j-ii",
+          "text": "knowledge about the availability of the alternative ICT third-party service providers to provide the same ICT services as the ICT third-party service provider submitting the application;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_1-001-j-ii"
+        },
+        {
+          "paragraph": "001",
+          "point": "i-05",
+          "text": "the degree of substitutability for each ICT service provided by the applicant considering the following:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_1-001-i"
+        },
+        {
+          "paragraph": "001",
+          "point": "ii-04",
+          "text": "knowledge about the availability of the alternative ICT third-party service providers to provide the same ICT services as the ICT third-party service provider submitting the application;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_1-001-ii"
+        },
+        {
+          "paragraph": "001",
+          "point": "k",
+          "text": "information on a future business strategy in relation to the provision of ICT services and infrastructure to financial entities in the Union, including any planned changes in the group or management structure, entry into new markets or activities;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_1-001-k"
+        },
+        {
+          "paragraph": "001",
+          "point": "l",
+          "text": "identification of the subcontractors of the ICT third-party service provider which have been designated as critical ICT third-party service providers;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_1-001-l"
+        },
+        {
+          "paragraph": "001",
+          "point": "m",
+          "text": "any other reasons relevant for the ICT third-party service provider’s application to be designated as critical.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_1-001-m"
+        },
+        {
+          "paragraph": "002",
+          "point": null,
+          "text": "2. Where the ICT third-party service provider belongs to a group, the information referred to in paragraph 1 shall be provided in relation to the ICT services provided by the group as a whole.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_1-002"
+        }
+      ]
+    },
+    {
+      "number": "2",
+      "title": "Content, structure and format of the information to be submitted, disclosed or reported by critical ICT third-party service providers",
+      "chapter": null,
+      "chapter-title": null,
+      "section": null,
+      "section-title": null,
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_2",
+      "units": [
+        {
+          "paragraph": "001",
+          "point": null,
+          "text": "1. Critical ICT third-party service providers shall provide to the Lead Overseer, upon its request, any information that is necessary by the Lead Overseer to carry out its oversight duties in accordance with the requirements of Regulation (EU) 2022/2554.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_2-001"
+        },
+        {
+          "paragraph": "002",
+          "point": null,
+          "text": "2. The information referred to in paragraph 1 includes, inter alia, the following:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_2-002"
+        },
+        {
+          "paragraph": "002",
+          "point": "a",
+          "text": "information about the arrangements, and copies of contractual documents, between:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_2-002-a"
+        },
+        {
+          "paragraph": "002",
+          "point": "a-i",
+          "text": "the critical ICT third-party service provider and the financial entities referred to in Article 2(1) of Regulation (EU) 2022/2554;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_2-002-a-i"
+        },
+        {
+          "paragraph": "002",
+          "point": "a-ii",
+          "text": "the critical ICT third-party service provider and its subcontractors with a view to capture the technological value chain of the ICT services provided to the financial entities in the Union;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_2-002-a-ii"
+        },
+        {
+          "paragraph": "002",
+          "point": "i",
+          "text": "the critical ICT third-party service provider and the financial entities referred to in Article 2(1) of Regulation (EU) 2022/2554;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_2-002-i"
+        },
+        {
+          "paragraph": "002",
+          "point": "ii",
+          "text": "the critical ICT third-party service provider and its subcontractors with a view to capture the technological value chain of the ICT services provided to the financial entities in the Union;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_2-002-ii"
+        },
+        {
+          "paragraph": "002",
+          "point": "b",
+          "text": "information about the organisational and group structure of the critical ICT third-party service provider, including identification of all entities belonging to the same group that directly or indirectly provide ICT services to financial entities in the Union;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_2-002-b"
+        },
+        {
+          "paragraph": "002",
+          "point": "c",
+          "text": "information about the major shareholders, including their structure and geographical spread, of any of the following:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_2-002-c"
+        },
+        {
+          "paragraph": "002",
+          "point": "c-i",
+          "text": "entities that hold, solely or jointly with their linked entities, 25 % or more of the capital or voting rights of the critical ICT third-party service provider;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_2-002-c-i"
+        },
+        {
+          "paragraph": "002",
+          "point": "c-ii",
+          "text": "entities that hold the right to appoint or remove a majority of the members of the administrative, management, or supervisory body of the critical ICT third-party service provider;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_2-002-c-ii"
+        },
+        {
+          "paragraph": "002",
+          "point": "c-iii",
+          "text": "entities that control, pursuant to an agreement, a majority of shareholders’ or members’ voting rights in the critical ICT third-party service provider;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_2-002-c-iii"
+        },
+        {
+          "paragraph": "002",
+          "point": "i-02",
+          "text": "entities that hold, solely or jointly with their linked entities, 25 % or more of the capital or voting rights of the critical ICT third-party service provider;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_2-002-i"
+        },
+        {
+          "paragraph": "002",
+          "point": "ii-02",
+          "text": "entities that hold the right to appoint or remove a majority of the members of the administrative, management, or supervisory body of the critical ICT third-party service provider;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_2-002-ii"
+        },
+        {
+          "paragraph": "002",
+          "point": "iii",
+          "text": "entities that control, pursuant to an agreement, a majority of shareholders’ or members’ voting rights in the critical ICT third-party service provider;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_2-002-iii"
+        },
+        {
+          "paragraph": "002",
+          "point": "d",
+          "text": "information about the critical ICT third-party service provider’s market share per type of services, in the relevant markets where it operates;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_2-002-d"
+        },
+        {
+          "paragraph": "002",
+          "point": "e",
+          "text": "information about the internal governance arrangements of the critical ICT third-party service provider, including the structure with lines of governance responsibility and accountability rules;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_2-002-e"
+        },
+        {
+          "paragraph": "002",
+          "point": "f",
+          "text": "the meeting minutes of the critical ICT third-party service provider’s management body and any other internal relevant committees, which relate in any way to activities and risks concerning ICT third-party services supporting functions of financial entities within the Union;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_2-002-f"
+        },
+        {
+          "paragraph": "002",
+          "point": "g",
+          "text": "information about the ICT security of the critical ICT third-party service provider, including relevant strategies, objectives, policies, procedures, protocols, processes, control measures to protect sensitive data, access controls, encryption practices, incident response plans, and information about compliance with all relevant regulations and national and international standards where applicable;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_2-002-g"
+        },
+        {
+          "paragraph": "002",
+          "point": "h",
+          "text": "information about technical and organisational measures to ensure data protection and data confidentiality, including personal and non-personal data, implemented control measures to protect sensitive data, access controls, encryption practices, data breach response plan; when in regards processing of personal data the ICT third-party service provider is subject to laws from third-countries, including third-country government access request, list of the countries and the laws applicable:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_2-002-h"
+        },
+        {
+          "paragraph": "002",
+          "point": "i-03",
+          "text": "information about the mechanisms the critical ICT third-party service provider offers to the Union financial entities for data portability, application portability and interoperability;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_2-002-i"
+        },
+        {
+          "paragraph": "002",
+          "point": "j",
+          "text": "information about the location of the data centres and ICT production centres used for the purposes of providing services to the financial entities, including a list of all relevant premises and facilities of the critical ICT third-party service provider, including outside the Union;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_2-002-j"
+        },
+        {
+          "paragraph": "002",
+          "point": "k",
+          "text": "information about provision of services by the critical ICT third-party service provider from third countries, including information on relevant legal provisions applicable to personal and non-personal data processed by the ICT third-party service provider;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_2-002-k"
+        },
+        {
+          "paragraph": "002",
+          "point": "l",
+          "text": "information about measures taken to address risks arising from the provision of ICT services by the critical ICT third-party service provider and their subcontractors from third-countries;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_2-002-l"
+        },
+        {
+          "paragraph": "002",
+          "point": "m",
+          "text": "information about the risk management framework and the incident management framework, including policies, procedures, tools, mechanisms, and governance arrangements of the critical ICT third-party service provider and of its subcontractors, including list and description of major incidents with direct or indirect impact on financial entities within the Union, including relevant details to determine the significance of the incident on financial entities and assess possible cross-border impacts;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_2-002-m"
+        },
+        {
+          "paragraph": "002",
+          "point": "n",
+          "text": "information about the change management framework, including policies, procedures, and controls of the critical ICT third-party service provider and its subcontractors;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_2-002-n"
+        },
+        {
+          "paragraph": "002",
+          "point": "o",
+          "text": "information about the overall response and recovery framework of the critical ICT third-party service provider, including business continuity plans and related arrangements and procedures, software development lifecycle policy, response and recovery plans and related arrangements and procedures, backup policies arrangements and procedures;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_2-002-o"
+        },
+        {
+          "paragraph": "002",
+          "point": "p",
+          "text": "information about performance monitoring, security monitoring, and incident tracking as well as information about reporting mechanisms related to service performance, incidents, and compliance with agreed-upon service level agreements (SLAs) and service level objectives (SLOs) or similar arrangements between critical ICT third-party service providers and financial entities in the Union;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_2-002-p"
+        },
+        {
+          "paragraph": "002",
+          "point": "q",
+          "text": "information about the ICT third-party management framework of the critical ICT third-party service provider, including strategies, policies, procedures, processes, and controls including details on the due diligence and risk assessment performed by the critical ICT third-party service provider on its subcontractors before entering into an agreement with them and to monitor the relationship covering all relevant ICT and counterparty risks;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_2-002-q"
+        },
+        {
+          "paragraph": "002",
+          "point": "r",
+          "text": "extractions from the monitoring and scanning systems of the critical ICT third-party service provider and of its subcontractors, covering but not limited to network monitoring, server monitoring, application monitoring, security monitoring, vulnerability scanning, log management, performance monitoring, incident management and measurements against reliability goals, such as SLOs;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_2-002-r"
+        },
+        {
+          "paragraph": "002",
+          "point": "s",
+          "text": "extractions from any production, pre-production and test system or application used by the critical ICT third-party service provider and its subcontractors, to provide directly or indirectly services to financial entities in the Union;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_2-002-s"
+        },
+        {
+          "paragraph": "002",
+          "point": "t",
+          "text": "compliance and available audit reports as well as any relevant audit findings, including audits performed by national authorities in the Union and outside the Union where cooperation agreements with the relevant authorities provide for such information exchange, or certifications achieved by the critical ICT third-party service provider or its subcontractors, including reports from internal and external auditors, certifications, or compliance assessments with industry-specific standards. This includes information about any type of available independent testing of the resilience of the ICT systems of the critical ICT third-party service provider, including any type of threat led penetration testing carried out by the ICT third-party service provider;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_2-002-t"
+        },
+        {
+          "paragraph": "002",
+          "point": "u",
+          "text": "information about any assessments carried out by the critical ICT third-party service provider upon its request or on its behalf evaluating the suitability and integrity of individuals holding key positions within the critical ICT third-party service provider;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_2-002-u"
+        },
+        {
+          "paragraph": "002",
+          "point": "v",
+          "text": "information about any remediation plan to address recommendations pursuant to Article 3, and relevant related information to confirm remedies have been implemented;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_2-002-v"
+        },
+        {
+          "paragraph": "002",
+          "point": "w",
+          "text": "information about available employee training schemes and security awareness programs, including, where relevant, information on investments, resources and methods of the critical ICT third-party service provider in training its staff to handle sensitive financial data and maintain high levels of security;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_2-002-w"
+        },
+        {
+          "paragraph": "002",
+          "point": "x",
+          "text": "information about the activities of the critical ICT third-party service provider and financial statements, including information on the budget and resources related to ICT and security.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_2-002-x"
+        }
+      ]
+    },
+    {
+      "number": "3",
+      "title": "Information from critical ICT third-party service providers after the issuance of recommendations",
+      "chapter": null,
+      "chapter-title": null,
+      "section": null,
+      "section-title": null,
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_3",
+      "units": [
+        {
+          "paragraph": "001",
+          "point": null,
+          "text": "1. The critical ICT third-party service provider shall provide to the Lead Overseer a report containing a remediation plan in relation to the recommendations and remedies that the critical ICT third-party service provider plans to implement in order to mitigate the risks identified in the recommendations referred to in Article 35(1), point (d) of Regulation (EU) 2022/2254. The report shall be consistent with the timeline set by the Lead Overseer for each recommendation.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_3-001"
+        },
+        {
+          "paragraph": "002",
+          "point": null,
+          "text": "2. To enable the monitoring of the implementation of the actions that have been taken or the remedies that have been implemented by the critical ICT third-party service provider in relation to the recommendations received, the critical ICT third-party service provider shall share with the Lead Overseer upon request:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_3-002"
+        },
+        {
+          "paragraph": "002",
+          "point": "a",
+          "text": "interim progress reports and related supporting documents specifying the progress of the implementation of the actions and measures set out in the report provided by the critical ICT third-party service provider to the Lead Overseer within the timeline defined by the Lead Overseer;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_3-002-a"
+        },
+        {
+          "paragraph": "002",
+          "point": "b",
+          "text": "final reports and related supporting documents specifying the actions that have been taken or the remedies that have been implemented by the critical ICT third-party service provider in order to mitigate the risks identified in the recommendations received.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_3-002-b"
+        }
+      ]
+    },
+    {
+      "number": "4",
+      "title": "Structure and format of information provided by critical ICT third-party service providers",
+      "chapter": null,
+      "chapter-title": null,
+      "section": null,
+      "section-title": null,
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_4",
+      "units": [
+        {
+          "paragraph": "001",
+          "point": null,
+          "text": "1. The critical ICT third-party service provider shall provide the requested information to the Lead Overseer through the dedicated secure electronic channels indicated by the Lead Overseer in its request and in the form set out by the Lead Overseer.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_4-001"
+        },
+        {
+          "paragraph": "002",
+          "point": null,
+          "text": "2. When providing information to the Lead Overseer, the critical ICT third-party service providers shall:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_4-002"
+        },
+        {
+          "paragraph": "002",
+          "point": "a",
+          "text": "follow the structure indicated by the Lead Overseer in its information request;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_4-002-a"
+        },
+        {
+          "paragraph": "002",
+          "point": "b",
+          "text": "clearly locate the relevant piece of information in the submitted documentation.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_4-002-b"
+        },
+        {
+          "paragraph": "003",
+          "point": null,
+          "text": "3. Information submitted, disclosed or reported to the Lead Overseer by the critical ICT third-party service provider shall be in a language customary in the sphere of international finance.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_4-003"
+        }
+      ]
+    },
+    {
+      "number": "5",
+      "title": "Template for providing information on subcontracting arrangements",
+      "chapter": null,
+      "chapter-title": null,
+      "section": null,
+      "section-title": null,
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_5",
+      "units": [
+        {
+          "paragraph": "001",
+          "point": null,
+          "text": "A critical ICT third-party service provider which is required to share information on subcontracting arrangements shall provide the information to the Lead Overseer according to the template set out in the Annex.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_5-001"
+        }
+      ]
+    },
+    {
+      "number": "6",
+      "title": "Competent authorities’ assessment of the risks addressed in the recommendations of the Lead Overseer",
+      "chapter": null,
+      "chapter-title": null,
+      "section": null,
+      "section-title": null,
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_6",
+      "units": [
+        {
+          "paragraph": "001",
+          "point": null,
+          "text": "1. As part of their supervision of financial entities, the competent authority shall assess the impact on the financial entities of the measures taken by the critical ICT third-party service provider based on the recommendations of the Lead Overseer in accordance with the principle of proportionality.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_6-001"
+        },
+        {
+          "paragraph": "002",
+          "point": null,
+          "text": "2. When conducting the assessment referred to in paragraph 1, the competent authority shall take into account all of the following:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_6-002"
+        },
+        {
+          "paragraph": "002",
+          "point": "a",
+          "text": "the adequacy and the coherence of the corrective and remedial measures implemented by the financial entities to mitigate the risks identified in the recommendations;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_6-002-a"
+        },
+        {
+          "paragraph": "002",
+          "point": "b",
+          "text": "the assessment made by the Lead Overseer of the compliance of the critical ICT third-party service provider with the measures and actions included in the report where it has impacts on the exposure of the financial entities under its remit to the risks identified in the recommendations;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_6-002-b"
+        },
+        {
+          "paragraph": "002",
+          "point": "c",
+          "text": "the view of any other competent authorities who have been consulted in accordance with Article 42(5) of Regulation (EU) 2022/2554;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_6-002-c"
+        },
+        {
+          "paragraph": "002",
+          "point": "d",
+          "text": "whether the Lead Overseer has considered the actions and remedies implemented by the critical ICT third-party service provider as adequate to mitigate the exposure of the financial entities under its remit to the risks identified in the recommendations.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_6-002-d"
+        },
+        {
+          "paragraph": "003",
+          "point": null,
+          "text": "3. Upon request from the Lead Overseer, the competent authority shall provide in reasonable time the results of the assessment set out in paragraph 1. When requesting the results of this assessment, the Lead Overseer shall consider the principle of proportionality and the magnitude of risks associated with the recommendations, including the cross-border impacts of these risks when impacting financial entities operating in more than one Member State.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_6-003"
+        },
+        {
+          "paragraph": "004",
+          "point": null,
+          "text": "4. Where relevant, the competent authority shall request financial entities to provide any information necessary to carry out the assessment referred to in paragraph 1.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_6-004"
+        }
+      ]
+    },
+    {
+      "number": "7",
+      "title": "Entry into force",
+      "chapter": null,
+      "chapter-title": null,
+      "section": null,
+      "section-title": null,
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_7",
+      "units": [
+        {
+          "paragraph": "001",
+          "point": null,
+          "text": "This Regulation shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng#art_7-001"
+        }
+      ]
+    }
+  ],
+  "supplemental-units": [
+    {
+      "id": "recitals",
+      "title": "Recitals",
+      "coverage": "All recitals in the official source; recorded as contextual material, not independently testable obligations.",
+      "disposition": "recital",
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng"
+    },
+    {
+      "id": "annexes",
+      "title": "Annexes, tables and prescribed templates",
+      "coverage": "All annex material in the official source; retained in its native legal format and linked rather than re-authored as OSCAL control prose.",
+      "disposition": "informative-material",
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/295/oj/eng"
+    }
+  ]
+}

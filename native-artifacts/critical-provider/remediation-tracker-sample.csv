@@ -1,0 +1,2 @@
+artifact_id,item_id,risk_ref,owner_role,target_date,status,sample,contains_real_data
+DORA-NATIVE-CTPP-REMEDIATION-001,POAM-EXAMPLE-CTPP,RISK-EXAMPLE-CTPP,provider-resilience-owner,2026-11-30,planned,true,false

@@ -1,0 +1,260 @@
+{
+  "$schema": "../source-snapshot.schema.json",
+  "schema-version": "1.0.0",
+  "instrument-id": "eu-2024-1505",
+  "as-of": "2026-08-15",
+  "source-uri": "https://eur-lex.europa.eu/eli/reg_del/2024/1505/oj/eng",
+  "source-representation-sha256": "97323ee3a4c981c622fa73ffc639fc6a2da5d42ec0ac5390c92b3f5f5ce8691c",
+  "normalized-content-sha256": "ec994acb8e73d47116f61acad44f2e80a8daf32cda94e40ee6084bdb553ab08a",
+  "extraction-basis": "official-eur-lex-html",
+  "articles": [
+    {
+      "number": "1",
+      "title": "Estimation of the expenditures of the Lead Overseers when performing their oversight duties",
+      "chapter": null,
+      "chapter-title": null,
+      "section": null,
+      "section-title": null,
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1505/oj/eng#art_1",
+      "units": [
+        {
+          "paragraph": "001",
+          "point": null,
+          "text": "1. In each year, the Lead Overseer and the other European Supervisory Authorities shall estimate the overall annual costs that are expected to be incurred for the performance of their oversight duties. The amount of the overall annual costs estimated shall be the basis for determining the overall amount of oversight fees charged.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1505/oj/eng#art_1-001"
+        },
+        {
+          "paragraph": "002",
+          "point": null,
+          "text": "2. When estimating the annual overall costs, the Lead Overseer shall take into account the following direct and indirect costs:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1505/oj/eng#art_1-002"
+        },
+        {
+          "paragraph": "002",
+          "point": "a",
+          "text": "costs related to the designation of ICT third-party service providers as critical;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1505/oj/eng#art_1-002-a"
+        },
+        {
+          "paragraph": "002",
+          "point": "b",
+          "text": "costs related to the appointment of the Lead Overseer;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1505/oj/eng#art_1-002-b"
+        },
+        {
+          "paragraph": "002",
+          "point": "c",
+          "text": "costs related to the actual oversight of critical ICT third-party service providers, including the following:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1505/oj/eng#art_1-002-c"
+        },
+        {
+          "paragraph": "002",
+          "point": "c-i",
+          "text": "costs related to the work carried out by the joint examination team;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1505/oj/eng#art_1-002-c-i"
+        },
+        {
+          "paragraph": "002",
+          "point": "c-ii",
+          "text": "costs of advice provided by independent experts;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1505/oj/eng#art_1-002-c-ii"
+        },
+        {
+          "paragraph": "002",
+          "point": "i",
+          "text": "costs related to the work carried out by the joint examination team;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1505/oj/eng#art_1-002-i"
+        },
+        {
+          "paragraph": "002",
+          "point": "ii",
+          "text": "costs of advice provided by independent experts;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1505/oj/eng#art_1-002-ii"
+        },
+        {
+          "paragraph": "002",
+          "point": "d",
+          "text": "costs related to the follow-up of the recommendations issued by the Lead Overseers in accordance with Article 35(1), point (d), of Regulation (EU) 2022/2554;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1505/oj/eng#art_1-002-d"
+        },
+        {
+          "paragraph": "002",
+          "point": "e",
+          "text": "costs related to the governance of the oversight framework.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1505/oj/eng#art_1-002-e"
+        }
+      ]
+    },
+    {
+      "number": "2",
+      "title": "Applicable turnover of critical ICT third-party service providers for the calculation of the oversight fees",
+      "chapter": null,
+      "chapter-title": null,
+      "section": null,
+      "section-title": null,
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1505/oj/eng#art_2",
+      "units": [
+        {
+          "paragraph": "001",
+          "point": null,
+          "text": "1. For the purposes of Article 3, the turnover of a critical ICT third-party service provider shall be its revenues generated in the Union from the provision of the ICT services listed in the implementing technical standards adopted pursuant to Article 28(9) of Regulation (EU) 2022/2554 and provided to the financial entities listed in Article 2(1) of Regulation (EU) 2022/2554.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1505/oj/eng#art_2-001"
+        },
+        {
+          "paragraph": "002",
+          "point": null,
+          "text": "2. Critical ICT third-party service providers shall provide the Lead Overseer on an annual basis in year n-1 with audited figures specifying the turnover referred to in paragraph 1 for year n-2. Critical ICT third-party service providers shall provide those figures to the Lead Overseer by 31 December each year.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1505/oj/eng#art_2-002"
+        },
+        {
+          "paragraph": "003",
+          "point": null,
+          "text": "3. Where the critical ICT third-party service provider does not provide the Lead Overseer with audited figures by the date referred to in paragraph 2 that are limited to or entirely include revenues generated from the provision of services to financial entities listed in Article 2(1) of Regulation (EU) 2022/2554, the Lead Overseer shall consider the turnover generated in the Union from the provision of the ICT services listed in the implementing technical standards adopted pursuant to Article 28(9) of Regulation (EU) 2022/2554 irrespective of the type of clients of the critical ICT third-party service provider. Where the critical ICT third-party service provider does not provide the Lead Overseer with audited figures by the date referred to in paragraph 2 that are limited to or entirely include revenues generated in the Union from the provision of ICT services referred to in the implementing technical standards adopted pursuant to Article 28(9) of Regulation (EU) 2022/2554, the Lead Overseer shall consider the worldwide turnover generated from the provision of those ICT services. Where the critical ICT third-party service provider does not provide the Lead Overseer with audited figures by the date referred to in paragraph 2 that are limited to or entirely include revenues generated from the provision of ICT services to financial entities listed in Article 2(1) of Regulation (EU) 2022/2554, and it does not provide the Lead Overseer with audited figures by the date referred to in paragraph 2 that are limited to revenues generated in the Union, the Lead Overseer shall consider the worldwide turnover irrespective of the type of clients of the critical ICT third-party service provider.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1505/oj/eng#art_2-003"
+        },
+        {
+          "paragraph": "004",
+          "point": null,
+          "text": "4. Where critical ICT third-party service providers report the revenues in a currency other than the euro, the Lead Overseer shall convert those revenues into euro using the average euro foreign exchange rate applicable to the period during which the revenues were recorded, as published by the European Central Bank.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1505/oj/eng#art_2-004"
+        }
+      ]
+    },
+    {
+      "number": "3",
+      "title": "Calculation of the oversight fees",
+      "chapter": null,
+      "chapter-title": null,
+      "section": null,
+      "section-title": null,
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1505/oj/eng#art_3",
+      "units": [
+        {
+          "paragraph": "001",
+          "point": null,
+          "text": "1. For each critical ICT third-party service, the annual oversight fee for a given year (n) shall be the overall annual costs estimated referred to in Article 1 adjusted by the turnover coefficient referred to in paragraph 2 based on its applicable turnover for the year n-2.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1505/oj/eng#art_3-001"
+        },
+        {
+          "paragraph": "002",
+          "point": null,
+          "text": "2. For each critical ICT third-party service provider, the turnover coefficient shall be based on the applicable turnover referred to in Article 2 and shall be calculated as follows:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1505/oj/eng#art_3-002"
+        },
+        {
+          "paragraph": "003",
+          "point": null,
+          "text": "3. In no case shall the critical ICT third-party service provider pay an annual oversight fee that is less than EUR 50 000.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1505/oj/eng#art_3-003"
+        }
+      ]
+    },
+    {
+      "number": "4",
+      "title": "Oversight fees in year of designation and ‘opt-in’ requests",
+      "chapter": null,
+      "chapter-title": null,
+      "section": null,
+      "section-title": null,
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1505/oj/eng#art_4",
+      "units": [
+        {
+          "paragraph": "001",
+          "point": null,
+          "text": "1. By way of derogation from Article 3, for the first published list of designated critical ICT third-party service providers as per Article 31(9) of Regulation (EU) 2022/2554, the oversight fees shall be equally split among the designated critical ICT third-party service providers. The fee to be charged to each critical ICT third-party service provider shall be calculated by dividing the overall estimated expenditure of the Lead Overseers with the number of designated critical ICT third-party service providers.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1505/oj/eng#art_4-001"
+        },
+        {
+          "paragraph": "002",
+          "point": null,
+          "text": "2. By way of derogation from Article 3 and paragraph 1 above, for the first year in which an ICT third-party service provider is designated as critical, it shall pay a fixed oversight fee which is equal to the amount paid by each ICT third party service provider under paragraph 1. Where the period of the oversight activities of such critical ICT third-party service provider does not correspond to a full year, that oversight fee shall be equal to the amount paid by each ICT third-party service provider under paragraph 1, multiplied by the number of calendar days from the designation of the ICT third-party service provider as critical until the end of that year and divided by the total number of days in that year.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1505/oj/eng#art_4-002"
+        },
+        {
+          "paragraph": "003",
+          "point": null,
+          "text": "3. Where an ICT third-party service provider requests to be designated as critical in accordance with Article 31(11) of Regulation (EU) 2022/2554, it shall pay a fixed opt-in fee of EUR 50 000. The recipient ESA shall not reimburse that fixed opt-in fee where the request to be designated as critical is rejected or withdrawn by the ICT third-party service provider.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1505/oj/eng#art_4-003"
+        }
+      ]
+    },
+    {
+      "number": "5",
+      "title": "Payment of the oversight fees",
+      "chapter": null,
+      "chapter-title": null,
+      "section": null,
+      "section-title": null,
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1505/oj/eng#art_5",
+      "units": [
+        {
+          "paragraph": "001",
+          "point": null,
+          "text": "1. Critical ICT third-party service providers shall pay the oversight fees referred to in Article 43 of Regulation (EU) 2022/2554 to the Lead Overseer on an annual basis.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1505/oj/eng#art_5-001"
+        },
+        {
+          "paragraph": "002",
+          "point": null,
+          "text": "2. All oversight fees shall be invoiced and paid in euro. Debit notes for oversight fees shall set payment terms of at least 30 days.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1505/oj/eng#art_5-002"
+        },
+        {
+          "paragraph": "003",
+          "point": null,
+          "text": "3. All oversight fees shall be paid based on a single instalment basis. Critical ICT third-party service providers which will be subject to oversight activities on 1 January of a given year shall pay the debit note by 30 April of that year. Critical ICT third-party service providers designated throughout the year shall pay the fees referred to in Article 4 in a single instalment by 31 December of that year.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1505/oj/eng#art_5-003"
+        },
+        {
+          "paragraph": "004",
+          "point": null,
+          "text": "4. Any late payment shall incur the default interest laid down in Article 99 of Regulation (EU, Euratom) 2018/1046.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1505/oj/eng#art_5-004"
+        }
+      ]
+    },
+    {
+      "number": "6",
+      "title": "Communication between the Lead Overseer and critical ICT third-party service providers",
+      "chapter": null,
+      "chapter-title": null,
+      "section": null,
+      "section-title": null,
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1505/oj/eng#art_6",
+      "units": [
+        {
+          "paragraph": "001",
+          "point": null,
+          "text": "For the purposes of this Regulation, all communication between the European Supervisory Authorities and critical ICT third-party service providers shall take place by electronic means.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1505/oj/eng#art_6-001"
+        }
+      ]
+    },
+    {
+      "number": "7",
+      "title": "Entry into force and date of application",
+      "chapter": null,
+      "chapter-title": null,
+      "section": null,
+      "section-title": null,
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1505/oj/eng#art_7",
+      "units": [
+        {
+          "paragraph": "001",
+          "point": null,
+          "text": "This Regulation shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1505/oj/eng#art_7-001"
+        }
+      ]
+    }
+  ],
+  "supplemental-units": [
+    {
+      "id": "recitals",
+      "title": "Recitals",
+      "coverage": "All recitals in the official source; recorded as contextual material, not independently testable obligations.",
+      "disposition": "recital",
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1505/oj/eng"
+    }
+  ]
+}

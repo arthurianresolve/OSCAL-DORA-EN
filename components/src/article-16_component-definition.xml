@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component-definition xmlns="http://csrc.nist.gov/ns/oscal/1.0" uuid="9d3959de-5369-4bba-9a0d-1cef1df9f8a3">
+  <metadata>
+    <title>Article 16 simplified-framework financial entity - Component Definition (sanitized example)</title>
+    <published>2026-08-15T00:00:00Z</published>
+    <last-modified>2026-08-15T00:00:00Z</last-modified>
+    <version>1.0.0-example</version>
+    <oscal-version>1.2.3</oscal-version>
+    <prop name="sample-data" value="true" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <prop name="scenario" value="article-16" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <prop name="actor" value="financial-entity" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <prop name="entity-type" value="article-16-eligible-financial-entity" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <role id="system-owner">
+      <title>Fictional system owner</title>
+    </role>
+    <party uuid="d1f2ce15-4ccf-4f80-bd37-b4fd23ff3007" type="organization">
+      <name>Fictional Financial Entity B</name>
+    </party>
+    <responsible-party role-id="system-owner">
+      <party-uuid>d1f2ce15-4ccf-4f80-bd37-b4fd23ff3007</party-uuid>
+    </responsible-party>
+    <remarks>
+      <p>This artifact is fictional and sanitized. It contains no production configuration, personal data, secrets, supervisory decision, or evidence of compliance.</p>
+    </remarks>
+  </metadata>
+  <component uuid="55993abe-da12-4b87-8981-de826dc7336d" type="service">
+    <title>Fictional Simplified ICT Risk Service</title>
+    <description>
+      <p>A fictional service used to demonstrate portable DORA implementation statements. It is not a product endorsement or a deployable configuration.</p>
+    </description>
+    <purpose>Demonstrate reusable, non-sensitive OSCAL implementation content.</purpose>
+    <prop name="entity-type" value="article-16-eligible-financial-entity" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <responsible-role role-id="system-owner">
+      <party-uuid>d1f2ce15-4ccf-4f80-bd37-b4fd23ff3007</party-uuid>
+    </responsible-role>
+    <control-implementation uuid="615494fa-1ea7-4ed1-a1dd-abcf4567c539" source="#8742a3b5-a9e4-4a5e-86b4-63228cc4a8ac">
+      <description>
+        <p>Example implementation statements for the selected DORA profile.</p>
+      </description>
+      <implemented-requirement uuid="73e0517a-1101-4bdc-93cb-a67f55236084" control-id="dora-2022-2554-art-016-par-001">
+        <description>
+          <p>The fictional entity operates a simplified ICT risk-management process and records backup exercises in a bounded evidence index.</p>
+        </description>
+        <prop name="implementation-provenance" value="fictional-example" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      </implemented-requirement>
+    </control-implementation>
+  </component>
+  <back-matter>
+    <resource uuid="8742a3b5-a9e4-4a5e-86b4-63228cc4a8ac">
+      <title>Planned resolved Article 16 simplified-framework financial entity DORA profile</title>
+      <rlink href="../../profiles/generated/dora-article-16_profile.xml" media-type="application/oscal.profile+xml" />
+    </resource>
+  </back-matter>
+</component-definition>

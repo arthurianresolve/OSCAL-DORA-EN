@@ -1,0 +1,142 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://arthurianresolve.github.io/OSCAL-DORA-EN/schema/coverage-ledger.schema.json",
+  "title": "DORA legal source coverage ledger",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema-version", "as-of", "classification-basis", "release-readiness", "instruments"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "schema-version": { "const": "1.1.0" },
+    "as-of": { "type": "string", "format": "date" },
+    "classification-basis": { "type": "string" },
+    "release-readiness": { "$ref": "#/$defs/releaseReadiness" },
+    "instruments": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/instrumentCoverage" }
+    }
+  },
+  "$defs": {
+    "review": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status", "proposal-source", "decision", "method", "method-version",
+        "evidence-reference", "note"
+      ],
+      "properties": {
+        "status": { "enum": ["pending-review", "accepted"] },
+        "proposal-source": { "enum": ["machine-proposed", "curated-source-seed"] },
+        "decision": { "enum": ["include", "exclude-as-non-control", "link-native-artifact"] },
+        "method": { "type": "string", "minLength": 1 },
+        "method-version": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$" },
+        "evidence-reference": { "type": "string", "minLength": 1 },
+        "note": { "type": "string" }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "status": { "const": "accepted" } } },
+          "then": { "properties": { "proposal-source": { "const": "curated-source-seed" } } }
+        },
+        {
+          "if": { "properties": { "proposal-source": { "const": "machine-proposed" } } },
+          "then": { "properties": { "status": { "const": "pending-review" } } }
+        }
+      ]
+    },
+    "releaseReadiness": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status", "gate", "pending-review-count", "accepted-review-count", "note"],
+      "properties": {
+        "status": { "enum": ["ready", "blocked-pending-review"] },
+        "gate": { "const": "no-pending-review" },
+        "pending-review-count": { "type": "integer", "minimum": 0 },
+        "accepted-review-count": { "type": "integer", "minimum": 0 },
+        "note": { "type": "string", "minLength": 1 }
+      }
+    },
+    "unit": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source-unit-id", "control-id", "article", "paragraph", "point", "title", "text",
+        "source-anchor", "disposition", "actors", "applicability-rule-ids", "review"
+      ],
+      "properties": {
+        "source-unit-id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+        "control-id": { "type": "string", "pattern": "^dora-[a-z0-9-]+-art-[0-9]{3}-par-[0-9]{3}(?:-pt-[a-z0-9-]+)?$" },
+        "article": { "type": "string", "pattern": "^[0-9]+$" },
+        "paragraph": { "type": "string", "pattern": "^[0-9]{3}$" },
+        "point": {
+          "anyOf": [
+            { "type": "string", "pattern": "^[a-z0-9-]+$" },
+            { "type": "null" }
+          ]
+        },
+        "title": { "type": "string" },
+        "text": { "type": "string", "minLength": 1 },
+        "source-anchor": { "type": "string", "format": "uri" },
+        "disposition": {
+          "enum": [
+            "obligation", "permission", "condition", "exemption", "definition", "recital",
+            "authority-duty", "amendment", "informative-material"
+          ]
+        },
+        "actors": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
+        "applicability-rule-ids": {
+          "type": "array",
+          "items": {
+            "enum": [
+                "standard-framework", "article-16-framework", "microenterprise", "non-microenterprise", "payment-services",
+              "tlpt-designated", "critical-ict-provider", "article-45-participant",
+              "critical-or-important-functions", "group-level-entity",
+              "group-level-sub-consolidated", "group-level-consolidated"
+            ]
+          },
+          "uniqueItems": true
+        },
+        "review": { "$ref": "#/$defs/review" }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "disposition": { "enum": ["obligation", "authority-duty"] } } },
+          "then": { "properties": { "actors": { "minItems": 1 } } }
+        }
+      ]
+    },
+    "supplemental": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "title", "coverage", "disposition", "source-anchor", "review"],
+      "properties": {
+        "id": { "type": "string" },
+        "title": { "type": "string" },
+        "coverage": { "type": "string" },
+        "disposition": { "enum": ["recital", "informative-material", "amendment"] },
+        "source-anchor": { "type": "string", "format": "uri" },
+        "review": { "$ref": "#/$defs/review" }
+      }
+    },
+    "instrumentCoverage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "instrument-id", "catalog-id", "snapshot-sha256", "coverage-status", "source-unit-granularity",
+        "units", "supplemental-units"
+      ],
+      "properties": {
+        "instrument-id": { "type": "string" },
+        "catalog-id": { "type": "string" },
+        "snapshot-sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+        "coverage-status": {
+          "enum": ["complete-operative-text", "bounded-curated-source", "bounded-dynamic-snapshot"]
+        },
+        "source-unit-granularity": { "type": "string" },
+        "units": { "type": "array", "items": { "$ref": "#/$defs/unit" } },
+        "supplemental-units": { "type": "array", "items": { "$ref": "#/$defs/supplemental" } }
+      }
+    }
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "$schema": "../level3-source-units.schema.json",
+  "schema-version": "1.0.0",
+  "as-of": "2026-08-15",
+  "review-record": {
+    "status": "accepted",
+    "scope": "The explicit disposition, actor and applicability fields on every unit in this curated Level 3 seed.",
+    "method": "curated-level3-source-unit-decision",
+    "method-version": "1.0.0",
+    "evidence-reference": "legal/seed/level3-source-units.json",
+    "note": "Accepted as a maintained bounded engineering locator, not as authoritative legal text, legal advice or a regulator-approved interpretation."
+  },
+  "instruments": {
+    "esa-2024-34": {
+      "articles": [
+        {
+          "number": "1",
+          "title": "Status and scope",
+          "units": [
+            {
+              "paragraph": "1",
+              "point": null,
+              "text": "The joint guidelines provide a supervisory-convergence method for estimating aggregated annual costs and losses caused by major ICT-related incidents. They are Level 3 guidance, not directly applicable legislation.",
+              "disposition": "informative-material",
+              "actors": ["financial-entity"],
+              "applicability-rule-ids": []
+            }
+          ]
+        },
+        {
+          "number": "2",
+          "title": "Native reporting information",
+          "units": [
+            {
+              "paragraph": "1",
+              "point": null,
+              "text": "Implementations should retain the guideline's calculation and reporting material in its official form and link it as an external artifact rather than treating this OSCAL paraphrase as authoritative text.",
+              "disposition": "informative-material",
+              "actors": ["financial-entity"],
+              "applicability-rule-ids": []
+            }
+          ]
+        }
+      ]
+    },
+    "esa-2024-36": {
+      "articles": [
+        {
+          "number": "1",
+          "title": "Status and addressees",
+          "units": [
+            {
+              "paragraph": "1",
+              "point": null,
+              "text": "The joint guidelines support oversight cooperation and information exchange between the ESAs and competent authorities. They are Level 3 comply-or-explain guidance addressed to competent authorities, not directly binding company requirements.",
+              "disposition": "informative-material",
+              "actors": ["competent-authority", "european-supervisory-authorities"],
+              "applicability-rule-ids": ["critical-ict-provider"]
+            }
+          ]
+        }
+      ]
+    },
+    "esa-2024-22": {
+      "articles": [
+        {
+          "number": "1",
+          "title": "Reporting framework",
+          "units": [
+            {
+              "paragraph": "1",
+              "point": null,
+              "text": "Competent authorities report to the ESAs the information needed for critical ICT third-party provider designation using the decision's timelines, frequency, reference dates, submission, quality-assurance, revision, confidentiality and access arrangements.",
+              "disposition": "authority-duty",
+              "actors": ["competent-authority"],
+              "applicability-rule-ids": ["critical-ict-provider"]
+            }
+          ]
+        }
+      ]
+    },
+    "eiopa-2024-425": {
+      "articles": [
+        {
+          "number": "1",
+          "title": "Opinion status",
+          "units": [
+            {
+              "paragraph": "1",
+              "point": null,
+              "text": "EIOPA's opinion calls on the European Commission to address potentially disproportionate transitional effects for small insurance undertakings. The opinion does not itself amend the scope of DORA.",
+              "disposition": "informative-material",
+              "actors": ["european-commission"],
+              "applicability-rule-ids": ["microenterprise"]
+            }
+          ]
+        }
+      ]
+    },
+    "esa-2026-dora-qas": {
+      "articles": [
+        {
+          "number": "1",
+          "title": "Dynamic Q&A collection boundary",
+          "units": [
+            {
+              "paragraph": "1",
+              "point": null,
+              "text": "The Joint ESAs Q&A register is dynamic and contains questions with differing statuses, including final, revised, under-review and rejected. Each answer must retain its own identifier, status and update date; the collection is non-binding interpretive material and is not a substitute for the legal acts.",
+              "disposition": "informative-material",
+              "actors": [],
+              "applicability-rule-ids": []
+            }
+          ]
+        }
+      ]
+    },
+    "esa-2025-ctpp-list": {
+      "articles": [
+        {
+          "number": "1",
+          "title": "Designation-list boundary",
+          "units": [
+            {
+              "paragraph": "1",
+              "point": null,
+              "text": "The published list records providers designated by separate provider-specific decisions as of the snapshot date. The list can change and is not represented as the underlying designation decisions.",
+              "disposition": "informative-material",
+              "actors": ["critical-ict-third-party-provider"],
+              "applicability-rule-ids": ["critical-ict-provider"]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

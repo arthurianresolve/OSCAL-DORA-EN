@@ -1,0 +1,1512 @@
+catalog:
+  uuid: aca62448-41cf-5f2d-bf71-0b210714d13f
+  metadata:
+    title: Commission Implementing Regulation (EU) 2025/302 laying down forms, templates and procedures for major ICT-incident reports and significant cyber-threat notifications
+    published: '2025-02-20T00:00:00Z'
+    last-modified: '2026-08-15T00:00:00Z'
+    version: 2026.08.15-eu-2025-302
+    oscal-version: 1.2.3
+    props:
+    - name: instrument-id
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: eu-2025-302
+    - name: instrument-level
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: '2'
+    - name: instrument-kind
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: implementing-regulation
+    - name: instrument-legal-effect
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: binding-directly-applicable
+    - name: normative-effect
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: Binding implementing standards; prescribed reporting forms remain native external artifacts linked from OSCAL.
+    - name: status
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: in-force
+    - name: language
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: en
+    - name: corpus-as-of
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: '2026-08-15'
+    - name: source-sha256
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: a1935d30d152369694d6e1132438a4de4f9ee7a77b6bced7a765ea5b1ef94efb
+    - name: source-checksum-scope
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: normalized-extracted-source-units
+    - name: coverage-status
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: complete-operative-text
+    - name: release-readiness
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: blocked-pending-review
+    - name: pending-review-count
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: '29'
+    - name: effective-from
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: '2025-03-12'
+    links:
+    - href: https://eur-lex.europa.eu/eli/reg_impl/2025/302/oj/eng
+      rel: canonical
+    - href: https://eur-lex.europa.eu/eli/reg_impl/2025/302/oj/eng
+      rel: native-legal-artifact
+    remarks: This catalog is a compliance-engineering source representation. OSCAL validity does not establish DORA compliance, legal applicability, certification, or supervisory acceptance.
+  groups:
+  - id: dora-2025-302-operative-provisions
+    class: legal-structure
+    title: Operative provisions and source statements
+    props:
+    - name: instrument-id
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: eu-2025-302
+    controls:
+    - id: dora-2025-302-art-001-par-001
+      class: legal-obligation
+      title: Article 1 — Template for reporting ICT-related major incidents — paragraph 1
+      props:
+      - name: label
+        value: Art. 1(1)
+      - name: legal-effect
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: obligation
+      - name: instrument-id
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: eu-2025-302
+      - name: article
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '001'
+      - name: paragraph
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '001'
+      - name: source-unit-id
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 2025-302-art-001-par-001
+      - name: source-status
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: in-force
+      - name: review-decision
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: include
+      - name: review-status
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: pending-review
+      - name: review-proposal-source
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: machine-proposed
+      - name: review-method
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: deterministic-modality-actor-applicability-classifier
+      - name: review-method-version
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 1.0.0
+      - name: actor
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: financial-entity
+      - name: effective-from
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '2025-03-12'
+      links:
+      - href: https://eur-lex.europa.eu/eli/reg_impl/2025/302/oj/eng#art_1-001
+        rel: source
+      parts:
+      - id: dora-2025-302-art-001-par-001-smt
+        name: statement
+        prose: '1. Financial entities shall use the template laid down in Annex I to submit the initial notification, the intermediate report, and the final report referred to in Article 19(4) of Regulation (EU) 2022/2554 as follows:'
+    - id: dora-2025-302-art-001-par-001-pt-a
+      class: legal-obligation
+      title: Article 1 — Template for reporting ICT-related major incidents — point a
+      props:
+      - name: label
+        value: Art. 1(1)(a)
+      - name: legal-effect
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: obligation
+      - name: instrument-id
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: eu-2025-302
+      - name: article
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '001'
+      - name: paragraph
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '001'
+      - name: point
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: a
+      - name: source-unit-id
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 2025-302-art-001-par-001-pt-a
+      - name: source-status
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: in-force
+      - name: review-decision
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: include
+      - name: review-status
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: pending-review
+      - name: review-proposal-source
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: machine-proposed
+      - name: review-method
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: deterministic-modality-actor-applicability-classifier
+      - name: review-method-version
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 1.0.0
+      - name: actor
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: financial-entity
+      - name: effective-from
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '2025-03-12'
+      links:
+      - href: https://eur-lex.europa.eu/eli/reg_impl/2025/302/oj/eng#art_1-001-a
+        rel: source
+      parts:
+      - id: dora-2025-302-art-001-par-001-pt-a-smt
+        name: statement
+        prose: financial entities that submit an initial notification shall complete the data fields of the template which correspond to the information to be provided in accordance with Article 2 of Commission Delegated Regulation (EU) 2025/301 (7), and may, where they already have that information, complete those data fields the completion of which is not required for an initial notification but is required for an intermediate or final report;
+    - id: dora-2025-302-art-001-par-001-pt-b
+      class: legal-obligation
+      title: Article 1 — Template for reporting ICT-related major incidents — point b
+      props:
+      - name: label
+        value: Art. 1(1)(b)
+      - name: legal-effect
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: obligation
+      - name: instrument-id
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: eu-2025-302
+      - name: article
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '001'
+      - name: paragraph
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '001'
+      - name: point
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: b
+      - name: source-unit-id
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 2025-302-art-001-par-001-pt-b
+      - name: source-status
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: in-force
+      - name: review-decision
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: include
+      - name: review-status
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: pending-review
+      - name: review-proposal-source
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: machine-proposed
+      - name: review-method
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: deterministic-modality-actor-applicability-classifier
+      - name: review-method-version
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 1.0.0
+      - name: actor
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: financial-entity
+      - name: effective-from
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '2025-03-12'
+      links:
+      - href: https://eur-lex.europa.eu/eli/reg_impl/2025/302/oj/eng#art_1-001-b
+        rel: source
+      parts:
+      - id: dora-2025-302-art-001-par-001-pt-b-smt
+        name: statement
+        prose: financial entities that submit an intermediate report shall complete the data fields of the template which correspond to the information to be provided in accordance with Article 3 of Delegated Regulation (EU) 2025/301 and may, where they already have the relevant information, complete data fields the completion of which is not required for the intermediate report, but is required for the final report.
+    - id: dora-2025-302-art-001-par-001-pt-c
+      class: legal-obligation
+      title: Article 1 — Template for reporting ICT-related major incidents — point c
+      props:
+      - name: label
+        value: Art. 1(1)(c)
+      - name: legal-effect
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: obligation
+      - name: instrument-id
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: eu-2025-302
+      - name: article
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '001'
+      - name: paragraph
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '001'
+      - name: point
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: c
+      - name: source-unit-id
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 2025-302-art-001-par-001-pt-c
+      - name: source-status
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: in-force
+      - name: review-decision
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: include
+      - name: review-status
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: pending-review
+      - name: review-proposal-source
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: machine-proposed
+      - name: review-method
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: deterministic-modality-actor-applicability-classifier
+      - name: review-method-version
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 1.0.0
+      - name: actor
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: financial-entity
+      - name: effective-from
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '2025-03-12'
+      links:
+      - href: https://eur-lex.europa.eu/eli/reg_impl/2025/302/oj/eng#art_1-001-c
+        rel: source
+      parts:
+      - id: dora-2025-302-art-001-par-001-pt-c-smt
+        name: statement
+        prose: financial entities that submit a final report shall complete the data fields of the template which correspond to the information to be provided in accordance with Article 4 of Delegated Regulation (EU) 2025/301.
+    - id: dora-2025-302-art-001-par-002
+      class: legal-obligation
+      title: Article 1 — Template for reporting ICT-related major incidents — paragraph 2
+      props:
+      - name: label
+        value: Art. 1(2)
+      - name: legal-effect
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: obligation
+      - name: instrument-id
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: eu-2025-302
+      - name: article
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '001'
+      - name: paragraph
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '002'
+      - name: source-unit-id
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 2025-302-art-001-par-002
+      - name: source-status
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: in-force
+      - name: review-decision
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: include
+      - name: review-status
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: pending-review
+      - name: review-proposal-source
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: machine-proposed
+      - name: review-method
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: deterministic-modality-actor-applicability-classifier
+      - name: review-method-version
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 1.0.0
+      - name: actor
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: financial-entity
+      - name: effective-from
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '2025-03-12'
+      links:
+      - href: https://eur-lex.europa.eu/eli/reg_impl/2025/302/oj/eng#art_1-002
+        rel: source
+      parts:
+      - id: dora-2025-302-art-001-par-002-smt
+        name: statement
+        prose: 2. Financial entities shall ensure that the information contained in the initial notification, and in the intermediate and final report, is complete and accurate.
+    - id: dora-2025-302-art-001-par-003
+      class: legal-obligation
+      title: Article 1 — Template for reporting ICT-related major incidents — paragraph 3
+      props:
+      - name: label
+        value: Art. 1(3)
+      - name: legal-effect
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: obligation
+      - name: instrument-id
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: eu-2025-302
+      - name: article
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '001'
+      - name: paragraph
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '003'
+      - name: source-unit-id
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 2025-302-art-001-par-003
+      - name: source-status
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: in-force
+      - name: review-decision
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: include
+      - name: review-status
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: pending-review
+      - name: review-proposal-source
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: machine-proposed
+      - name: review-method
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: deterministic-modality-actor-applicability-classifier
+      - name: review-method-version
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 1.0.0
+      - name: actor
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: financial-entity
+      - name: effective-from
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '2025-03-12'
+      links:
+      - href: https://eur-lex.europa.eu/eli/reg_impl/2025/302/oj/eng#art_1-003
+        rel: source
+      parts:
+      - id: dora-2025-302-art-001-par-003-smt
+        name: statement
+        prose: 3. Financial entities shall provide estimated values based on other available data and information, to the extent possible, where accurate data are not available at the time of reporting for the initial notification or the intermediate report.
+    - id: dora-2025-302-art-001-par-004
+      class: legal-obligation
+      title: Article 1 — Template for reporting ICT-related major incidents — paragraph 4
+      props:
+      - name: label
+        value: Art. 1(4)
+      - name: legal-effect
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: obligation
+      - name: instrument-id
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: eu-2025-302
+      - name: article
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '001'
+      - name: paragraph
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '004'
+      - name: source-unit-id
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 2025-302-art-001-par-004
+      - name: source-status
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: in-force
+      - name: review-decision
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: include
+      - name: review-status
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: pending-review
+      - name: review-proposal-source
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: machine-proposed
+      - name: review-method
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: deterministic-modality-actor-applicability-classifier
+      - name: review-method-version
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 1.0.0
+      - name: actor
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: financial-entity
+      - name: effective-from
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '2025-03-12'
+      links:
+      - href: https://eur-lex.europa.eu/eli/reg_impl/2025/302/oj/eng#art_1-004
+        rel: source
+      parts:
+      - id: dora-2025-302-art-001-par-004-smt
+        name: statement
+        prose: 4. When submitting an intermediate or final report, financial entities shall use the template laid down in Annex I to submit all required information and update, where applicable, the information that was previously provided in the initial notification or in the intermediate report.
+    - id: dora-2025-302-art-001-par-005
+      class: legal-obligation
+      title: Article 1 — Template for reporting ICT-related major incidents — paragraph 5
+      props:
+      - name: label
+        value: Art. 1(5)
+      - name: legal-effect
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: obligation
+      - name: instrument-id
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: eu-2025-302
+      - name: article
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '001'
+      - name: paragraph
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '005'
+      - name: source-unit-id
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 2025-302-art-001-par-005
+      - name: source-status
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: in-force
+      - name: review-decision
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: include
+      - name: review-status
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: pending-review
+      - name: review-proposal-source
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: machine-proposed
+      - name: review-method
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: deterministic-modality-actor-applicability-classifier
+      - name: review-method-version
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 1.0.0
+      - name: actor
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: financial-entity
+      - name: effective-from
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '2025-03-12'
+      links:
+      - href: https://eur-lex.europa.eu/eli/reg_impl/2025/302/oj/eng#art_1-005
+        rel: source
+      parts:
+      - id: dora-2025-302-art-001-par-005-smt
+        name: statement
+        prose: 5. Financial entities shall follow the data glossary and instructions set out in Annex II when completing the template laid down in Annex I.
+    - id: dora-2025-302-art-002-par-001
+      class: legal-permission
+      title: Article 2 — Joint submission of initial notification, intermediate and final reports — paragraph 1
+      props:
+      - name: label
+        value: Art. 2(1)
+      - name: legal-effect
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: permission
+      - name: instrument-id
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: eu-2025-302
+      - name: article
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '002'
+      - name: paragraph
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '001'
+      - name: source-unit-id
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 2025-302-art-002-par-001
+      - name: source-status
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: in-force
+      - name: review-decision
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: include
+      - name: review-status
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: pending-review
+      - name: review-proposal-source
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: machine-proposed
+      - name: review-method
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: deterministic-modality-actor-applicability-classifier
+      - name: review-method-version
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 1.0.0
+      - name: actor
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: financial-entity
+      - name: effective-from
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '2025-03-12'
+      links:
+      - href: https://eur-lex.europa.eu/eli/reg_impl/2025/302/oj/eng#art_2-001
+        rel: source
+      parts:
+      - id: dora-2025-302-art-002-par-001-smt
+        name: statement
+        prose: Financial entities may combine the submission of the initial notification, the intermediate report, and the final report to provide two or all of those at the same time, where regular activities have recovered or the root cause analysis has been completed and provided that the time limits set out in Article 5 of Delegated Regulation (EU) 2025/301 are met.
+    - id: dora-2025-302-art-003-par-001
+      class: legal-obligation
+      title: Article 3 — Recurring ICT-related incidents — paragraph 1
+      props:
+      - name: label
+        value: Art. 3(1)
+      - name: legal-effect
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: obligation
+      - name: instrument-id
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: eu-2025-302
+      - name: article
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '003'
+      - name: paragraph
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '001'
+      - name: source-unit-id
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 2025-302-art-003-par-001
+      - name: source-status
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: in-force
+      - name: review-decision
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: include
+      - name: review-status
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: pending-review
+      - name: review-proposal-source
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: machine-proposed
+      - name: review-method
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: deterministic-modality-actor-applicability-classifier
+      - name: review-method-version
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 1.0.0
+      - name: actor
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: financial-entity
+      - name: effective-from
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '2025-03-12'
+      links:
+      - href: https://eur-lex.europa.eu/eli/reg_impl/2025/302/oj/eng#art_3-001
+        rel: source
+      parts:
+      - id: dora-2025-302-art-003-par-001-smt
+        name: statement
+        prose: Financial entities that provide information on non-major recurring ICT-related incidents that cumulatively meet the conditions for one major ICT-related incident as set out in Article 8(2) of Delegated Regulation (EU) 2024/1772, shall provide that information in an aggregated form.
+    - id: dora-2025-302-art-004-par-001
+      class: legal-obligation
+      title: Article 4 — Use of secure electronic channels — paragraph 1
+      props:
+      - name: label
+        value: Art. 4(1)
+      - name: legal-effect
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: obligation
+      - name: instrument-id
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: eu-2025-302
+      - name: article
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '004'
+      - name: paragraph
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '001'
+      - name: source-unit-id
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 2025-302-art-004-par-001
+      - name: source-status
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: in-force
+      - name: review-decision
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: include
+      - name: review-status
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: pending-review
+      - name: review-proposal-source
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: machine-proposed
+      - name: review-method
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: deterministic-modality-actor-applicability-classifier
+      - name: review-method-version
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 1.0.0
+      - name: actor
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: financial-entity
+      - name: effective-from
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '2025-03-12'
+      links:
+      - href: https://eur-lex.europa.eu/eli/reg_impl/2025/302/oj/eng#art_4-001
+        rel: source
+      parts:
+      - id: dora-2025-302-art-004-par-001-smt
+        name: statement
+        prose: 1. Financial entities shall use secure electronic channels as made available by their competent authority to submit the initial notification and the intermediate and final reports.
+    - id: dora-2025-302-art-004-par-002
+      class: legal-authority-duty
+      title: Article 4 — Use of secure electronic channels — paragraph 2
+      props:
+      - name: label
+        value: Art. 4(2)
+      - name: legal-effect
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: authority-duty
+      - name: instrument-id
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: eu-2025-302
+      - name: article
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '004'
+      - name: paragraph
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '002'
+      - name: source-unit-id
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 2025-302-art-004-par-002
+      - name: source-status
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: in-force
+      - name: review-decision
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: include
+      - name: review-status
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: pending-review
+      - name: review-proposal-source
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: machine-proposed
+      - name: review-method
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: deterministic-modality-actor-applicability-classifier
+      - name: review-method-version
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 1.0.0
+      - name: actor
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: competent-authority
+      - name: actor
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: financial-entity
+      - name: effective-from
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '2025-03-12'
+      links:
+      - href: https://eur-lex.europa.eu/eli/reg_impl/2025/302/oj/eng#art_4-002
+        rel: source
+      parts:
+      - id: dora-2025-302-art-004-par-002-smt
+        name: statement
+        prose: 2. Financial entities that are unable to use the secure electronic channels as made available by their competent authority shall inform their competent authority about a major ICT-related incident through other secure means in agreement with the competent authority. If required by the competent authority, financial entities shall resubmit the initial notification, or intermediate or final report, through the secure electronic channel as made available by their competent authority once they are able to do so.
+    - id: dora-2025-302-art-005-par-001
+      class: legal-obligation
+      title: Article 5 — Reclassification of major ICT-related incidents — paragraph 1
+      props:
+      - name: label
+        value: Art. 5(1)
+      - name: legal-effect
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: obligation
+      - name: instrument-id
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: eu-2025-302
+      - name: article
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '005'
+      - name: paragraph
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '001'
+      - name: source-unit-id
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 2025-302-art-005-par-001
+      - name: source-status
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: in-force
+      - name: review-decision
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: include
+      - name: review-status
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: pending-review
+      - name: review-proposal-source
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: machine-proposed
+      - name: review-method
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: deterministic-modality-actor-applicability-classifier
+      - name: review-method-version
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 1.0.0
+      - name: actor
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: financial-entity
+      - name: effective-from
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '2025-03-12'
+      links:
+      - href: https://eur-lex.europa.eu/eli/reg_impl/2025/302/oj/eng#art_5-001
+        rel: source
+      parts:
+      - id: dora-2025-302-art-005-par-001-smt
+        name: statement
+        prose: Where after further assessment, the financial entity concludes that the ICT-related incident previously reported as major, at no time fulfilled the classification criteria and thresholds set out in Article 8 of Delegated Regulation (EU) 2024/1772, the financial entity shall notify to the competent authority that it has reclassified the ICT-related incident from major to non-major by providing the information about that reclassification in the template laid down in Annex II to this Regulation in relation to the fields ‘type of report’ and ‘other information’.
+    - id: dora-2025-302-art-006-par-001
+      class: legal-obligation
+      title: Article 6 — Notification of outsourcing of the reporting obligations — paragraph 1
+      props:
+      - name: label
+        value: Art. 6(1)
+      - name: legal-effect
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: obligation
+      - name: instrument-id
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: eu-2025-302
+      - name: article
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '006'
+      - name: paragraph
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '001'
+      - name: source-unit-id
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 2025-302-art-006-par-001
+      - name: source-status
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: in-force
+      - name: review-decision
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: include
+      - name: review-status
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: pending-review
+      - name: review-proposal-source
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: machine-proposed
+      - name: review-method
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: deterministic-modality-actor-applicability-classifier
+      - name: review-method-version
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 1.0.0
+      - name: actor
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: financial-entity
+      - name: effective-from
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '2025-03-12'
+      links:
+      - href: https://eur-lex.europa.eu/eli/reg_impl/2025/302/oj/eng#art_6-001
+        rel: source
+      parts:
+      - id: dora-2025-302-art-006-par-001-smt
+        name: statement
+        prose: 1. Financial entities that have outsourced the obligation to report major ICT-related incidents in accordance with Article 19(5) of Regulation (EU) 2022/2554 shall inform their competent authority of that outsourcing arrangement as soon as the outsourcing arrangement has been concluded and at the latest prior to the first notification or reporting.
+    - id: dora-2025-302-art-006-par-002
+      class: legal-obligation
+      title: Article 6 — Notification of outsourcing of the reporting obligations — paragraph 2
+      props:
+      - name: label
+        value: Art. 6(2)
+      - name: legal-effect
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: obligation
+      - name: instrument-id
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: eu-2025-302
+      - name: article
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '006'
+      - name: paragraph
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '002'
+      - name: source-unit-id
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 2025-302-art-006-par-002
+      - name: source-status
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: in-force
+      - name: review-decision
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: include
+      - name: review-status
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: pending-review
+      - name: review-proposal-source
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: machine-proposed
+      - name: review-method
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: deterministic-modality-actor-applicability-classifier
+      - name: review-method-version
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 1.0.0
+      - name: actor
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: financial-entity
+      - name: effective-from
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '2025-03-12'
+      links:
+      - href: https://eur-lex.europa.eu/eli/reg_impl/2025/302/oj/eng#art_6-002
+        rel: source
+      parts:
+      - id: dora-2025-302-art-006-par-002-smt
+        name: statement
+        prose: 2. Financial entities shall provide the competent authority with the name, contact details, and identification code of the third-party that will submit the major ICT-related incident notifications or reports for them.
+    - id: dora-2025-302-art-006-par-003
+      class: legal-obligation
+      title: Article 6 — Notification of outsourcing of the reporting obligations — paragraph 3
+      props:
+      - name: label
+        value: Art. 6(3)
+      - name: legal-effect
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: obligation
+      - name: instrument-id
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: eu-2025-302
+      - name: article
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '006'
+      - name: paragraph
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '003'
+      - name: source-unit-id
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 2025-302-art-006-par-003
+      - name: source-status
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: in-force
+      - name: review-decision
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: include
+      - name: review-status
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: pending-review
+      - name: review-proposal-source
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: machine-proposed
+      - name: review-method
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: deterministic-modality-actor-applicability-classifier
+      - name: review-method-version
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 1.0.0
+      - name: actor
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: financial-entity
+      - name: effective-from
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '2025-03-12'
+      links:
+      - href: https://eur-lex.europa.eu/eli/reg_impl/2025/302/oj/eng#art_6-003
+        rel: source
+      parts:
+      - id: dora-2025-302-art-006-par-003-smt
+        name: statement
+        prose: 3. Financial entities shall inform their competent authority as soon as they no longer outsource their reporting obligations as referred to in Article 19(5) of Regulation (EU) 2022/2554.
+    - id: dora-2025-302-art-007-par-001
+      class: legal-permission
+      title: Article 7 — Aggregated reporting — paragraph 1
+      props:
+      - name: label
+        value: Art. 7(1)
+      - name: legal-effect
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: permission
+      - name: instrument-id
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: eu-2025-302
+      - name: article
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '007'
+      - name: paragraph
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '001'
+      - name: source-unit-id
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 2025-302-art-007-par-001
+      - name: source-status
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: in-force
+      - name: review-decision
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: include
+      - name: review-status
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: pending-review
+      - name: review-proposal-source
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: machine-proposed
+      - name: review-method
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: deterministic-modality-actor-applicability-classifier
+      - name: review-method-version
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 1.0.0
+      - name: actor
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: competent-authority
+      - name: actor
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: financial-entity
+      - name: effective-from
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '2025-03-12'
+      links:
+      - href: https://eur-lex.europa.eu/eli/reg_impl/2025/302/oj/eng#art_7-001
+        rel: source
+      parts:
+      - id: dora-2025-302-art-007-par-001-smt
+        name: statement
+        prose: '1. A third-party service provider to whom reporting obligations have been outsourced as referred to in Article 19(5) of Regulation (EU) 2022/2554 may use the template set out in Annex I to this Regulation to provide aggregated information about a major ICT-related incident impacting multiple financial entities in one single notification or report, and submit that notification or report to the competent authority on behalf of all impacted financial entities, provided that all of the following conditions are met:'
+    - id: dora-2025-302-art-007-par-001-pt-a
+      class: legal-permission
+      title: Article 7 — Aggregated reporting — point a
+      props:
+      - name: label
+        value: Art. 7(1)(a)
+      - name: legal-effect
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: permission
+      - name: instrument-id
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: eu-2025-302
+      - name: article
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '007'
+      - name: paragraph
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '001'
+      - name: point
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: a
+      - name: source-unit-id
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 2025-302-art-007-par-001-pt-a
+      - name: source-status
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: in-force
+      - name: review-decision
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: include
+      - name: review-status
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: pending-review
+      - name: review-proposal-source
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: machine-proposed
+      - name: review-method
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: deterministic-modality-actor-applicability-classifier
+      - name: review-method-version
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 1.0.0
+      - name: actor
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: competent-authority
+      - name: actor
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: financial-entity
+      - name: effective-from
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '2025-03-12'
+      links:
+      - href: https://eur-lex.europa.eu/eli/reg_impl/2025/302/oj/eng#art_7-001-a
+        rel: source
+      parts:
+      - id: dora-2025-302-art-007-par-001-pt-a-smt
+        name: statement
+        prose: the major ICT-related incident to be reported originates from or is being caused by a third-party ICT service provider;
+    - id: dora-2025-302-art-007-par-001-pt-b
+      class: legal-permission
+      title: Article 7 — Aggregated reporting — point b
+      props:
+      - name: label
+        value: Art. 7(1)(b)
+      - name: legal-effect
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: permission
+      - name: instrument-id
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: eu-2025-302
+      - name: article
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '007'
+      - name: paragraph
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '001'
+      - name: point
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: b
+      - name: source-unit-id
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 2025-302-art-007-par-001-pt-b
+      - name: source-status
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: in-force
+      - name: review-decision
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: include
+      - name: review-status
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: pending-review
+      - name: review-proposal-source
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: machine-proposed
+      - name: review-method
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: deterministic-modality-actor-applicability-classifier
+      - name: review-method-version
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 1.0.0
+      - name: actor
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: financial-entity
+      - name: effective-from
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '2025-03-12'
+      links:
+      - href: https://eur-lex.europa.eu/eli/reg_impl/2025/302/oj/eng#art_7-001-b
+        rel: source
+      parts:
+      - id: dora-2025-302-art-007-par-001-pt-b-smt
+        name: statement
+        prose: that third-party service provider provides the relevant ICT service to more than one financial entity, or to a group;
+    - id: dora-2025-302-art-007-par-001-pt-c
+      class: legal-permission
+      title: Article 7 — Aggregated reporting — point c
+      props:
+      - name: label
+        value: Art. 7(1)(c)
+      - name: legal-effect
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: permission
+      - name: instrument-id
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: eu-2025-302
+      - name: article
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '007'
+      - name: paragraph
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '001'
+      - name: point
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: c
+      - name: source-unit-id
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 2025-302-art-007-par-001-pt-c
+      - name: source-status
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: in-force
+      - name: review-decision
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: include
+      - name: review-status
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: pending-review
+      - name: review-proposal-source
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: machine-proposed
+      - name: review-method
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: deterministic-modality-actor-applicability-classifier
+      - name: review-method-version
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 1.0.0
+      - name: actor
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: financial-entity
+      - name: effective-from
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '2025-03-12'
+      links:
+      - href: https://eur-lex.europa.eu/eli/reg_impl/2025/302/oj/eng#art_7-001-c
+        rel: source
+      parts:
+      - id: dora-2025-302-art-007-par-001-pt-c-smt
+        name: statement
+        prose: the ICT-related incident is classified as major by each financial entity covered in the aggregated notification or report;
+    - id: dora-2025-302-art-007-par-001-pt-d
+      class: legal-permission
+      title: Article 7 — Aggregated reporting — point d
+      props:
+      - name: label
+        value: Art. 7(1)(d)
+      - name: legal-effect
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: permission
+      - name: instrument-id
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: eu-2025-302
+      - name: article
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '007'
+      - name: paragraph
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '001'
+      - name: point
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: d
+      - name: source-unit-id
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 2025-302-art-007-par-001-pt-d
+      - name: source-status
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: in-force
+      - name: review-decision
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: include
+      - name: review-status
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: pending-review
+      - name: review-proposal-source
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: machine-proposed
+      - name: review-method
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: deterministic-modality-actor-applicability-classifier
+      - name: review-method-version
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 1.0.0
+      - name: actor
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: competent-authority
+      - name: actor
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: financial-entity
+      - name: effective-from
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '2025-03-12'
+      links:
+      - href: https://eur-lex.europa.eu/eli/reg_impl/2025/302/oj/eng#art_7-001-d
+        rel: source
+      parts:
+      - id: dora-2025-302-art-007-par-001-pt-d-smt
+        name: statement
+        prose: the major ICT-related incident affects financial entities within a single Member State and the aggregated report relates to financial entities which are supervised by the same competent authority;
+    - id: dora-2025-302-art-007-par-001-pt-e
+      class: legal-permission
+      title: Article 7 — Aggregated reporting — point e
+      props:
+      - name: label
+        value: Art. 7(1)(e)
+      - name: legal-effect
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: permission
+      - name: instrument-id
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: eu-2025-302
+      - name: article
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '007'
+      - name: paragraph
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '001'
+      - name: point
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: e
+      - name: source-unit-id
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 2025-302-art-007-par-001-pt-e
+      - name: source-status
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: in-force
+      - name: review-decision
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: include
+      - name: review-status
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: pending-review
+      - name: review-proposal-source
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: machine-proposed
+      - name: review-method
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: deterministic-modality-actor-applicability-classifier
+      - name: review-method-version
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 1.0.0
+      - name: actor
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: competent-authority
+      - name: actor
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: financial-entity
+      - name: effective-from
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '2025-03-12'
+      links:
+      - href: https://eur-lex.europa.eu/eli/reg_impl/2025/302/oj/eng#art_7-001-e
+        rel: source
+      parts:
+      - id: dora-2025-302-art-007-par-001-pt-e-smt
+        name: statement
+        prose: competent authorities have explicitly permitted this type of financial entities to aggregate their reporting.
+    - id: dora-2025-302-art-007-par-002
+      class: legal-exemption
+      title: Article 7 — Aggregated reporting — paragraph 2
+      props:
+      - name: label
+        value: Art. 7(2)
+      - name: legal-effect
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: exemption
+      - name: instrument-id
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: eu-2025-302
+      - name: article
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '007'
+      - name: paragraph
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '002'
+      - name: source-unit-id
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 2025-302-art-007-par-002
+      - name: source-status
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: in-force
+      - name: review-decision
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: include
+      - name: review-status
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: pending-review
+      - name: review-proposal-source
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: machine-proposed
+      - name: review-method
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: deterministic-modality-actor-applicability-classifier
+      - name: review-method-version
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 1.0.0
+      - name: effective-from
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '2025-03-12'
+      links:
+      - href: https://eur-lex.europa.eu/eli/reg_impl/2025/302/oj/eng#art_7-002
+        rel: source
+      parts:
+      - id: dora-2025-302-art-007-par-002-smt
+        name: statement
+        prose: 2. Paragraph 1 shall not apply to credit institutions that are considered to be of significant relevance as referred to in Article 2 point (16) of Regulation (EU) No 468/2014 of the European Central Bank (8), operators of trading venues, and central counterparties, which shall only use the template in Annex I to submit major ICT-related incident notifications or reports individually to their competent authority.
+    - id: dora-2025-302-art-007-par-003
+      class: legal-authority-duty
+      title: Article 7 — Aggregated reporting — paragraph 3
+      props:
+      - name: label
+        value: Art. 7(3)
+      - name: legal-effect
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: authority-duty
+      - name: instrument-id
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: eu-2025-302
+      - name: article
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '007'
+      - name: paragraph
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '003'
+      - name: source-unit-id
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 2025-302-art-007-par-003
+      - name: source-status
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: in-force
+      - name: review-decision
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: include
+      - name: review-status
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: pending-review
+      - name: review-proposal-source
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: machine-proposed
+      - name: review-method
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: deterministic-modality-actor-applicability-classifier
+      - name: review-method-version
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 1.0.0
+      - name: actor
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: competent-authority
+      - name: actor
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: financial-entity
+      - name: effective-from
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '2025-03-12'
+      links:
+      - href: https://eur-lex.europa.eu/eli/reg_impl/2025/302/oj/eng#art_7-003
+        rel: source
+      parts:
+      - id: dora-2025-302-art-007-par-003-smt
+        name: statement
+        prose: 3. Where competent authorities require information on the individual impact of the major ICT-related incident on a single financial entity, upon request of the competent authority, the financial entity shall submit an individual notification or a report on the major ICT-related incident.
+    - id: dora-2025-302-art-008-par-001
+      class: legal-authority-duty
+      title: Article 8 — Notification of significant cyber threats — paragraph 1
+      props:
+      - name: label
+        value: Art. 8(1)
+      - name: legal-effect
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: authority-duty
+      - name: instrument-id
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: eu-2025-302
+      - name: article
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 008
+      - name: paragraph
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '001'
+      - name: source-unit-id
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 2025-302-art-008-par-001
+      - name: source-status
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: in-force
+      - name: review-decision
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: include
+      - name: review-status
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: pending-review
+      - name: review-proposal-source
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: machine-proposed
+      - name: review-method
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: deterministic-modality-actor-applicability-classifier
+      - name: review-method-version
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 1.0.0
+      - name: actor
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: competent-authority
+      - name: actor
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: financial-entity
+      - name: effective-from
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '2025-03-12'
+      links:
+      - href: https://eur-lex.europa.eu/eli/reg_impl/2025/302/oj/eng#art_8-001
+        rel: source
+      parts:
+      - id: dora-2025-302-art-008-par-001-smt
+        name: statement
+        prose: 1. Financial entities that notify significant cyber threats to competent authorities in accordance with Article 19(2) of Regulation (EU) 2022/2554 shall use the template laid down in Annex III to this Regulation and follow the data glossary and instructions set out Annex IV to this Regulation.
+    - id: dora-2025-302-art-008-par-002
+      class: legal-obligation
+      title: Article 8 — Notification of significant cyber threats — paragraph 2
+      props:
+      - name: label
+        value: Art. 8(2)
+      - name: legal-effect
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: obligation
+      - name: instrument-id
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: eu-2025-302
+      - name: article
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 008
+      - name: paragraph
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '002'
+      - name: source-unit-id
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 2025-302-art-008-par-002
+      - name: source-status
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: in-force
+      - name: review-decision
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: include
+      - name: review-status
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: pending-review
+      - name: review-proposal-source
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: machine-proposed
+      - name: review-method
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: deterministic-modality-actor-applicability-classifier
+      - name: review-method-version
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 1.0.0
+      - name: actor
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: financial-entity
+      - name: effective-from
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '2025-03-12'
+      links:
+      - href: https://eur-lex.europa.eu/eli/reg_impl/2025/302/oj/eng#art_8-002
+        rel: source
+      parts:
+      - id: dora-2025-302-art-008-par-002-smt
+        name: statement
+        prose: 2. Financial entities shall ensure that the information contained in the notification of significant cyber threats is complete and accurate.
+    - id: dora-2025-302-art-009-par-001
+      class: legal-obligation
+      title: Article 9 — Entry into force — paragraph 1
+      props:
+      - name: label
+        value: Art. 9(1)
+      - name: legal-effect
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: obligation
+      - name: instrument-id
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: eu-2025-302
+      - name: article
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 009
+      - name: paragraph
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '001'
+      - name: source-unit-id
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 2025-302-art-009-par-001
+      - name: source-status
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: in-force
+      - name: review-decision
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: include
+      - name: review-status
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: pending-review
+      - name: review-proposal-source
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: machine-proposed
+      - name: review-method
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: deterministic-modality-actor-applicability-classifier
+      - name: review-method-version
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 1.0.0
+      - name: actor
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: financial-entity
+      - name: effective-from
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: '2025-03-12'
+      links:
+      - href: https://eur-lex.europa.eu/eli/reg_impl/2025/302/oj/eng#art_9-001
+        rel: source
+      parts:
+      - id: dora-2025-302-art-009-par-001-smt
+        name: statement
+        prose: This Regulation shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union.

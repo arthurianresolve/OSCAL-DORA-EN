@@ -1,0 +1,107 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "schemaVersion": "1.0.0",
+  "version": "1.0.0",
+  "lastModified": "2026-08-15T00:00:00Z",
+  "description": "Bounded named applicability archetypes. These are composable context templates, not assertions about a particular organization.",
+  "composition": {
+    "rule": "Start from exactly one base, apply the named entry context, then make organization-specific changes in a private context. Do not combine entries as an unchecked Cartesian product.",
+    "standardFinancialEntityProfiles": "Each financialEntityProfiles entry is a non-microenterprise, standard-framework, entity-level, non-TLPT archetype with critical-or-important functions in scope.",
+    "conditionalProfiles": "Named profiles isolate valid Article 16, microenterprise, payment, TLPT, Article 45, group-level, provider, and authority examples. Facts remain independent even when shown together in one archetype.",
+    "materialization": "Use tools/generate_profiles.py --matrix-profile <id>, or --all-matrix-profiles, to generate OSCAL and decision ledgers."
+  },
+  "bases": {
+    "financial": {
+      "schemaVersion": "1.0.0",
+      "actor": "financial-entity",
+      "financialEntityType": null,
+      "article2Exclusion": { "excluded": false, "basis": null },
+      "memberState": null,
+      "competentAuthority": null,
+      "microenterprise": false,
+      "article16Eligible": false,
+      "groupLevel": "entity",
+      "paymentServices": false,
+      "tlptDesignated": false,
+      "criticalIctProviderDesignated": false,
+      "article45Participant": false,
+      "criticalOrImportantFunctions": true
+    },
+    "nonFinancial": {
+      "schemaVersion": "1.0.0",
+      "actor": "competent-authority",
+      "financialEntityType": null,
+      "article2Exclusion": { "excluded": false, "basis": null },
+      "memberState": null,
+      "competentAuthority": null,
+      "microenterprise": false,
+      "article16Eligible": false,
+      "groupLevel": "entity",
+      "paymentServices": false,
+      "tlptDesignated": false,
+      "criticalIctProviderDesignated": false,
+      "article45Participant": false,
+      "criticalOrImportantFunctions": true
+    }
+  },
+  "materializedProfiles": [
+    "contexts/full-scope-credit-institution.json",
+    "contexts/article-16-investment-firm.json",
+    "contexts/critical-provider.json"
+  ],
+  "nonRequirementActors": [
+    {
+      "actor": "european-commission",
+      "reason": "The current reviewed corpus assigns no obligation or authority-duty control to this actor, so emitting an empty OSCAL Profile would be invalid and misleading. The context schema still accepts the actor for future source revisions."
+    }
+  ],
+  "financialEntityProfiles": [
+    { "id": "dora-financial-type-credit-institution", "title": "DORA standard archetype - credit institution", "financialEntityType": "credit-institution", "paymentServices": true },
+    { "id": "dora-financial-type-payment-institution", "title": "DORA standard archetype - payment institution", "financialEntityType": "payment-institution", "paymentServices": true },
+    { "id": "dora-financial-type-account-information-service-provider", "title": "DORA standard archetype - account information service provider", "financialEntityType": "account-information-service-provider", "paymentServices": true },
+    { "id": "dora-financial-type-electronic-money-institution", "title": "DORA standard archetype - electronic money institution", "financialEntityType": "electronic-money-institution", "paymentServices": true },
+    { "id": "dora-financial-type-investment-firm", "title": "DORA standard archetype - investment firm", "financialEntityType": "investment-firm" },
+    { "id": "dora-financial-type-crypto-asset-service-provider", "title": "DORA standard archetype - crypto-asset service provider", "financialEntityType": "crypto-asset-service-provider" },
+    { "id": "dora-financial-type-issuer-of-asset-referenced-tokens", "title": "DORA standard archetype - issuer of asset-referenced tokens", "financialEntityType": "issuer-of-asset-referenced-tokens" },
+    { "id": "dora-financial-type-central-securities-depository", "title": "DORA standard archetype - central securities depository", "financialEntityType": "central-securities-depository" },
+    { "id": "dora-financial-type-central-counterparty", "title": "DORA standard archetype - central counterparty", "financialEntityType": "central-counterparty" },
+    { "id": "dora-financial-type-trading-venue", "title": "DORA standard archetype - trading venue", "financialEntityType": "trading-venue" },
+    { "id": "dora-financial-type-trade-repository", "title": "DORA standard archetype - trade repository", "financialEntityType": "trade-repository" },
+    { "id": "dora-financial-type-alternative-investment-fund-manager", "title": "DORA standard archetype - alternative investment fund manager", "financialEntityType": "alternative-investment-fund-manager" },
+    { "id": "dora-financial-type-management-company", "title": "DORA standard archetype - management company", "financialEntityType": "management-company" },
+    { "id": "dora-financial-type-data-reporting-service-provider", "title": "DORA standard archetype - data reporting service provider", "financialEntityType": "data-reporting-service-provider" },
+    { "id": "dora-financial-type-insurance-undertaking", "title": "DORA standard archetype - insurance undertaking", "financialEntityType": "insurance-undertaking" },
+    { "id": "dora-financial-type-reinsurance-undertaking", "title": "DORA standard archetype - reinsurance undertaking", "financialEntityType": "reinsurance-undertaking" },
+    { "id": "dora-financial-type-insurance-intermediary", "title": "DORA standard archetype - insurance intermediary", "financialEntityType": "insurance-intermediary" },
+    { "id": "dora-financial-type-reinsurance-intermediary", "title": "DORA standard archetype - reinsurance intermediary", "financialEntityType": "reinsurance-intermediary" },
+    { "id": "dora-financial-type-ancillary-insurance-intermediary", "title": "DORA standard archetype - ancillary insurance intermediary", "financialEntityType": "ancillary-insurance-intermediary" },
+    { "id": "dora-financial-type-institution-for-occupational-retirement-provision", "title": "DORA standard archetype - institution for occupational retirement provision", "financialEntityType": "institution-for-occupational-retirement-provision" },
+    { "id": "dora-financial-type-credit-rating-agency", "title": "DORA standard archetype - credit rating agency", "financialEntityType": "credit-rating-agency" },
+    { "id": "dora-financial-type-administrator-of-critical-benchmarks", "title": "DORA standard archetype - administrator of critical benchmarks", "financialEntityType": "administrator-of-critical-benchmarks" },
+    { "id": "dora-financial-type-crowdfunding-service-provider", "title": "DORA standard archetype - crowdfunding service provider", "financialEntityType": "crowdfunding-service-provider" },
+    { "id": "dora-financial-type-securitisation-repository", "title": "DORA standard archetype - securitisation repository", "financialEntityType": "securitisation-repository" }
+  ],
+  "namedProfiles": [
+    { "base": "financial", "id": "dora-article-16-payment-institution", "title": "DORA Article 16 archetype - exempted payment institution", "context": { "financialEntityType": "payment-institution", "article16Eligible": true, "paymentServices": true } },
+    { "base": "financial", "id": "dora-article-16-electronic-money-institution", "title": "DORA Article 16 archetype - exempted electronic money institution", "context": { "financialEntityType": "electronic-money-institution", "article16Eligible": true, "paymentServices": true } },
+    { "base": "financial", "id": "dora-article-16-small-investment-firm", "title": "DORA Article 16 archetype - small and non-interconnected investment firm", "context": { "financialEntityType": "investment-firm", "article16Eligible": true } },
+    { "base": "financial", "id": "dora-article-16-small-iorp", "title": "DORA Article 16 archetype - small occupational retirement institution", "context": { "financialEntityType": "institution-for-occupational-retirement-provision", "article16Eligible": true } },
+    { "base": "financial", "id": "dora-microenterprise-insurance-intermediary", "title": "DORA microenterprise archetype - insurance intermediary", "context": { "financialEntityType": "insurance-intermediary", "microenterprise": true } },
+    { "base": "financial", "id": "dora-payment-services", "title": "DORA payment-services archetype", "context": { "financialEntityType": "payment-institution", "paymentServices": true } },
+    { "base": "financial", "id": "dora-tlpt-designated", "title": "DORA TLPT-designated financial-entity archetype", "context": { "financialEntityType": "credit-institution", "tlptDesignated": true } },
+    { "base": "financial", "id": "dora-article-45-participant", "title": "DORA Article 45 participant archetype", "context": { "financialEntityType": "credit-institution", "article45Participant": true } },
+    { "base": "financial", "id": "dora-group-level-entity", "title": "DORA entity-level register archetype", "context": { "financialEntityType": "credit-institution", "groupLevel": "entity" } },
+    { "base": "financial", "id": "dora-group-level-sub-consolidated", "title": "DORA sub-consolidated register archetype", "context": { "financialEntityType": "credit-institution", "groupLevel": "sub-consolidated" } },
+    { "base": "financial", "id": "dora-group-level-consolidated", "title": "DORA consolidated register archetype", "context": { "financialEntityType": "credit-institution", "groupLevel": "consolidated" } },
+    { "base": "nonFinancial", "id": "dora-ict-third-party-provider", "title": "DORA ICT third-party service-provider archetype", "context": { "actor": "ict-third-party-service-provider" } },
+    { "base": "nonFinancial", "id": "dora-competent-authority", "title": "DORA competent-authority archetype", "context": { "actor": "competent-authority", "criticalIctProviderDesignated": true, "tlptDesignated": true } },
+    { "base": "nonFinancial", "id": "dora-lead-overseer", "title": "DORA Lead Overseer archetype", "context": { "actor": "lead-overseer", "criticalIctProviderDesignated": true } },
+    { "base": "nonFinancial", "id": "dora-joint-examination-team", "title": "DORA joint examination team archetype", "context": { "actor": "joint-examination-team", "criticalIctProviderDesignated": true } },
+    { "base": "nonFinancial", "id": "dora-member-state", "title": "DORA Member State archetype", "context": { "actor": "member-state", "paymentServices": true, "tlptDesignated": true, "criticalIctProviderDesignated": true } },
+    { "base": "financial", "id": "dora-management-body", "title": "DORA financial-entity management-body archetype", "context": { "actor": "management-body", "financialEntityType": "credit-institution", "tlptDesignated": true } },
+    { "base": "nonFinancial", "id": "dora-european-supervisory-authorities", "title": "DORA European Supervisory Authorities archetype", "context": { "actor": "european-supervisory-authorities", "tlptDesignated": true, "criticalIctProviderDesignated": true } },
+    { "base": "nonFinancial", "id": "dora-tlpt-tester", "title": "DORA TLPT tester archetype", "context": { "actor": "tlpt-tester", "tlptDesignated": true } },
+    { "base": "nonFinancial", "id": "dora-tlpt-authority", "title": "DORA TLPT authority archetype", "context": { "actor": "tlpt-authority", "tlptDesignated": true } },
+    { "base": "financial", "id": "dora-tlpt-designated-financial-entity", "title": "DORA TLPT-designated financial entity actor archetype", "context": { "actor": "tlpt-designated-financial-entity", "financialEntityType": "credit-institution", "tlptDesignated": true } }
+  ]
+}

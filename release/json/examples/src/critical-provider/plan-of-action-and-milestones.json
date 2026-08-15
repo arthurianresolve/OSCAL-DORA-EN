@@ -1,0 +1,198 @@
+{
+  "plan-of-action-and-milestones": {
+    "uuid": "4356ed76-c0e9-4ba7-a3dc-a74a27f31620",
+    "metadata": {
+      "title": "Critical ICT third-party provider oversight - Plan of Action and Milestones (sanitized example)",
+      "published": "2026-08-15T00:00:00Z",
+      "last-modified": "2026-08-15T00:00:00Z",
+      "version": "1.0.0-example",
+      "oscal-version": "1.2.3",
+      "props": [
+        {
+          "name": "sample-data",
+          "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+          "value": "true"
+        },
+        {
+          "name": "scenario",
+          "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+          "value": "critical-provider"
+        },
+        {
+          "name": "actor",
+          "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+          "value": "critical-ict-third-party-service-provider"
+        },
+        {
+          "name": "entity-type",
+          "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+          "value": "critical-ict-third-party-service-provider"
+        }
+      ],
+      "roles": [
+        {
+          "id": "system-owner",
+          "title": "Fictional system owner"
+        }
+      ],
+      "parties": [
+        {
+          "uuid": "65bcab62-6fd8-4618-a8bf-b50f7ac4cae8",
+          "type": "organization",
+          "name": "Fictional Critical ICT Provider C"
+        }
+      ],
+      "responsible-parties": [
+        {
+          "role-id": "system-owner",
+          "party-uuids": [
+            "65bcab62-6fd8-4618-a8bf-b50f7ac4cae8"
+          ]
+        }
+      ],
+      "remarks": "This artifact is fictional and sanitized. It contains no production configuration, personal data, secrets, supervisory decision, or evidence of compliance."
+    },
+    "import-ssp": {
+      "href": "system-security-plan.json"
+    },
+    "system-id": {
+      "identifier-type": "http://ietf.org/rfc/rfc4122",
+      "id": "10d97e8c-07d4-4926-ab98-9292aeb13096"
+    },
+    "observations": [
+      {
+        "uuid": "08cfbddc-1c59-4fd8-922b-086488dd0536",
+        "title": "Synthetic implementation observation",
+        "description": "The synthetic examination found that the oversight timeline was not documented.",
+        "methods": [
+          "EXAMINE"
+        ],
+        "types": [
+          "finding"
+        ],
+        "subjects": [
+          {
+            "subject-uuid": "00568702-3108-47a4-a20e-ff5c1656f1d5",
+            "type": "component"
+          }
+        ],
+        "collected": "2026-08-01T09:30:00Z"
+      }
+    ],
+    "risks": [
+      {
+        "uuid": "a622cede-199b-4008-b2cb-07cd337df078",
+        "title": "Synthetic evidence-maintenance risk",
+        "description": "An undocumented timeline could impair monitoring of a fictional remediation plan.",
+        "statement": "This sample risk is illustrative and is not a risk determination about any entity.",
+        "status": "open",
+        "deadline": "2026-12-31T23:59:59Z",
+        "remediations": [
+          {
+            "uuid": "0e2b7a38-41a5-498e-8564-d189b542fee2",
+            "lifecycle": "planned",
+            "title": "Synthetic remediation response",
+            "description": "Document and verify the fictional remediation plan timeline.",
+            "props": [
+              {
+                "name": "type",
+                "value": "mitigate"
+              }
+            ],
+            "tasks": [
+              {
+                "uuid": "3523790f-56bc-465d-ba05-94eae18ceadb",
+                "type": "milestone",
+                "title": "Complete and verify the fictional remediation",
+                "description": "Document and verify the fictional remediation plan timeline.",
+                "timing": {
+                  "within-date-range": {
+                    "start": "2026-09-01T00:00:00Z",
+                    "end": "2026-12-31T23:59:59Z"
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "related-observations": [
+          {
+            "observation-uuid": "08cfbddc-1c59-4fd8-922b-086488dd0536"
+          }
+        ]
+      }
+    ],
+    "poam-items": [
+      {
+        "uuid": "a6c61bd2-affd-495c-97f0-a05a35bdb94a",
+        "title": "Synthetic evidence-maintenance remediation",
+        "description": "Document and verify the fictional remediation plan timeline.",
+        "props": [
+          {
+            "name": "sample-data",
+            "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+            "value": "true"
+          }
+        ],
+        "related-observations": [
+          {
+            "observation-uuid": "08cfbddc-1c59-4fd8-922b-086488dd0536"
+          }
+        ],
+        "related-risks": [
+          {
+            "risk-uuid": "a622cede-199b-4008-b2cb-07cd337df078"
+          }
+        ]
+      }
+    ],
+    "back-matter": {
+      "resources": [
+        {
+          "uuid": "fe356816-c9d1-4e37-bb32-d1b8763e1a8b",
+          "title": "Critical ICT third-party provider oversight assessment results",
+          "rlinks": [
+            {
+              "href": "assessment-results.json",
+              "media-type": "application/oscal.assessment-results+json",
+              "hashes": [
+                {
+                  "algorithm": "SHA-256",
+                  "value": "0add8f9fe0bab99a54f6ac305c81ea515d7d495b16b23b5fab29fdaf638e6d2c"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "uuid": "5e0eada4-d94f-4f1e-a317-ee1c4748f83b",
+          "title": "Sanitized oversight remediation tracker sample",
+          "props": [
+            {
+              "name": "external-artifact-id",
+              "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+              "value": "DORA-NATIVE-CTPP-REMEDIATION-001"
+            },
+            {
+              "name": "sample-data",
+              "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+              "value": "true"
+            }
+          ],
+          "rlinks": [
+            {
+              "href": "../../../native-artifacts/critical-provider/remediation-tracker-sample.csv",
+              "media-type": "text/csv",
+              "hashes": [
+                {
+                  "algorithm": "SHA-256",
+                  "value": "912e2043131de8727b2db9df2717c808434ae1d58ba15a1a5c0559cc9649bcbb"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

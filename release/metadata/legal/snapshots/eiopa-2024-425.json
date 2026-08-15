@@ -1,0 +1,38 @@
+{
+  "$schema": "../source-snapshot.schema.json",
+  "schema-version": "1.0.0",
+  "instrument-id": "eiopa-2024-425",
+  "as-of": "2026-08-15",
+  "source-uri": "https://www.eiopa.europa.eu/publications/eiopa-opinion-scope-dora-light-review-solvency-ii-framework_en",
+  "source-representation-sha256": "b5e7720194d8b0922b9fe87de3e93cdae7d51af2ff4eeee516c49becea71b1f0",
+  "normalized-content-sha256": "df0f6afad47af740ad2f703393e30b2abbd3b95b89dc351701fb3cf07d7a15fc",
+  "extraction-basis": "curated-official-source-seed",
+  "articles": [
+    {
+      "number": "1",
+      "title": "Opinion status",
+      "chapter": null,
+      "chapter-title": null,
+      "section": null,
+      "section-title": null,
+      "source-anchor": "https://www.eiopa.europa.eu/publications/eiopa-opinion-scope-dora-light-review-solvency-ii-framework_en#section-1",
+      "units": [
+        {
+          "paragraph": "001",
+          "point": null,
+          "text": "EIOPA's opinion calls on the European Commission to address potentially disproportionate transitional effects for small insurance undertakings. The opinion does not itself amend the scope of DORA.",
+          "source-anchor": "https://www.eiopa.europa.eu/publications/eiopa-opinion-scope-dora-light-review-solvency-ii-framework_en#section-1"
+        }
+      ]
+    }
+  ],
+  "supplemental-units": [
+    {
+      "id": "official-document",
+      "title": "Official Level 3 document",
+      "coverage": "The complete official document remains authoritative and is linked as a native artifact; catalog prose is a bounded status-aware engineering locator.",
+      "disposition": "informative-material",
+      "source-anchor": "https://www.eiopa.europa.eu/publications/eiopa-opinion-scope-dora-light-review-solvency-ii-framework_en"
+    }
+  ]
+}

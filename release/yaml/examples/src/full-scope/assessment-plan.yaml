@@ -1,0 +1,109 @@
+assessment-plan:
+  uuid: f3dadaeb-8fbf-469f-995e-d9f836dd1bc0
+  metadata:
+    title: Full-scope financial entity - Assessment Plan (sanitized example)
+    published: '2026-08-15T00:00:00Z'
+    last-modified: '2026-08-15T00:00:00Z'
+    version: 1.0.0-example
+    oscal-version: 1.2.3
+    props:
+    - name: sample-data
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: 'true'
+    - name: scenario
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: full-scope
+    - name: actor
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: financial-entity
+    - name: entity-type
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: credit-institution
+    roles:
+    - id: assessor
+      title: Fictional assessor
+    parties:
+    - uuid: 28ddd7e7-38c2-4e01-9630-2a49219b81ba
+      type: organization
+      name: Fictional Financial Entity A
+    responsible-parties:
+    - role-id: assessor
+      party-uuids:
+      - 28ddd7e7-38c2-4e01-9630-2a49219b81ba
+    remarks: This artifact is fictional and sanitized. It contains no production configuration, personal data, secrets, supervisory decision, or evidence of compliance.
+  import-ssp:
+    href: system-security-plan.yaml
+  local-definitions:
+    activities:
+    - uuid: d826ac55-15ef-4828-b04d-f4e42d573f3f
+      title: Review representative DORA implementation
+      description: Examine governance records and test that the assigned owner can retrieve them.
+      props:
+      - name: method
+        value: EXAMINE
+      related-controls:
+        control-selections:
+        - include-controls:
+          - control-id: dora-2022-2554-art-005-par-002-pt-a
+      responsible-roles:
+      - role-id: assessor
+        party-uuids:
+        - 28ddd7e7-38c2-4e01-9630-2a49219b81ba
+  reviewed-controls:
+    control-selections:
+    - include-controls:
+      - control-id: dora-2022-2554-art-005-par-002-pt-a
+    control-objective-selections:
+    - include-all: {}
+  assessment-subjects:
+  - type: component
+    description: The fictional service component is the only assessment subject.
+    include-subjects:
+    - subject-uuid: 31ec0209-0a39-4dc3-bbd2-13d685f564e5
+      type: component
+  tasks:
+  - uuid: d14f7fe9-26cf-40e4-ba2b-5206b2384d9c
+    type: action
+    title: Execute the sanitized assessment activity
+    description: Perform the examination without accessing production systems or real evidence.
+    associated-activities:
+    - activity-uuid: d826ac55-15ef-4828-b04d-f4e42d573f3f
+      subjects:
+      - type: component
+        include-subjects:
+        - subject-uuid: 31ec0209-0a39-4dc3-bbd2-13d685f564e5
+          type: component
+    responsible-roles:
+    - role-id: assessor
+  back-matter:
+    resources:
+    - uuid: e0a873f5-9721-45b7-a48b-42f68728fb51
+      title: Sanitized evidence index sample
+      props:
+      - name: external-artifact-id
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: DORA-NATIVE-FULL-EVIDENCE-001
+      - name: sample-data
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 'true'
+      rlinks:
+      - href: ../../../native-artifacts/full-scope/evidence-index-sample.json
+        media-type: application/json
+        hashes:
+        - algorithm: SHA-256
+          value: 93f3d4900a50d54a0a8989488e313eb65c9299d998a818a1b88e212401f7b287
+    - uuid: 4d71511a-3ee9-4ae3-95b7-b2157e0754c3
+      title: Sanitized TLPT summary sample
+      props:
+      - name: external-artifact-id
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: DORA-NATIVE-FULL-TLPT-001
+      - name: sample-data
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 'true'
+      rlinks:
+      - href: ../../../native-artifacts/full-scope/tlpt-summary-sample.json
+        media-type: application/json
+        hashes:
+        - algorithm: SHA-256
+          value: 39ad8a1f8b2343333bdccdd52b83329a788a0b044091871dd84f342453ad1d09

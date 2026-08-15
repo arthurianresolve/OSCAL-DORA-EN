@@ -1,0 +1,1256 @@
+catalog:
+  uuid: 4119e416-6309-5df2-97a8-fe6781dda103
+  metadata:
+    title: ISO/IEC 27001:2022+A1:2024 identifier locator
+    last-modified: '2026-08-15T00:00:00Z'
+    version: 1.0.0
+    oscal-version: 1.2.3
+  groups:
+  - id: iso27001-2022-clauses
+    title: Clause identifiers
+    controls:
+    - id: iso27001-2022-clause-1
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: '1'
+      parts:
+      - id: iso27001-2022-clause-1_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-clause-2
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: '2'
+      parts:
+      - id: iso27001-2022-clause-2_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-clause-3
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: '3'
+      parts:
+      - id: iso27001-2022-clause-3_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-clause-4
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: '4'
+      parts:
+      - id: iso27001-2022-clause-4_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-clause-4.1
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: '4.1'
+      parts:
+      - id: iso27001-2022-clause-4.1_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-clause-4.2
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: '4.2'
+      parts:
+      - id: iso27001-2022-clause-4.2_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-clause-4.3
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: '4.3'
+      parts:
+      - id: iso27001-2022-clause-4.3_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-clause-4.4
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: '4.4'
+      parts:
+      - id: iso27001-2022-clause-4.4_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-clause-5
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: '5'
+      parts:
+      - id: iso27001-2022-clause-5_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-clause-5.1
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: '5.1'
+      parts:
+      - id: iso27001-2022-clause-5.1_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-clause-5.2
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: '5.2'
+      parts:
+      - id: iso27001-2022-clause-5.2_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-clause-5.3
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: '5.3'
+      parts:
+      - id: iso27001-2022-clause-5.3_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-clause-6
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: '6'
+      parts:
+      - id: iso27001-2022-clause-6_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-clause-6.1
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: '6.1'
+      parts:
+      - id: iso27001-2022-clause-6.1_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-clause-6.1.1
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: 6.1.1
+      parts:
+      - id: iso27001-2022-clause-6.1.1_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-clause-6.1.2
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: 6.1.2
+      parts:
+      - id: iso27001-2022-clause-6.1.2_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-clause-6.1.3
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: 6.1.3
+      parts:
+      - id: iso27001-2022-clause-6.1.3_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-clause-6.2
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: '6.2'
+      parts:
+      - id: iso27001-2022-clause-6.2_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-clause-6.3
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: '6.3'
+      parts:
+      - id: iso27001-2022-clause-6.3_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-clause-7
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: '7'
+      parts:
+      - id: iso27001-2022-clause-7_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-clause-7.1
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: '7.1'
+      parts:
+      - id: iso27001-2022-clause-7.1_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-clause-7.2
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: '7.2'
+      parts:
+      - id: iso27001-2022-clause-7.2_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-clause-7.3
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: '7.3'
+      parts:
+      - id: iso27001-2022-clause-7.3_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-clause-7.4
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: '7.4'
+      parts:
+      - id: iso27001-2022-clause-7.4_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-clause-7.5
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: '7.5'
+      parts:
+      - id: iso27001-2022-clause-7.5_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-clause-7.5.1
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: 7.5.1
+      parts:
+      - id: iso27001-2022-clause-7.5.1_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-clause-7.5.2
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: 7.5.2
+      parts:
+      - id: iso27001-2022-clause-7.5.2_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-clause-7.5.3
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: 7.5.3
+      parts:
+      - id: iso27001-2022-clause-7.5.3_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-clause-8
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: '8'
+      parts:
+      - id: iso27001-2022-clause-8_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-clause-8.1
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: '8.1'
+      parts:
+      - id: iso27001-2022-clause-8.1_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-clause-8.2
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: '8.2'
+      parts:
+      - id: iso27001-2022-clause-8.2_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-clause-8.3
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: '8.3'
+      parts:
+      - id: iso27001-2022-clause-8.3_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-clause-9
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: '9'
+      parts:
+      - id: iso27001-2022-clause-9_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-clause-9.1
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: '9.1'
+      parts:
+      - id: iso27001-2022-clause-9.1_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-clause-9.2
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: '9.2'
+      parts:
+      - id: iso27001-2022-clause-9.2_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-clause-9.2.1
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: 9.2.1
+      parts:
+      - id: iso27001-2022-clause-9.2.1_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-clause-9.2.2
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: 9.2.2
+      parts:
+      - id: iso27001-2022-clause-9.2.2_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-clause-9.3
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: '9.3'
+      parts:
+      - id: iso27001-2022-clause-9.3_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-clause-9.3.1
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: 9.3.1
+      parts:
+      - id: iso27001-2022-clause-9.3.1_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-clause-9.3.2
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: 9.3.2
+      parts:
+      - id: iso27001-2022-clause-9.3.2_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-clause-9.3.3
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: 9.3.3
+      parts:
+      - id: iso27001-2022-clause-9.3.3_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-clause-10
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: '10'
+      parts:
+      - id: iso27001-2022-clause-10_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-clause-10.1
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: '10.1'
+      parts:
+      - id: iso27001-2022-clause-10.1_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-clause-10.2
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: '10.2'
+      parts:
+      - id: iso27001-2022-clause-10.2_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+  - id: iso27001-2022-a-5
+    title: A.5 identifiers
+    controls:
+    - id: iso27001-2022-a-5.1
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.5.1
+      parts:
+      - id: iso27001-2022-a-5.1_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-5.2
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.5.2
+      parts:
+      - id: iso27001-2022-a-5.2_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-5.3
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.5.3
+      parts:
+      - id: iso27001-2022-a-5.3_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-5.4
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.5.4
+      parts:
+      - id: iso27001-2022-a-5.4_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-5.5
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.5.5
+      parts:
+      - id: iso27001-2022-a-5.5_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-5.6
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.5.6
+      parts:
+      - id: iso27001-2022-a-5.6_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-5.7
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.5.7
+      parts:
+      - id: iso27001-2022-a-5.7_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-5.8
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.5.8
+      parts:
+      - id: iso27001-2022-a-5.8_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-5.9
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.5.9
+      parts:
+      - id: iso27001-2022-a-5.9_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-5.10
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.5.10
+      parts:
+      - id: iso27001-2022-a-5.10_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-5.11
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.5.11
+      parts:
+      - id: iso27001-2022-a-5.11_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-5.12
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.5.12
+      parts:
+      - id: iso27001-2022-a-5.12_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-5.13
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.5.13
+      parts:
+      - id: iso27001-2022-a-5.13_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-5.14
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.5.14
+      parts:
+      - id: iso27001-2022-a-5.14_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-5.15
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.5.15
+      parts:
+      - id: iso27001-2022-a-5.15_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-5.16
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.5.16
+      parts:
+      - id: iso27001-2022-a-5.16_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-5.17
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.5.17
+      parts:
+      - id: iso27001-2022-a-5.17_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-5.18
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.5.18
+      parts:
+      - id: iso27001-2022-a-5.18_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-5.19
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.5.19
+      parts:
+      - id: iso27001-2022-a-5.19_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-5.20
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.5.20
+      parts:
+      - id: iso27001-2022-a-5.20_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-5.21
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.5.21
+      parts:
+      - id: iso27001-2022-a-5.21_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-5.22
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.5.22
+      parts:
+      - id: iso27001-2022-a-5.22_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-5.23
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.5.23
+      parts:
+      - id: iso27001-2022-a-5.23_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-5.24
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.5.24
+      parts:
+      - id: iso27001-2022-a-5.24_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-5.25
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.5.25
+      parts:
+      - id: iso27001-2022-a-5.25_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-5.26
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.5.26
+      parts:
+      - id: iso27001-2022-a-5.26_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-5.27
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.5.27
+      parts:
+      - id: iso27001-2022-a-5.27_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-5.28
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.5.28
+      parts:
+      - id: iso27001-2022-a-5.28_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-5.29
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.5.29
+      parts:
+      - id: iso27001-2022-a-5.29_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-5.30
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.5.30
+      parts:
+      - id: iso27001-2022-a-5.30_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-5.31
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.5.31
+      parts:
+      - id: iso27001-2022-a-5.31_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-5.32
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.5.32
+      parts:
+      - id: iso27001-2022-a-5.32_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-5.33
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.5.33
+      parts:
+      - id: iso27001-2022-a-5.33_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-5.34
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.5.34
+      parts:
+      - id: iso27001-2022-a-5.34_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-5.35
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.5.35
+      parts:
+      - id: iso27001-2022-a-5.35_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-5.36
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.5.36
+      parts:
+      - id: iso27001-2022-a-5.36_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-5.37
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.5.37
+      parts:
+      - id: iso27001-2022-a-5.37_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+  - id: iso27001-2022-a-6
+    title: A.6 identifiers
+    controls:
+    - id: iso27001-2022-a-6.1
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.6.1
+      parts:
+      - id: iso27001-2022-a-6.1_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-6.2
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.6.2
+      parts:
+      - id: iso27001-2022-a-6.2_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-6.3
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.6.3
+      parts:
+      - id: iso27001-2022-a-6.3_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-6.4
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.6.4
+      parts:
+      - id: iso27001-2022-a-6.4_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-6.5
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.6.5
+      parts:
+      - id: iso27001-2022-a-6.5_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-6.6
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.6.6
+      parts:
+      - id: iso27001-2022-a-6.6_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-6.7
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.6.7
+      parts:
+      - id: iso27001-2022-a-6.7_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-6.8
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.6.8
+      parts:
+      - id: iso27001-2022-a-6.8_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+  - id: iso27001-2022-a-7
+    title: A.7 identifiers
+    controls:
+    - id: iso27001-2022-a-7.1
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.7.1
+      parts:
+      - id: iso27001-2022-a-7.1_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-7.2
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.7.2
+      parts:
+      - id: iso27001-2022-a-7.2_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-7.3
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.7.3
+      parts:
+      - id: iso27001-2022-a-7.3_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-7.4
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.7.4
+      parts:
+      - id: iso27001-2022-a-7.4_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-7.5
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.7.5
+      parts:
+      - id: iso27001-2022-a-7.5_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-7.6
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.7.6
+      parts:
+      - id: iso27001-2022-a-7.6_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-7.7
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.7.7
+      parts:
+      - id: iso27001-2022-a-7.7_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-7.8
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.7.8
+      parts:
+      - id: iso27001-2022-a-7.8_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-7.9
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.7.9
+      parts:
+      - id: iso27001-2022-a-7.9_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-7.10
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.7.10
+      parts:
+      - id: iso27001-2022-a-7.10_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-7.11
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.7.11
+      parts:
+      - id: iso27001-2022-a-7.11_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-7.12
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.7.12
+      parts:
+      - id: iso27001-2022-a-7.12_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-7.13
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.7.13
+      parts:
+      - id: iso27001-2022-a-7.13_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-7.14
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.7.14
+      parts:
+      - id: iso27001-2022-a-7.14_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+  - id: iso27001-2022-a-8
+    title: A.8 identifiers
+    controls:
+    - id: iso27001-2022-a-8.1
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.8.1
+      parts:
+      - id: iso27001-2022-a-8.1_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-8.2
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.8.2
+      parts:
+      - id: iso27001-2022-a-8.2_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-8.3
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.8.3
+      parts:
+      - id: iso27001-2022-a-8.3_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-8.4
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.8.4
+      parts:
+      - id: iso27001-2022-a-8.4_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-8.5
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.8.5
+      parts:
+      - id: iso27001-2022-a-8.5_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-8.6
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.8.6
+      parts:
+      - id: iso27001-2022-a-8.6_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-8.7
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.8.7
+      parts:
+      - id: iso27001-2022-a-8.7_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-8.8
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.8.8
+      parts:
+      - id: iso27001-2022-a-8.8_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-8.9
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.8.9
+      parts:
+      - id: iso27001-2022-a-8.9_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-8.10
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.8.10
+      parts:
+      - id: iso27001-2022-a-8.10_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-8.11
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.8.11
+      parts:
+      - id: iso27001-2022-a-8.11_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-8.12
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.8.12
+      parts:
+      - id: iso27001-2022-a-8.12_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-8.13
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.8.13
+      parts:
+      - id: iso27001-2022-a-8.13_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-8.14
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.8.14
+      parts:
+      - id: iso27001-2022-a-8.14_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-8.15
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.8.15
+      parts:
+      - id: iso27001-2022-a-8.15_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-8.16
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.8.16
+      parts:
+      - id: iso27001-2022-a-8.16_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-8.17
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.8.17
+      parts:
+      - id: iso27001-2022-a-8.17_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-8.18
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.8.18
+      parts:
+      - id: iso27001-2022-a-8.18_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-8.19
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.8.19
+      parts:
+      - id: iso27001-2022-a-8.19_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-8.20
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.8.20
+      parts:
+      - id: iso27001-2022-a-8.20_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-8.21
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.8.21
+      parts:
+      - id: iso27001-2022-a-8.21_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-8.22
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.8.22
+      parts:
+      - id: iso27001-2022-a-8.22_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-8.23
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.8.23
+      parts:
+      - id: iso27001-2022-a-8.23_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-8.24
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.8.24
+      parts:
+      - id: iso27001-2022-a-8.24_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-8.25
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.8.25
+      parts:
+      - id: iso27001-2022-a-8.25_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-8.26
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.8.26
+      parts:
+      - id: iso27001-2022-a-8.26_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-8.27
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.8.27
+      parts:
+      - id: iso27001-2022-a-8.27_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-8.28
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.8.28
+      parts:
+      - id: iso27001-2022-a-8.28_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-8.29
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.8.29
+      parts:
+      - id: iso27001-2022-a-8.29_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-8.30
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.8.30
+      parts:
+      - id: iso27001-2022-a-8.30_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-8.31
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.8.31
+      parts:
+      - id: iso27001-2022-a-8.31_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-8.32
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.8.32
+      parts:
+      - id: iso27001-2022-a-8.32_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-8.33
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.8.33
+      parts:
+      - id: iso27001-2022-a-8.33_smt
+        name: statement
+        prose: Licensed text intentionally omitted.
+    - id: iso27001-2022-a-8.34
+      title: Licensed text intentionally omitted.
+      props:
+      - name: label
+        value: A.8.34
+      parts:
+      - id: iso27001-2022-a-8.34_smt
+        name: statement
+        prose: Licensed text intentionally omitted.

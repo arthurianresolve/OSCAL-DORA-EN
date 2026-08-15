@@ -1,0 +1,1306 @@
+{
+  "format-version": 1,
+  "oscal-version": "1.2.3",
+  "canonical-format": "XML",
+  "sources": [
+    {
+      "path": "components/src/article-16_component-definition.xml",
+      "sha256": "855c14043c0912b5633dc9bdde011d576ce2e7420d3d6e54d069a0dc5ffe6925"
+    },
+    {
+      "path": "components/src/critical-provider_component-definition.xml",
+      "sha256": "56b745330e97f59acc586f35210a092c48d07d21f7e290e88fe905f38a95bc77"
+    },
+    {
+      "path": "components/src/full-scope_component-definition.xml",
+      "sha256": "8adedbfc46e70a697f474615d01baca524b7999af92cd42ba750d451cf14cf01"
+    },
+    {
+      "path": "examples/src/article-16/assessment-plan.xml",
+      "sha256": "553315d17a656dc8f1e3c9442b11382cc77959c810c7177dee6b3ac16b2cfeff"
+    },
+    {
+      "path": "examples/src/article-16/assessment-results.xml",
+      "sha256": "007c270c21b56e6200df04295e8951d76ff04670b5885a19e277bc7020d9a438"
+    },
+    {
+      "path": "examples/src/article-16/plan-of-action-and-milestones.xml",
+      "sha256": "ee70ee50d9b48ee66d83fa4dab35e79680ce6f6c9570ec5d13d3fc84e9eb3f20"
+    },
+    {
+      "path": "examples/src/article-16/system-security-plan.xml",
+      "sha256": "ce9e0753385ed06f3a9e7b6d912b19f8aedfb8a3ebc590bc9577bd1714b83a62"
+    },
+    {
+      "path": "examples/src/critical-provider/assessment-plan.xml",
+      "sha256": "16dbe85a75a0ef27b0184c2d3161577a01972573e304b4d3a57890a1d1ee63ba"
+    },
+    {
+      "path": "examples/src/critical-provider/assessment-results.xml",
+      "sha256": "0add8f9fe0bab99a54f6ac305c81ea515d7d495b16b23b5fab29fdaf638e6d2c"
+    },
+    {
+      "path": "examples/src/critical-provider/plan-of-action-and-milestones.xml",
+      "sha256": "f24adf065079b82ac2d1d4f5ac94ce835a929752b10c85af9b3fa83dc3d511f0"
+    },
+    {
+      "path": "examples/src/critical-provider/system-security-plan.xml",
+      "sha256": "3f7eb1a1867b04cfed814ffb3aff25d74705990c90f81e3d0e8b8c7539093bb4"
+    },
+    {
+      "path": "examples/src/full-scope/assessment-plan.xml",
+      "sha256": "d99e73b17edc0b651c28d1b92909d21465216f9b645457f988dfc0b8955a790e"
+    },
+    {
+      "path": "examples/src/full-scope/assessment-results.xml",
+      "sha256": "7894500649c3e48d40d5a9430676d0d695eab9cbd20f3ca6e5c7dc4883029990"
+    },
+    {
+      "path": "examples/src/full-scope/plan-of-action-and-milestones.xml",
+      "sha256": "8cfc2bf1d3994937a5f2ba637a0693f2d6bb7e5118d4518f9195eff55ce05546"
+    },
+    {
+      "path": "examples/src/full-scope/system-security-plan.xml",
+      "sha256": "efe1bb17b58adf268056f2f0538be45fa9125d4e233eb067265a8626e1863310"
+    },
+    {
+      "path": "mappings/generated/iso-iec-27001-2022_identifier_catalog.xml",
+      "sha256": "6b06a5d39e162660636f56ddd396c977fe4753bc731f11b90482a5117cea349b"
+    },
+    {
+      "path": "profiles/generated/dora-article-16_profile.xml",
+      "sha256": "98ac02f8cd23d3044382a06ac709f650110fa26b857535a83812be718f965987"
+    },
+    {
+      "path": "profiles/generated/dora-critical-provider_profile.xml",
+      "sha256": "fd826252ccbfaf54d587ff3cdbf369ce48c055ed9b050ebede45a346aad76e2d"
+    },
+    {
+      "path": "profiles/generated/dora-financial-entity-full_profile.xml",
+      "sha256": "4a9ced1ef9ea24fc4f9c88a3fa61b0e0b5dfd06427ec6c710e4f59882d0e9d43"
+    },
+    {
+      "path": "profiles/resolved/dora-article-16.catalog.xml",
+      "sha256": "e9e6d962b28b54c5f3c7b56b82a946e57ae26ff0f6b9fa58f049adb6c535f814"
+    },
+    {
+      "path": "profiles/resolved/dora-critical-provider.catalog.xml",
+      "sha256": "6ba170e3927d5cb84426272d41be47d7adc476def46f95e7493a3180e034413e"
+    },
+    {
+      "path": "profiles/resolved/dora-financial-entity-full.catalog.xml",
+      "sha256": "e9c3ffdb61301957f036d54e30e062e5d01e1651b753c9e26b37faf149ca1b8c"
+    },
+    {
+      "path": "src/eu/catalogs/dora-2022-2554-catalog.xml",
+      "sha256": "fd6725e72a3369a37167c6d7ae75fd564746e4c8b132316ca6b8243920075e98"
+    },
+    {
+      "path": "src/eu/catalogs/dora-2022-2556-catalog.xml",
+      "sha256": "6ce35db534824a9a8552b7225662cce6864078d8ce1487ffbabd9a005189244b"
+    },
+    {
+      "path": "src/eu/catalogs/dora-2024-1502-catalog.xml",
+      "sha256": "65fc3dcb47e9821fb4e37fc216baf69947a3ebfd8c4d53bdc9f475a21b0e5c77"
+    },
+    {
+      "path": "src/eu/catalogs/dora-2024-1505-catalog.xml",
+      "sha256": "a39698dd68b1b077dd583782aa35478185e48976da8549d10cbf8e864d4ddb65"
+    },
+    {
+      "path": "src/eu/catalogs/dora-2024-1772-catalog.xml",
+      "sha256": "9a27b45ec840022da0d30d8ab74c0ea2c6b54fa6f437c600c3143a6d19ad061b"
+    },
+    {
+      "path": "src/eu/catalogs/dora-2024-1773-catalog.xml",
+      "sha256": "0aa40f53d10e29891c05fc659f75bb416cf0971d3576a9b6bbacab429821736a"
+    },
+    {
+      "path": "src/eu/catalogs/dora-2024-1774-catalog.xml",
+      "sha256": "83df44a37bcf2b3813ffd3b49b96a85a427e2a92a3be6ec459c0d2818abfdd9b"
+    },
+    {
+      "path": "src/eu/catalogs/dora-2024-1774-corr-2025-05-15-catalog.xml",
+      "sha256": "94976c2e9837ceda7b7ef7e62483280087a2040b23ff592f6b0f1edcc91a0624"
+    },
+    {
+      "path": "src/eu/catalogs/dora-2024-22-catalog.xml",
+      "sha256": "85ff2933fa836348f5b98c98a072c8a0aee7c5f69ee4a7fe10b89abd94c64956"
+    },
+    {
+      "path": "src/eu/catalogs/dora-2024-2956-catalog.xml",
+      "sha256": "5da5779742155301fecf51fed9817ece6848137f85fdb48a4e96060629b6fc2c"
+    },
+    {
+      "path": "src/eu/catalogs/dora-2024-34-catalog.xml",
+      "sha256": "4f90ff7a61a931fafd9a10391925424fd5eb04e9e434fd75ccd24cd643625ec2"
+    },
+    {
+      "path": "src/eu/catalogs/dora-2024-36-catalog.xml",
+      "sha256": "5c9bb5511dbd0d6c2160a1a3cbd82dcf95e1277eebef20fbc967c64e1fc51862"
+    },
+    {
+      "path": "src/eu/catalogs/dora-2024-425-catalog.xml",
+      "sha256": "9fb895ce282e463241362d83488e3cccec29af9a270e38556130da69093bf90b"
+    },
+    {
+      "path": "src/eu/catalogs/dora-2025-1190-catalog.xml",
+      "sha256": "8015d2ad160db0db6321794ebbae7804d66880bfbe110b23153f0cbb5b5671ab"
+    },
+    {
+      "path": "src/eu/catalogs/dora-2025-295-catalog.xml",
+      "sha256": "2ad8f1d111bf13755ae8e8308cbd6887cea767d720c72f819b01387acb753933"
+    },
+    {
+      "path": "src/eu/catalogs/dora-2025-301-catalog.xml",
+      "sha256": "e9e14c1be201b37e7f71c9402d4f5e86e87eef457fae81d7afd632f17fbfe764"
+    },
+    {
+      "path": "src/eu/catalogs/dora-2025-302-catalog.xml",
+      "sha256": "4e135f8cac9f236e78ef724dc77e3622f57ac847629709d070e04c31e75ceb58"
+    },
+    {
+      "path": "src/eu/catalogs/dora-2025-420-catalog.xml",
+      "sha256": "0b622edfe3fdce6df51951cbf0fceb3251bd99bef2ec1c91780cc0ef26eff2cc"
+    },
+    {
+      "path": "src/eu/catalogs/dora-2025-532-catalog.xml",
+      "sha256": "9f7777a4d4addff0a86ee09ac46b2d9bf584145aa7ecae0766ddd710ad7d1d3e"
+    },
+    {
+      "path": "src/eu/catalogs/dora-2025-ctpp-list-catalog.xml",
+      "sha256": "a79d1ca6955e312a731ea18235503bd425f10ae4ad9d4239254018f32f507169"
+    },
+    {
+      "path": "src/eu/catalogs/dora-2026-qas-catalog.xml",
+      "sha256": "87539fa465dc2e7bfaf2b254f4bfca385da8ef49511482ab68cca2982cf2e5b1"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "json/components/src/article-16_component-definition.json",
+      "sha256": "f444d204c9f393703aff503e6efee373273d22839d672a80c02122a5644aa2a1",
+      "size": 3994
+    },
+    {
+      "path": "json/components/src/critical-provider_component-definition.json",
+      "sha256": "619c1ff26e64aa0d577cdd756e630f80e8717730c657bb1aa51c44366a6779bb",
+      "size": 4055
+    },
+    {
+      "path": "json/components/src/full-scope_component-definition.json",
+      "sha256": "1046acb50b54f0c34d1c1141e24ddc72dad951c2a75b45c2a0c17a63dc27ba2d",
+      "size": 5489
+    },
+    {
+      "path": "json/examples/src/article-16/assessment-plan.json",
+      "sha256": "b1f0438ed8935b80ee09d45d3c37a89f70026f11998ca33193435c6b68fc0ea2",
+      "size": 5252
+    },
+    {
+      "path": "json/examples/src/article-16/assessment-results.json",
+      "sha256": "c2845b2b92f14a1fbdad3a203a2f1780355db229c31b6484a9effefd6386f7fa",
+      "size": 5691
+    },
+    {
+      "path": "json/examples/src/article-16/plan-of-action-and-milestones.json",
+      "sha256": "0d62f80fafc92943814af0f3db25e3961a7c29987b69fe1bd3ff2d5f6ab72b07",
+      "size": 6415
+    },
+    {
+      "path": "json/examples/src/article-16/system-security-plan.json",
+      "sha256": "709cc4fad67a9f553ec2557142375c80809571f6d6345df466b6ca4a1256f974",
+      "size": 6891
+    },
+    {
+      "path": "json/examples/src/critical-provider/assessment-plan.json",
+      "sha256": "cae832cafeb74cb6103bfb361f75cb91b474ce4b7b9b9d2d7627a4ffd1eeb57b",
+      "size": 6296
+    },
+    {
+      "path": "json/examples/src/critical-provider/assessment-results.json",
+      "sha256": "258e879f81cca8c76acf578c8809bced24696cb4149cdc4c165ac98e6b7f3d1e",
+      "size": 5740
+    },
+    {
+      "path": "json/examples/src/critical-provider/plan-of-action-and-milestones.json",
+      "sha256": "aafc25574f8436b0fbcebfcb885bc406c589256476517d222bae9a632823596a",
+      "size": 6442
+    },
+    {
+      "path": "json/examples/src/critical-provider/system-security-plan.json",
+      "sha256": "f98e0e483895a4bc6a757c64bd19d90e9df33b2d267681453b2f38ae43677982",
+      "size": 6981
+    },
+    {
+      "path": "json/examples/src/full-scope/assessment-plan.json",
+      "sha256": "8eb17c046ea386cbb2377a6297851b147715375a60be75cd57c07c3402bd6d0e",
+      "size": 6182
+    },
+    {
+      "path": "json/examples/src/full-scope/assessment-results.json",
+      "sha256": "747f52bff989a9ab0be276ce7233f90fabb884b36a4dc803127f1f206b5f570e",
+      "size": 5702
+    },
+    {
+      "path": "json/examples/src/full-scope/plan-of-action-and-milestones.json",
+      "sha256": "cab8524c0cc53583dd8ee09a76211a016e3d275e23c6426294734eb7cc0159d3",
+      "size": 6354
+    },
+    {
+      "path": "json/examples/src/full-scope/system-security-plan.json",
+      "sha256": "0fc0b2ff5307d62f41953589f4efb88b24f53dd3e70d666fa54bc0cc4c319c1f",
+      "size": 8213
+    },
+    {
+      "path": "json/mappings/generated/iso-iec-27001-2022_identifier_catalog.json",
+      "sha256": "8995128489431fbff010cfde20854ac1a4ce109293700dc8833c23688a640e60",
+      "size": 67466
+    },
+    {
+      "path": "json/native-artifacts/article-16/evidence-index-sample.json",
+      "sha256": "57f9e84648d5a1993dc2c0bcc525fa096cf15f9b503fdde66eb86e02e889744b",
+      "size": 383
+    },
+    {
+      "path": "json/native-artifacts/article-16/incident-log-sample.json",
+      "sha256": "11b1c5a70e804a5639c7451ee99fb750a32e18150e7858c722f42d59ec4d5033",
+      "size": 391
+    },
+    {
+      "path": "json/native-artifacts/article-16/remediation-tracker-sample.csv",
+      "sha256": "9d99d6a5f700286b5c770a5e93c0bdf387b00da0a9845c63e98dfbe5c4bf4ad0",
+      "size": 198
+    },
+    {
+      "path": "json/native-artifacts/article-16/simplified-ict-risk-register-sample.csv",
+      "sha256": "26a75bc8f15622020b6b6f4ad71a4a9fcfff10e3d2df8009c20460a4a5562511",
+      "size": 221
+    },
+    {
+      "path": "json/native-artifacts/critical-provider/designation-record-sample.json",
+      "sha256": "df2e384db75efab938ceb4bbca4c14fcda5d9f89002c35031353b89ff1534f4c",
+      "size": 276
+    },
+    {
+      "path": "json/native-artifacts/critical-provider/evidence-index-sample.json",
+      "sha256": "e6589218e966ba3cd664f0e35fd9d53bb2f747399771d7240c9423eb5def7001",
+      "size": 412
+    },
+    {
+      "path": "json/native-artifacts/critical-provider/oversight-examination-plan-sample.json",
+      "sha256": "581f846183aaccc49427bf70e6c4ef9864d58ea702158e3c43a14a9af24d9cbe",
+      "size": 269
+    },
+    {
+      "path": "json/native-artifacts/critical-provider/oversight-findings-sample.json",
+      "sha256": "f5b7183b669c65487ce64ec80b56bad2055cbfbaaba060971939f78c6d1ba022",
+      "size": 275
+    },
+    {
+      "path": "json/native-artifacts/critical-provider/remediation-tracker-sample.csv",
+      "sha256": "912e2043131de8727b2db9df2717c808434ae1d58ba15a1a5c0559cc9649bcbb",
+      "size": 210
+    },
+    {
+      "path": "json/native-artifacts/full-scope/evidence-index-sample.json",
+      "sha256": "93f3d4900a50d54a0a8989488e313eb65c9299d998a818a1b88e212401f7b287",
+      "size": 386
+    },
+    {
+      "path": "json/native-artifacts/full-scope/ict-contract-register-sample.csv",
+      "sha256": "c02217deefb511871d9da6796511a98033520e66fd66c1d7f13ee573f451eef8",
+      "size": 257
+    },
+    {
+      "path": "json/native-artifacts/full-scope/major-ict-incident-report-sample.json",
+      "sha256": "4f69661481c9ec173a0c61bd748ce7aea9ae8a859423a5bedd36f43aedf8c3f3",
+      "size": 411
+    },
+    {
+      "path": "json/native-artifacts/full-scope/register-of-information-sample.csv",
+      "sha256": "7292d45723cf59053ff521072d1adc8bb932ac64cd04e5342f09b1236d6969c3",
+      "size": 275
+    },
+    {
+      "path": "json/native-artifacts/full-scope/remediation-tracker-sample.csv",
+      "sha256": "1a67d3d96fb476331a04e797d28161b339b8bf77dd6a4da6ee83f1b9f12355ca",
+      "size": 197
+    },
+    {
+      "path": "json/native-artifacts/full-scope/tlpt-summary-sample.json",
+      "sha256": "39ad8a1f8b2343333bdccdd52b83329a788a0b044091871dd84f342453ad1d09",
+      "size": 346
+    },
+    {
+      "path": "json/profiles/generated/dora-article-16_profile.json",
+      "sha256": "ba552ec570f45544f455c7c3328f3ec71b85bf12d2c138d7aa7943989aeed13c",
+      "size": 23143
+    },
+    {
+      "path": "json/profiles/generated/dora-critical-provider_profile.json",
+      "sha256": "7979ec419489f16e8882128661719ab98b77e5350f7c03abb7ff282fb34132e9",
+      "size": 12379
+    },
+    {
+      "path": "json/profiles/generated/dora-financial-entity-full_profile.json",
+      "sha256": "f92f26d65a1f84e977d1e3577dbad2c3f9323aaef80a4dcb0bbe9e2242c2de49",
+      "size": 59178
+    },
+    {
+      "path": "json/profiles/resolved/dora-article-16.catalog.json",
+      "sha256": "2dbccdc7759ec62eab2acc6a51ba4e5fcaeae564cc197f97fdb4da2fea5bc244",
+      "size": 1638010
+    },
+    {
+      "path": "json/profiles/resolved/dora-critical-provider.catalog.json",
+      "sha256": "1347d4e4127ed28ea2aafb7c8ab3f727dd82719ec2e6e5b7cd960e18ba5edb10",
+      "size": 836211
+    },
+    {
+      "path": "json/profiles/resolved/dora-financial-entity-full.catalog.json",
+      "sha256": "8badd37a8d9441cf192b88e85edb0f228d2531f93e52de0878d2ee6aa8fc1cc0",
+      "size": 4287114
+    },
+    {
+      "path": "json/src/eu/catalogs/dora-2022-2554-catalog.json",
+      "sha256": "280bb0ab4c907e64d5358cfd0da1a9060d5d1806596c663731fe6d36e28e7770",
+      "size": 3047633
+    },
+    {
+      "path": "json/src/eu/catalogs/dora-2022-2556-catalog.json",
+      "sha256": "2f614d25fba0f7fc5177ca66173bf99e8e332fe6da4d41f05af780adabebd4b7",
+      "size": 410687
+    },
+    {
+      "path": "json/src/eu/catalogs/dora-2024-1502-catalog.json",
+      "sha256": "761c3d789e9e0f248ce9ba0f6eb4f24be6216bc06d0e95f8f926cd04d623edc8",
+      "size": 153529
+    },
+    {
+      "path": "json/src/eu/catalogs/dora-2024-1505-catalog.json",
+      "sha256": "0276a82eda2b5156f838a23e604a02634114dbc711abc3fe589bea20c06517ef",
+      "size": 111926
+    },
+    {
+      "path": "json/src/eu/catalogs/dora-2024-1772-catalog.json",
+      "sha256": "d14080c63f85964d6c67f6315ddec7841e8581117484044c88b82078d7641f3c",
+      "size": 319550
+    },
+    {
+      "path": "json/src/eu/catalogs/dora-2024-1773-catalog.json",
+      "sha256": "13e22a0eed4dcbd5acab0e06708314a469ef2ef83ca048fa66f16f0da7491f81",
+      "size": 373653
+    },
+    {
+      "path": "json/src/eu/catalogs/dora-2024-1774-catalog.json",
+      "sha256": "0ff2c7de5f4dfff3395144ea011828789a66ec19d219b267b57d2f440d6719b1",
+      "size": 2549987
+    },
+    {
+      "path": "json/src/eu/catalogs/dora-2024-1774-corr-2025-05-15-catalog.json",
+      "sha256": "352cffa2a2e6d2c926e23e288eb582b8b96bbcb1e335dc9a5537707d375813d0",
+      "size": 8335
+    },
+    {
+      "path": "json/src/eu/catalogs/dora-2024-22-catalog.json",
+      "sha256": "f6c8d7bbe2261bd85815d16adfa7a6f404fd630fb1eca9c5d6413a854b2f1ecf",
+      "size": 7480
+    },
+    {
+      "path": "json/src/eu/catalogs/dora-2024-2956-catalog.json",
+      "sha256": "5f2c1c2aec2adbb7ec325baa6505a59ad275dd9f7607c8d6c813cc9e5ce403bc",
+      "size": 176896
+    },
+    {
+      "path": "json/src/eu/catalogs/dora-2024-34-catalog.json",
+      "sha256": "d52b5301a4ad22eae1a27b4f41b5a50a382f1b62c9e9e1ee67596951969d4d80",
+      "size": 10677
+    },
+    {
+      "path": "json/src/eu/catalogs/dora-2024-36-catalog.json",
+      "sha256": "a59bc409dea6437c85a8aaec7c05b77ff1163f2af34364eb32bf451265f28724",
+      "size": 7689
+    },
+    {
+      "path": "json/src/eu/catalogs/dora-2024-425-catalog.json",
+      "sha256": "ef285a8b88acc8150a62b3f970128825f5a8a280e578faa9c47c97eaa5ac3e96",
+      "size": 7269
+    },
+    {
+      "path": "json/src/eu/catalogs/dora-2025-1190-catalog.json",
+      "sha256": "f4f87a2cdb98dbb21ecfae44e6428c3d181af7ad73d67c8d245ba56c1486ddd7",
+      "size": 1246380
+    },
+    {
+      "path": "json/src/eu/catalogs/dora-2025-295-catalog.json",
+      "sha256": "151461bd02c9687fbf3908ccfea248f053f4823fd6c94dbb80cee3651752ab50",
+      "size": 384651
+    },
+    {
+      "path": "json/src/eu/catalogs/dora-2025-301-catalog.json",
+      "sha256": "b1fb5a3d0c614c44edee55fd58c92154f4f8d374e19fb1a09c6348f002baf2d6",
+      "size": 221713
+    },
+    {
+      "path": "json/src/eu/catalogs/dora-2025-302-catalog.json",
+      "sha256": "d596be03fc3afc85d6859f14c4c714416c124b6ee18a3c3fd460f52bed747a0d",
+      "size": 103274
+    },
+    {
+      "path": "json/src/eu/catalogs/dora-2025-420-catalog.json",
+      "sha256": "7849ba1608195794dfc1ac3b6916a1d855251ead876fe58529de4edcd09e2761",
+      "size": 184634
+    },
+    {
+      "path": "json/src/eu/catalogs/dora-2025-532-catalog.json",
+      "sha256": "9a6425116a8132244868d11f082c9742e0ed9c556fcccf853739b3df97e87dcc",
+      "size": 224267
+    },
+    {
+      "path": "json/src/eu/catalogs/dora-2025-ctpp-list-catalog.json",
+      "sha256": "b1f97a4f65ed68661a0a16a4f1beda98e92c3ce9e435a12b70c9d7f57d1ee392",
+      "size": 7676
+    },
+    {
+      "path": "json/src/eu/catalogs/dora-2026-qas-catalog.json",
+      "sha256": "bd5d3f11945d577c2e5641b1639c5025b7ea920d3fed6f1fb6dff1103df34a14",
+      "size": 7155
+    },
+    {
+      "path": "metadata/legal/coverage-ledger.json",
+      "sha256": "8a489bf034db28350493d9cdf54a09dee70cfbc94263ce3db4a153dcae25dc51",
+      "size": 3225325
+    },
+    {
+      "path": "metadata/legal/coverage-ledger.schema.json",
+      "sha256": "d7f1572d7bc2467c58fd20dd3f86698154b32c0836ef282cdebc6a29dee4f1be",
+      "size": 5873
+    },
+    {
+      "path": "metadata/legal/inventory-observation.json",
+      "sha256": "0183718088fabf87f3f5a1c7981ef1562cd15c06b692f56ccf72a00ef80e2266",
+      "size": 2269
+    },
+    {
+      "path": "metadata/legal/inventory-observation.schema.json",
+      "sha256": "420f6e1597c501564b19a7fc187e28e7c1acd309462c3efc89182d9ab9b98df4",
+      "size": 933
+    },
+    {
+      "path": "metadata/legal/level3-source-units.schema.json",
+      "sha256": "610a3f6acc603fd89fa14e961dd53eb795318445ec2574daf03c63479447bc3c",
+      "size": 3092
+    },
+    {
+      "path": "metadata/legal/seed/level3-source-units.json",
+      "sha256": "92f9a55871b17bbfec0c01f64d95f70e1aabb215bae4d5e4894c65101c9d0052",
+      "size": 5349
+    },
+    {
+      "path": "metadata/legal/snapshots/eiopa-2024-425.json",
+      "sha256": "3afdc3641d44da3016628a5c3df7a23234152fd73b682cbe1a77f08b8c6e7ee4",
+      "size": 1776
+    },
+    {
+      "path": "metadata/legal/snapshots/esa-2024-22.json",
+      "sha256": "a1649bd9c2939609ebaa44387a8d0b57cbb06e01cd2df9e61c6d8a806d8bbeff",
+      "size": 1989
+    },
+    {
+      "path": "metadata/legal/snapshots/esa-2024-34.json",
+      "sha256": "7b98a954d8446e3454e76b43aa15a2bf0708cc027bd83dd086ea2532abb05325",
+      "size": 2898
+    },
+    {
+      "path": "metadata/legal/snapshots/esa-2024-36.json",
+      "sha256": "0aedd571bb2ba3e625e4e761b389062897cd68ead501cac59d5daf210176269a",
+      "size": 1950
+    },
+    {
+      "path": "metadata/legal/snapshots/esa-2025-ctpp-list.json",
+      "sha256": "ce075b92d8df3d3b2c92a9d51f71f1fedbbaee295bb9e6facf3c40a8c297591b",
+      "size": 1911
+    },
+    {
+      "path": "metadata/legal/snapshots/esa-2026-dora-qas.json",
+      "sha256": "65ec25ff62163d185e44995de3b81fd9c8122ab2c0e09a230670865fbf2dd3ca",
+      "size": 1823
+    },
+    {
+      "path": "metadata/legal/snapshots/eu-2022-2554.json",
+      "sha256": "f764618d98ca0b92967eb731a434b16f057675d8511144a06e72ddf96b09a214",
+      "size": 362294
+    },
+    {
+      "path": "metadata/legal/snapshots/eu-2022-2556.json",
+      "sha256": "027ec7c864a5f94cf13837e935dd5bbb8396bf43f32b51b8f9cf6b8442a8d7dd",
+      "size": 47852
+    },
+    {
+      "path": "metadata/legal/snapshots/eu-2024-1502.json",
+      "sha256": "e41c3997ed8dbf4e53bd38786cca2f1cc0aa980a41a653f814e0c2e7e02365b3",
+      "size": 19617
+    },
+    {
+      "path": "metadata/legal/snapshots/eu-2024-1505.json",
+      "sha256": "ec2458e04803d43877479c9e73e1f0f6446ed37588a26d04cd609b28446bfa6d",
+      "size": 15552
+    },
+    {
+      "path": "metadata/legal/snapshots/eu-2024-1772.json",
+      "sha256": "7d0be7da68140609986b1375e9b485c13f1dcaf7e239e3129ab38e38e30df608",
+      "size": 37770
+    },
+    {
+      "path": "metadata/legal/snapshots/eu-2024-1773.json",
+      "sha256": "e3fd2624e754732e9a6eafc71fd03c916bc1a09fb7df9691916fe483ca455b08",
+      "size": 41179
+    },
+    {
+      "path": "metadata/legal/snapshots/eu-2024-1774-corr-2025-05-15.json",
+      "sha256": "dd526d6db9b564ceeea7bcaf5d0c2206fee8443a8736e82e550fda661537192d",
+      "size": 2441
+    },
+    {
+      "path": "metadata/legal/snapshots/eu-2024-1774.json",
+      "sha256": "da1eaf82e50cb5f0b0c84c3bb01e20c44784e97719fba36870a2eff5cf5001e2",
+      "size": 247216
+    },
+    {
+      "path": "metadata/legal/snapshots/eu-2024-2956.json",
+      "sha256": "22cc3387afc7089760f7258b11e6098fc00938d9c11fde385b0cb4bdc5aad39b",
+      "size": 18487
+    },
+    {
+      "path": "metadata/legal/snapshots/eu-2025-1190.json",
+      "sha256": "d58e0e18f691959cac9e304e4f990b8e2ebcfa931fef58c92de778c9f4ae6bc1",
+      "size": 122973
+    },
+    {
+      "path": "metadata/legal/snapshots/eu-2025-295.json",
+      "sha256": "2602ba3c57594a627697716316d1c195cf3c8069bd3b526287de3518f02c1e33",
+      "size": 39545
+    },
+    {
+      "path": "metadata/legal/snapshots/eu-2025-301.json",
+      "sha256": "ee8522df16af63924c6329f75e3dfdf8e3aa166a723b3f01951e0916b593f143",
+      "size": 22898
+    },
+    {
+      "path": "metadata/legal/snapshots/eu-2025-302.json",
+      "sha256": "c907a0a307932c71bb56bb4736476ed75aaa65e21e0e77ee937ece2f9a6b77f5",
+      "size": 16374
+    },
+    {
+      "path": "metadata/legal/snapshots/eu-2025-420.json",
+      "sha256": "2a520d41e86c402ec875c73a8ccfbfc57b84aab8c1f31d6d78f3469c335574a7",
+      "size": 20703
+    },
+    {
+      "path": "metadata/legal/snapshots/eu-2025-532.json",
+      "sha256": "04ae516608607a7003cb423b74a0030bc19d1d9457e0b68f396d660970a4ee9e",
+      "size": 27418
+    },
+    {
+      "path": "metadata/legal/source-manifest.json",
+      "sha256": "ca7b084cabd82d9e08598eb3b83bcc0d766bc882c201952e2e0efc9af106406d",
+      "size": 27940
+    },
+    {
+      "path": "metadata/legal/source-manifest.schema.json",
+      "sha256": "3b94496c360c17e9c6e2e5ee4734434b822057187cfc984295dd812be8fc47da",
+      "size": 4181
+    },
+    {
+      "path": "metadata/legal/source-snapshot.schema.json",
+      "sha256": "29e95ca9575bbe33ae1861a7750ff67dd04cb8a93646d8f6126a12d699b71677",
+      "size": 2867
+    },
+    {
+      "path": "metadata/mappings/dora-to-iso.coverage.schema.json",
+      "sha256": "e1cbbab263dffd5a0ab3163a3fb6ef0285ba19d052409954309fc5463211243d",
+      "size": 2626
+    },
+    {
+      "path": "metadata/mappings/dora-to-iso.decisions.json",
+      "sha256": "7a09cfdee6e7fe7390275b1081e9c9d73cbc0c1fc7f4b12c866ae18c5b3a3d1c",
+      "size": 297
+    },
+    {
+      "path": "metadata/mappings/dora-to-iso.decisions.schema.json",
+      "sha256": "79097ddb6930ea2893a2ce574ada1506f421f443491bebb0c39c6417361f5db3",
+      "size": 2696
+    },
+    {
+      "path": "metadata/mappings/generated/dora-to-iso-iec-27001.coverage.json",
+      "sha256": "1b36ec075bc70d8c68f15fe657b2e06f117b684b24577f6143226a967f8cb302",
+      "size": 901866
+    },
+    {
+      "path": "metadata/mappings/secondary-crosswalk-observations.json",
+      "sha256": "13ef871b74136c9d5f74dd8319dbd64d5ef04a1ae05e8e92e9820e2183097e09",
+      "size": 9720
+    },
+    {
+      "path": "metadata/mappings/secondary-crosswalk-observations.schema.json",
+      "sha256": "25d823cfcfb4f170f8a4800c027643a70da5460cd84c4f80991d7ae44ffe1220",
+      "size": 2515
+    },
+    {
+      "path": "metadata/profiles/contexts/article-16-investment-firm.json",
+      "sha256": "f82bb8df7b28c40074f6bf62eb5c8042b3192390c0e45f3d68f9b8342588c219",
+      "size": 712
+    },
+    {
+      "path": "metadata/profiles/contexts/critical-provider.json",
+      "sha256": "5169cc5eb12b578c955423508c83345388beb2db00bc46e13f2c4dc5ce0f75e8",
+      "size": 737
+    },
+    {
+      "path": "metadata/profiles/contexts/full-scope-credit-institution.json",
+      "sha256": "dfcb4f8d68f2a42be69a94e618b8eeed1204826721b81a4c6029e5f54a5af30b",
+      "size": 728
+    },
+    {
+      "path": "metadata/profiles/generated/dora-article-16.decisions.json",
+      "sha256": "90b07bf297350c9ab87e196519b593b96dfffd47e64dd6bc2468b793ea36fdd7",
+      "size": 1103016
+    },
+    {
+      "path": "metadata/profiles/generated/dora-article-16.unresolved.json",
+      "sha256": "bf866c3b422e81e98cc5029d7f76f9041142b167e5a810965332a45b45c1c84c",
+      "size": 116
+    },
+    {
+      "path": "metadata/profiles/generated/dora-critical-provider.decisions.json",
+      "sha256": "b51e710014270825bf540a57a82fc1ddc495a4a51d2be43d7227d1cfb875d4cf",
+      "size": 878772
+    },
+    {
+      "path": "metadata/profiles/generated/dora-critical-provider.unresolved.json",
+      "sha256": "1f7d1a0787669651a0fe436e827b3c28146cac4641e37c65b02abe61c206d159",
+      "size": 123
+    },
+    {
+      "path": "metadata/profiles/generated/dora-financial-entity-full.decisions.json",
+      "sha256": "649d476a7d4a62bacf41c37001f86eb5ff3ba884096ff1a30582dffe586ebb12",
+      "size": 1070394
+    },
+    {
+      "path": "metadata/profiles/generated/dora-financial-entity-full.unresolved.json",
+      "sha256": "368054a42c0ead3e370542611c58ebd9a3f150e754a0140aa97165cfbb92036e",
+      "size": 127
+    },
+    {
+      "path": "metadata/profiles/profile-library.json",
+      "sha256": "888d942621ec23c66a172603be9c32cf8be39e77dd8fc9ead8d618926133cc3e",
+      "size": 2534
+    },
+    {
+      "path": "metadata/profiles/profile-matrix.json",
+      "sha256": "0cc30481ae2b747ac1c4f8ff01bbb79f12bf401ce694c630da95ae455ca63a4e",
+      "size": 11854
+    },
+    {
+      "path": "metadata/rules/applicability-context.schema.json",
+      "sha256": "d56b3d5ea098dd28425ad29f73f68e402b453076bdf528c9662bf3fee325c80e",
+      "size": 5597
+    },
+    {
+      "path": "metadata/rules/applicability-rules.json",
+      "sha256": "5b6c771dcb3612303ccb10eda7b24e9c8f00344fcce5c3cef3405cbfd6c5ae6e",
+      "size": 3115
+    },
+    {
+      "path": "metadata/rules/extension-vocabulary.json",
+      "sha256": "aee3108366df18b427dc4ffe1ad9e3db21163dbfacdb9458522397b7b5c4c629",
+      "size": 6977
+    },
+    {
+      "path": "metadata/src/external/iso-iec-27001/iso-iec-27001-2022-a1-2024-identifiers.json",
+      "sha256": "dd4eeb6b19b48883ce8e49b3287c661f19968ff8f2f067d7f26935a3c16ea700",
+      "size": 1783
+    },
+    {
+      "path": "xml/components/src/article-16_component-definition.xml",
+      "sha256": "855c14043c0912b5633dc9bdde011d576ce2e7420d3d6e54d069a0dc5ffe6925",
+      "size": 3306
+    },
+    {
+      "path": "xml/components/src/critical-provider_component-definition.xml",
+      "sha256": "56b745330e97f59acc586f35210a092c48d07d21f7e290e88fe905f38a95bc77",
+      "size": 3367
+    },
+    {
+      "path": "xml/components/src/full-scope_component-definition.xml",
+      "sha256": "8adedbfc46e70a697f474615d01baca524b7999af92cd42ba750d451cf14cf01",
+      "size": 4467
+    },
+    {
+      "path": "xml/examples/src/article-16/assessment-plan.xml",
+      "sha256": "553315d17a656dc8f1e3c9442b11382cc77959c810c7177dee6b3ac16b2cfeff",
+      "size": 3965
+    },
+    {
+      "path": "xml/examples/src/article-16/assessment-results.xml",
+      "sha256": "007c270c21b56e6200df04295e8951d76ff04670b5885a19e277bc7020d9a438",
+      "size": 4521
+    },
+    {
+      "path": "xml/examples/src/article-16/plan-of-action-and-milestones.xml",
+      "sha256": "ee70ee50d9b48ee66d83fa4dab35e79680ce6f6c9570ec5d13d3fc84e9eb3f20",
+      "size": 4969
+    },
+    {
+      "path": "xml/examples/src/article-16/system-security-plan.xml",
+      "sha256": "ce9e0753385ed06f3a9e7b6d912b19f8aedfb8a3ebc590bc9577bd1714b83a62",
+      "size": 5910
+    },
+    {
+      "path": "xml/examples/src/critical-provider/assessment-plan.xml",
+      "sha256": "16dbe85a75a0ef27b0184c2d3161577a01972573e304b4d3a57890a1d1ee63ba",
+      "size": 4660
+    },
+    {
+      "path": "xml/examples/src/critical-provider/assessment-results.xml",
+      "sha256": "0add8f9fe0bab99a54f6ac305c81ea515d7d495b16b23b5fab29fdaf638e6d2c",
+      "size": 4570
+    },
+    {
+      "path": "xml/examples/src/critical-provider/plan-of-action-and-milestones.xml",
+      "sha256": "f24adf065079b82ac2d1d4f5ac94ce835a929752b10c85af9b3fa83dc3d511f0",
+      "size": 4996
+    },
+    {
+      "path": "xml/examples/src/critical-provider/system-security-plan.xml",
+      "sha256": "3f7eb1a1867b04cfed814ffb3aff25d74705990c90f81e3d0e8b8c7539093bb4",
+      "size": 6000
+    },
+    {
+      "path": "xml/examples/src/full-scope/assessment-plan.xml",
+      "sha256": "d99e73b17edc0b651c28d1b92909d21465216f9b645457f988dfc0b8955a790e",
+      "size": 4546
+    },
+    {
+      "path": "xml/examples/src/full-scope/assessment-results.xml",
+      "sha256": "7894500649c3e48d40d5a9430676d0d695eab9cbd20f3ca6e5c7dc4883029990",
+      "size": 4532
+    },
+    {
+      "path": "xml/examples/src/full-scope/plan-of-action-and-milestones.xml",
+      "sha256": "8cfc2bf1d3994937a5f2ba637a0693f2d6bb7e5118d4518f9195eff55ce05546",
+      "size": 4908
+    },
+    {
+      "path": "xml/examples/src/full-scope/system-security-plan.xml",
+      "sha256": "efe1bb17b58adf268056f2f0538be45fa9125d4e233eb067265a8626e1863310",
+      "size": 6749
+    },
+    {
+      "path": "xml/mappings/generated/iso-iec-27001-2022_identifier_catalog.xml",
+      "sha256": "6b06a5d39e162660636f56ddd396c977fe4753bc731f11b90482a5117cea349b",
+      "size": 39530
+    },
+    {
+      "path": "xml/native-artifacts/article-16/evidence-index-sample.json",
+      "sha256": "57f9e84648d5a1993dc2c0bcc525fa096cf15f9b503fdde66eb86e02e889744b",
+      "size": 383
+    },
+    {
+      "path": "xml/native-artifacts/article-16/incident-log-sample.json",
+      "sha256": "11b1c5a70e804a5639c7451ee99fb750a32e18150e7858c722f42d59ec4d5033",
+      "size": 391
+    },
+    {
+      "path": "xml/native-artifacts/article-16/remediation-tracker-sample.csv",
+      "sha256": "9d99d6a5f700286b5c770a5e93c0bdf387b00da0a9845c63e98dfbe5c4bf4ad0",
+      "size": 198
+    },
+    {
+      "path": "xml/native-artifacts/article-16/simplified-ict-risk-register-sample.csv",
+      "sha256": "26a75bc8f15622020b6b6f4ad71a4a9fcfff10e3d2df8009c20460a4a5562511",
+      "size": 221
+    },
+    {
+      "path": "xml/native-artifacts/critical-provider/designation-record-sample.json",
+      "sha256": "df2e384db75efab938ceb4bbca4c14fcda5d9f89002c35031353b89ff1534f4c",
+      "size": 276
+    },
+    {
+      "path": "xml/native-artifacts/critical-provider/evidence-index-sample.json",
+      "sha256": "e6589218e966ba3cd664f0e35fd9d53bb2f747399771d7240c9423eb5def7001",
+      "size": 412
+    },
+    {
+      "path": "xml/native-artifacts/critical-provider/oversight-examination-plan-sample.json",
+      "sha256": "581f846183aaccc49427bf70e6c4ef9864d58ea702158e3c43a14a9af24d9cbe",
+      "size": 269
+    },
+    {
+      "path": "xml/native-artifacts/critical-provider/oversight-findings-sample.json",
+      "sha256": "f5b7183b669c65487ce64ec80b56bad2055cbfbaaba060971939f78c6d1ba022",
+      "size": 275
+    },
+    {
+      "path": "xml/native-artifacts/critical-provider/remediation-tracker-sample.csv",
+      "sha256": "912e2043131de8727b2db9df2717c808434ae1d58ba15a1a5c0559cc9649bcbb",
+      "size": 210
+    },
+    {
+      "path": "xml/native-artifacts/full-scope/evidence-index-sample.json",
+      "sha256": "93f3d4900a50d54a0a8989488e313eb65c9299d998a818a1b88e212401f7b287",
+      "size": 386
+    },
+    {
+      "path": "xml/native-artifacts/full-scope/ict-contract-register-sample.csv",
+      "sha256": "c02217deefb511871d9da6796511a98033520e66fd66c1d7f13ee573f451eef8",
+      "size": 257
+    },
+    {
+      "path": "xml/native-artifacts/full-scope/major-ict-incident-report-sample.json",
+      "sha256": "4f69661481c9ec173a0c61bd748ce7aea9ae8a859423a5bedd36f43aedf8c3f3",
+      "size": 411
+    },
+    {
+      "path": "xml/native-artifacts/full-scope/register-of-information-sample.csv",
+      "sha256": "7292d45723cf59053ff521072d1adc8bb932ac64cd04e5342f09b1236d6969c3",
+      "size": 275
+    },
+    {
+      "path": "xml/native-artifacts/full-scope/remediation-tracker-sample.csv",
+      "sha256": "1a67d3d96fb476331a04e797d28161b339b8bf77dd6a4da6ee83f1b9f12355ca",
+      "size": 197
+    },
+    {
+      "path": "xml/native-artifacts/full-scope/tlpt-summary-sample.json",
+      "sha256": "39ad8a1f8b2343333bdccdd52b83329a788a0b044091871dd84f342453ad1d09",
+      "size": 346
+    },
+    {
+      "path": "xml/profiles/generated/dora-article-16_profile.xml",
+      "sha256": "98ac02f8cd23d3044382a06ac709f650110fa26b857535a83812be718f965987",
+      "size": 26060
+    },
+    {
+      "path": "xml/profiles/generated/dora-critical-provider_profile.xml",
+      "sha256": "fd826252ccbfaf54d587ff3cdbf369ce48c055ed9b050ebede45a346aad76e2d",
+      "size": 13402
+    },
+    {
+      "path": "xml/profiles/generated/dora-financial-entity-full_profile.xml",
+      "sha256": "4a9ced1ef9ea24fc4f9c88a3fa61b0e0b5dfd06427ec6c710e4f59882d0e9d43",
+      "size": 67424
+    },
+    {
+      "path": "xml/profiles/resolved/dora-article-16.catalog.xml",
+      "sha256": "e9e6d962b28b54c5f3c7b56b82a946e57ae26ff0f6b9fa58f049adb6c535f814",
+      "size": 1033584
+    },
+    {
+      "path": "xml/profiles/resolved/dora-critical-provider.catalog.xml",
+      "sha256": "6ba170e3927d5cb84426272d41be47d7adc476def46f95e7493a3180e034413e",
+      "size": 532445
+    },
+    {
+      "path": "xml/profiles/resolved/dora-financial-entity-full.catalog.xml",
+      "sha256": "e9c3ffdb61301957f036d54e30e062e5d01e1651b753c9e26b37faf149ca1b8c",
+      "size": 2685747
+    },
+    {
+      "path": "xml/src/eu/catalogs/dora-2022-2554-catalog.xml",
+      "sha256": "fd6725e72a3369a37167c6d7ae75fd564746e4c8b132316ca6b8243920075e98",
+      "size": 1924045
+    },
+    {
+      "path": "xml/src/eu/catalogs/dora-2022-2556-catalog.xml",
+      "sha256": "6ce35db534824a9a8552b7225662cce6864078d8ce1487ffbabd9a005189244b",
+      "size": 258350
+    },
+    {
+      "path": "xml/src/eu/catalogs/dora-2024-1502-catalog.xml",
+      "sha256": "65fc3dcb47e9821fb4e37fc216baf69947a3ebfd8c4d53bdc9f475a21b0e5c77",
+      "size": 98173
+    },
+    {
+      "path": "xml/src/eu/catalogs/dora-2024-1505-catalog.xml",
+      "sha256": "a39698dd68b1b077dd583782aa35478185e48976da8549d10cbf8e864d4ddb65",
+      "size": 71866
+    },
+    {
+      "path": "xml/src/eu/catalogs/dora-2024-1772-catalog.xml",
+      "sha256": "9a27b45ec840022da0d30d8ab74c0ea2c6b54fa6f437c600c3143a6d19ad061b",
+      "size": 200172
+    },
+    {
+      "path": "xml/src/eu/catalogs/dora-2024-1773-catalog.xml",
+      "sha256": "0aa40f53d10e29891c05fc659f75bb416cf0971d3576a9b6bbacab429821736a",
+      "size": 234934
+    },
+    {
+      "path": "xml/src/eu/catalogs/dora-2024-1774-catalog.xml",
+      "sha256": "83df44a37bcf2b3813ffd3b49b96a85a427e2a92a3be6ec459c0d2818abfdd9b",
+      "size": 1590015
+    },
+    {
+      "path": "xml/src/eu/catalogs/dora-2024-1774-corr-2025-05-15-catalog.xml",
+      "sha256": "94976c2e9837ceda7b7ef7e62483280087a2040b23ff592f6b0f1edcc91a0624",
+      "size": 6163
+    },
+    {
+      "path": "xml/src/eu/catalogs/dora-2024-22-catalog.xml",
+      "sha256": "85ff2933fa836348f5b98c98a072c8a0aee7c5f69ee4a7fe10b89abd94c64956",
+      "size": 5371
+    },
+    {
+      "path": "xml/src/eu/catalogs/dora-2024-2956-catalog.xml",
+      "sha256": "5da5779742155301fecf51fed9817ece6848137f85fdb48a4e96060629b6fc2c",
+      "size": 111475
+    },
+    {
+      "path": "xml/src/eu/catalogs/dora-2024-34-catalog.xml",
+      "sha256": "4f90ff7a61a931fafd9a10391925424fd5eb04e9e434fd75ccd24cd643625ec2",
+      "size": 7408
+    },
+    {
+      "path": "xml/src/eu/catalogs/dora-2024-36-catalog.xml",
+      "sha256": "5c9bb5511dbd0d6c2160a1a3cbd82dcf95e1277eebef20fbc967c64e1fc51862",
+      "size": 5503
+    },
+    {
+      "path": "xml/src/eu/catalogs/dora-2024-425-catalog.xml",
+      "sha256": "9fb895ce282e463241362d83488e3cccec29af9a270e38556130da69093bf90b",
+      "size": 5160
+    },
+    {
+      "path": "xml/src/eu/catalogs/dora-2025-1190-catalog.xml",
+      "sha256": "8015d2ad160db0db6321794ebbae7804d66880bfbe110b23153f0cbb5b5671ab",
+      "size": 778317
+    },
+    {
+      "path": "xml/src/eu/catalogs/dora-2025-295-catalog.xml",
+      "sha256": "2ad8f1d111bf13755ae8e8308cbd6887cea767d720c72f819b01387acb753933",
+      "size": 244121
+    },
+    {
+      "path": "xml/src/eu/catalogs/dora-2025-301-catalog.xml",
+      "sha256": "e9e14c1be201b37e7f71c9402d4f5e86e87eef457fae81d7afd632f17fbfe764",
+      "size": 138445
+    },
+    {
+      "path": "xml/src/eu/catalogs/dora-2025-302-catalog.xml",
+      "sha256": "4e135f8cac9f236e78ef724dc77e3622f57ac847629709d070e04c31e75ceb58",
+      "size": 65874
+    },
+    {
+      "path": "xml/src/eu/catalogs/dora-2025-420-catalog.xml",
+      "sha256": "0b622edfe3fdce6df51951cbf0fceb3251bd99bef2ec1c91780cc0ef26eff2cc",
+      "size": 116533
+    },
+    {
+      "path": "xml/src/eu/catalogs/dora-2025-532-catalog.xml",
+      "sha256": "9f7777a4d4addff0a86ee09ac46b2d9bf584145aa7ecae0766ddd710ad7d1d3e",
+      "size": 143493
+    },
+    {
+      "path": "xml/src/eu/catalogs/dora-2025-ctpp-list-catalog.xml",
+      "sha256": "a79d1ca6955e312a731ea18235503bd425f10ae4ad9d4239254018f32f507169",
+      "size": 5518
+    },
+    {
+      "path": "xml/src/eu/catalogs/dora-2026-qas-catalog.xml",
+      "sha256": "87539fa465dc2e7bfaf2b254f4bfca385da8ef49511482ab68cca2982cf2e5b1",
+      "size": 5163
+    },
+    {
+      "path": "yaml/components/src/article-16_component-definition.yaml",
+      "sha256": "04b917e0f018205035e5ff583e4489acd29e8a041b8389fb09844044d3822ba1",
+      "size": 2890
+    },
+    {
+      "path": "yaml/components/src/critical-provider_component-definition.yaml",
+      "sha256": "6461c619a8c70322e24a4e32b843dc8a181fe07519fba1aff8688572611ec3e2",
+      "size": 2951
+    },
+    {
+      "path": "yaml/components/src/full-scope_component-definition.yaml",
+      "sha256": "a4d6998529d06ba35dcae9fa96bbc9bad7a8ab434c06dddabd35b930633d966f",
+      "size": 3933
+    },
+    {
+      "path": "yaml/examples/src/article-16/assessment-plan.yaml",
+      "sha256": "c19365b525d432766daead8d8216fd2336d044512fc63587aa03646f904a8013",
+      "size": 3431
+    },
+    {
+      "path": "yaml/examples/src/article-16/assessment-results.yaml",
+      "sha256": "36211de684cee26a315680af72b62447613c9e8e59b7ceee7f9414060cb38ff2",
+      "size": 3922
+    },
+    {
+      "path": "yaml/examples/src/article-16/plan-of-action-and-milestones.yaml",
+      "sha256": "4fe144aa63064256c67f10ba3aed2807b1d54ce9327477350563b86d48b8a852",
+      "size": 4456
+    },
+    {
+      "path": "yaml/examples/src/article-16/system-security-plan.yaml",
+      "sha256": "79e6ab682aa8589c49b5bcf4669c28a1109f730b0ead11234bf13f678f536df6",
+      "size": 4964
+    },
+    {
+      "path": "yaml/examples/src/critical-provider/assessment-plan.yaml",
+      "sha256": "92654c993754d7492202aad7bb181e923bc300daf2325f6e4b3661fa02be13a8",
+      "size": 4139
+    },
+    {
+      "path": "yaml/examples/src/critical-provider/assessment-results.yaml",
+      "sha256": "3c11d464609b6655656b97588de2921c88a194cce9dc625f161eba437e6bbe5c",
+      "size": 3971
+    },
+    {
+      "path": "yaml/examples/src/critical-provider/plan-of-action-and-milestones.yaml",
+      "sha256": "1e1271945056c737c7496406bf8baa5d20d49c81a7f6f3d5436c3e1b69290add",
+      "size": 4483
+    },
+    {
+      "path": "yaml/examples/src/critical-provider/system-security-plan.yaml",
+      "sha256": "842db7eba5e5565c0afee6918b79985c8ed759b8c8d0a0a29e19ad7910ae79ba",
+      "size": 5054
+    },
+    {
+      "path": "yaml/examples/src/full-scope/assessment-plan.yaml",
+      "sha256": "8e3dd62df173a39ea17514d6bfc6644ff3980b0b782f6d5ed38559f52d87300b",
+      "size": 4025
+    },
+    {
+      "path": "yaml/examples/src/full-scope/assessment-results.yaml",
+      "sha256": "316a69cd73ac5312948cb1108f86a9c4a108dea221405519b39e3e8055b9471c",
+      "size": 3933
+    },
+    {
+      "path": "yaml/examples/src/full-scope/plan-of-action-and-milestones.yaml",
+      "sha256": "579f594f660d17139b8121d7003646beca3d6b243e80eec7db1b2024f3e779e0",
+      "size": 4395
+    },
+    {
+      "path": "yaml/examples/src/full-scope/system-security-plan.yaml",
+      "sha256": "bf0823462e6f6829363ab655cfff2caf25ac17893fe3edd64b62b2ee0253d5c6",
+      "size": 5828
+    },
+    {
+      "path": "yaml/mappings/generated/iso-iec-27001-2022_identifier_catalog.yaml",
+      "sha256": "908245a36e4455d871595e1e5533d647a2e3ad4225e6d6b6ea24ddfa00930a89",
+      "size": 36651
+    },
+    {
+      "path": "yaml/native-artifacts/article-16/evidence-index-sample.json",
+      "sha256": "57f9e84648d5a1993dc2c0bcc525fa096cf15f9b503fdde66eb86e02e889744b",
+      "size": 383
+    },
+    {
+      "path": "yaml/native-artifacts/article-16/incident-log-sample.json",
+      "sha256": "11b1c5a70e804a5639c7451ee99fb750a32e18150e7858c722f42d59ec4d5033",
+      "size": 391
+    },
+    {
+      "path": "yaml/native-artifacts/article-16/remediation-tracker-sample.csv",
+      "sha256": "9d99d6a5f700286b5c770a5e93c0bdf387b00da0a9845c63e98dfbe5c4bf4ad0",
+      "size": 198
+    },
+    {
+      "path": "yaml/native-artifacts/article-16/simplified-ict-risk-register-sample.csv",
+      "sha256": "26a75bc8f15622020b6b6f4ad71a4a9fcfff10e3d2df8009c20460a4a5562511",
+      "size": 221
+    },
+    {
+      "path": "yaml/native-artifacts/critical-provider/designation-record-sample.json",
+      "sha256": "df2e384db75efab938ceb4bbca4c14fcda5d9f89002c35031353b89ff1534f4c",
+      "size": 276
+    },
+    {
+      "path": "yaml/native-artifacts/critical-provider/evidence-index-sample.json",
+      "sha256": "e6589218e966ba3cd664f0e35fd9d53bb2f747399771d7240c9423eb5def7001",
+      "size": 412
+    },
+    {
+      "path": "yaml/native-artifacts/critical-provider/oversight-examination-plan-sample.json",
+      "sha256": "581f846183aaccc49427bf70e6c4ef9864d58ea702158e3c43a14a9af24d9cbe",
+      "size": 269
+    },
+    {
+      "path": "yaml/native-artifacts/critical-provider/oversight-findings-sample.json",
+      "sha256": "f5b7183b669c65487ce64ec80b56bad2055cbfbaaba060971939f78c6d1ba022",
+      "size": 275
+    },
+    {
+      "path": "yaml/native-artifacts/critical-provider/remediation-tracker-sample.csv",
+      "sha256": "912e2043131de8727b2db9df2717c808434ae1d58ba15a1a5c0559cc9649bcbb",
+      "size": 210
+    },
+    {
+      "path": "yaml/native-artifacts/full-scope/evidence-index-sample.json",
+      "sha256": "93f3d4900a50d54a0a8989488e313eb65c9299d998a818a1b88e212401f7b287",
+      "size": 386
+    },
+    {
+      "path": "yaml/native-artifacts/full-scope/ict-contract-register-sample.csv",
+      "sha256": "c02217deefb511871d9da6796511a98033520e66fd66c1d7f13ee573f451eef8",
+      "size": 257
+    },
+    {
+      "path": "yaml/native-artifacts/full-scope/major-ict-incident-report-sample.json",
+      "sha256": "4f69661481c9ec173a0c61bd748ce7aea9ae8a859423a5bedd36f43aedf8c3f3",
+      "size": 411
+    },
+    {
+      "path": "yaml/native-artifacts/full-scope/register-of-information-sample.csv",
+      "sha256": "7292d45723cf59053ff521072d1adc8bb932ac64cd04e5342f09b1236d6969c3",
+      "size": 275
+    },
+    {
+      "path": "yaml/native-artifacts/full-scope/remediation-tracker-sample.csv",
+      "sha256": "1a67d3d96fb476331a04e797d28161b339b8bf77dd6a4da6ee83f1b9f12355ca",
+      "size": 197
+    },
+    {
+      "path": "yaml/native-artifacts/full-scope/tlpt-summary-sample.json",
+      "sha256": "39ad8a1f8b2343333bdccdd52b83329a788a0b044091871dd84f342453ad1d09",
+      "size": 346
+    },
+    {
+      "path": "yaml/profiles/generated/dora-article-16_profile.yaml",
+      "sha256": "011628c78467a9f8d6c547f9077d8166ecc2139034f537ffbf109a11e478d0ef",
+      "size": 18566
+    },
+    {
+      "path": "yaml/profiles/generated/dora-critical-provider_profile.yaml",
+      "sha256": "08c1a7655991719ca85a34f175c10dc92be88c59da835afb1d69e8336d96631c",
+      "size": 9609
+    },
+    {
+      "path": "yaml/profiles/generated/dora-financial-entity-full_profile.yaml",
+      "sha256": "debaebeb093e32873982a149c2a8f24d9b965765d20ea08365ac1e094f384f24",
+      "size": 48444
+    },
+    {
+      "path": "yaml/profiles/resolved/dora-article-16.catalog.yaml",
+      "sha256": "1d1033609200ef7afb947d3695aba370cb9c4b8256c9e94febd7e17f7ccdae58",
+      "size": 1071655
+    },
+    {
+      "path": "yaml/profiles/resolved/dora-critical-provider.catalog.yaml",
+      "sha256": "ae7c176fec9a854e881582c8f3593c0a055649154075ad54fabb49a13427aef3",
+      "size": 551723
+    },
+    {
+      "path": "yaml/profiles/resolved/dora-financial-entity-full.catalog.yaml",
+      "sha256": "8a6ed4195fe1af6a63b2ee92cd1f6afd032762fc8f02b75b6118508f3cb744e4",
+      "size": 2787342
+    },
+    {
+      "path": "yaml/src/eu/catalogs/dora-2022-2554-catalog.yaml",
+      "sha256": "c2fceb49a73f87f0a39a50ed7b5b12b7586fdf812e96e7b5a8e0ff404d631ba3",
+      "size": 1996805
+    },
+    {
+      "path": "yaml/src/eu/catalogs/dora-2022-2556-catalog.yaml",
+      "sha256": "dc71506ab518eba0427581d5a0e79014eeff151e33fc6691dc05561a4f3d32f9",
+      "size": 268140
+    },
+    {
+      "path": "yaml/src/eu/catalogs/dora-2024-1502-catalog.yaml",
+      "sha256": "cdcdf2eafba609d358df2501e31ec6abeb41a4ede7ec91dc0774ddeb01c3b726",
+      "size": 101551
+    },
+    {
+      "path": "yaml/src/eu/catalogs/dora-2024-1505-catalog.yaml",
+      "sha256": "b69d1632a55f7e39522778dac2ef07122094c1c073d87e57e34d29d2cedb08c6",
+      "size": 74228
+    },
+    {
+      "path": "yaml/src/eu/catalogs/dora-2024-1772-catalog.yaml",
+      "sha256": "f0d62fbae1d21bbea822d1fa3e92841762667be9e8fbb41b10e2b2f5dbfec650",
+      "size": 207403
+    },
+    {
+      "path": "yaml/src/eu/catalogs/dora-2024-1773-catalog.yaml",
+      "sha256": "9d6c7559182b8325788c92af9d7b79b32204e36979a0eb38602bbd11239bb414",
+      "size": 243528
+    },
+    {
+      "path": "yaml/src/eu/catalogs/dora-2024-1774-catalog.yaml",
+      "sha256": "0d30e844bebf89db7ce0d8fb8cd9159b7d8e3ca729df334d7e4267aad51a4e8a",
+      "size": 1650577
+    },
+    {
+      "path": "yaml/src/eu/catalogs/dora-2024-1774-corr-2025-05-15-catalog.yaml",
+      "sha256": "7279d2de55cde7da74d513593233685b85d78618c3a959cc609e15f5fca0d919",
+      "size": 6123
+    },
+    {
+      "path": "yaml/src/eu/catalogs/dora-2024-22-catalog.yaml",
+      "sha256": "97057d14b13eee97d47b2c983b23136391abaaf6302fae3369224fa397ace292",
+      "size": 5318
+    },
+    {
+      "path": "yaml/src/eu/catalogs/dora-2024-2956-catalog.yaml",
+      "sha256": "bce500cb3c0e2d7d05bb247cd8834972207862504e4e4519473841dcc064f193",
+      "size": 115510
+    },
+    {
+      "path": "yaml/src/eu/catalogs/dora-2024-34-catalog.yaml",
+      "sha256": "b95f79936fc730bed39f55fe2f1fa05bf71f179a4a48d2765db85c2ad79e3653",
+      "size": 7422
+    },
+    {
+      "path": "yaml/src/eu/catalogs/dora-2024-36-catalog.yaml",
+      "sha256": "15088738c1e6031c3ef7e2f01b7c8a8e866f4d3372762b56c0d29ccb04bf8100",
+      "size": 5456
+    },
+    {
+      "path": "yaml/src/eu/catalogs/dora-2024-425-catalog.yaml",
+      "sha256": "e8043bc7d5727035e17ced84df3f19c9c115e5f7b467f25dbe20c0eabc3a0dee",
+      "size": 5107
+    },
+    {
+      "path": "yaml/src/eu/catalogs/dora-2025-1190-catalog.yaml",
+      "sha256": "d5e16f7dec9697d76e23414e9833969efc957a48bfad212ae3e215c324109866",
+      "size": 807847
+    },
+    {
+      "path": "yaml/src/eu/catalogs/dora-2025-295-catalog.yaml",
+      "sha256": "35e1c4f88ae1aa820ab5d16cb97cf1bc96024563425035033e15f79b92ec7c17",
+      "size": 252893
+    },
+    {
+      "path": "yaml/src/eu/catalogs/dora-2025-301-catalog.yaml",
+      "sha256": "34db5dbfbd3a2d41cd5bbbde03891f3437dd282d76ffbf64abab5e556c3f3ac9",
+      "size": 143480
+    },
+    {
+      "path": "yaml/src/eu/catalogs/dora-2025-302-catalog.yaml",
+      "sha256": "d4abdcdf5211731e8f12f71816fd8c11e8dab9ececa03a51bff2d931f08eb1f3",
+      "size": 68015
+    },
+    {
+      "path": "yaml/src/eu/catalogs/dora-2025-420-catalog.yaml",
+      "sha256": "1530f3a221951ca0e61de057a2f0047855505ca42ff283b03db14dbf11ba8c17",
+      "size": 120697
+    },
+    {
+      "path": "yaml/src/eu/catalogs/dora-2025-532-catalog.yaml",
+      "sha256": "2e2adb0230dac6c05f27e94c6a72a9534b8124837990ff955140e015445384b3",
+      "size": 148456
+    },
+    {
+      "path": "yaml/src/eu/catalogs/dora-2025-ctpp-list-catalog.yaml",
+      "sha256": "31e7707fdf579e8755a86594ac0e8bc9457270dbff2f633dd67640101c8532db",
+      "size": 5469
+    },
+    {
+      "path": "yaml/src/eu/catalogs/dora-2026-qas-catalog.yaml",
+      "sha256": "72c64ba5249e3a8e91c4d5b7123ec97d5df783f760d47f40e1d45da1cb5e7926",
+      "size": 5090
+    }
+  ]
+}

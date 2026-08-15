@@ -1,0 +1,351 @@
+{
+  "$schema": "../source-snapshot.schema.json",
+  "schema-version": "1.0.0",
+  "instrument-id": "eu-2024-2956",
+  "as-of": "2026-08-15",
+  "source-uri": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng",
+  "source-representation-sha256": "4177af63005a792641da6e7a93be1fc2c7b56dac3c3e5a027df5e4b2fc97b7e6",
+  "normalized-content-sha256": "0ba142207b9ab0609c1f273ea1497fc874b2d052a802568b82a7beb145c8849c",
+  "extraction-basis": "official-eur-lex-html",
+  "articles": [
+    {
+      "number": "1",
+      "title": "Definitions",
+      "chapter": null,
+      "chapter-title": null,
+      "section": null,
+      "section-title": null,
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_1",
+      "units": [
+        {
+          "paragraph": "001",
+          "point": null,
+          "text": "For the purposes of this Regulation, the following definitions apply:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_1-001"
+        },
+        {
+          "paragraph": "001",
+          "point": "a",
+          "text": "a financial entity to provide its ICT services directly to that financial entity;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_1-001-a"
+        },
+        {
+          "paragraph": "001",
+          "point": "b",
+          "text": "a financial or a non-financial entity to provide its services to other financial entities within the same group;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_1-001-b"
+        }
+      ]
+    },
+    {
+      "number": "2",
+      "title": "Ranking of ICT third-party providers in the supply chain",
+      "chapter": null,
+      "chapter-title": null,
+      "section": null,
+      "section-title": null,
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_2",
+      "units": [
+        {
+          "paragraph": "001",
+          "point": null,
+          "text": "Financial entities shall assign a rank to each ICT third-party service provider. The rank shall be any natural number higher or equal to ‘1’ where the lower the natural number assigned to the rank, the closer the arrangement is to the financial entity. The rank of the direct ICT third-party service provider in the ICT service supply chain shall always be ‘1’. The rank of the subcontractor in the ICT service supply chain shall always be higher than ‘1’.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_2-001"
+        }
+      ]
+    },
+    {
+      "number": "3",
+      "title": "General requirements for the templates of the register of information",
+      "chapter": null,
+      "chapter-title": null,
+      "section": null,
+      "section-title": null,
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_3",
+      "units": [
+        {
+          "paragraph": "001",
+          "point": null,
+          "text": "1. Financial entities shall use the templates set out in Annex I to IV to maintain and update the register of information in accordance with Article 28(3) of Regulation (EU) 2022/2554, at entity level, or at sub-consolidated and consolidated level.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_3-001"
+        },
+        {
+          "paragraph": "002",
+          "point": null,
+          "text": "2. Financial entities shall ensure that the templates referred to in paragraph 1 include all of the following:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_3-002"
+        },
+        {
+          "paragraph": "002",
+          "point": "a",
+          "text": "the relevant information in relation to all the ICT services provided by direct ICT third-party providers;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_3-002-a"
+        },
+        {
+          "paragraph": "002",
+          "point": "b",
+          "text": "information on all subcontractors that effectively underpin ICT services supporting critical or important functions or material parts thereof.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_3-002-b"
+        },
+        {
+          "paragraph": "003",
+          "point": null,
+          "text": "3. Financial entities shall ensure that the information contained in the templates referred to in paragraph 1 is accurate and consistent. Financial entities shall review the information contained in the templates regularly and shall promptly correct any errors or discrepancies detected. In case of groups, financial entities responsible for maintaining and updating the register of information at sub-consolidated and consolidated level shall ensure that information in relation to entity level in the consolidation is correct and consistent with the information at the sub-consolidated and consolidated level.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_3-003"
+        },
+        {
+          "paragraph": "004",
+          "point": null,
+          "text": "4. Financial entities shall ensure that the information contained in the templates referred to in paragraph 1 adhere to the following principles of data quality:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_3-004"
+        },
+        {
+          "paragraph": "004",
+          "point": "a",
+          "text": "accuracy;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_3-004-a"
+        },
+        {
+          "paragraph": "004",
+          "point": "b",
+          "text": "completeness;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_3-004-b"
+        },
+        {
+          "paragraph": "004",
+          "point": "c",
+          "text": "consistency;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_3-004-c"
+        },
+        {
+          "paragraph": "004",
+          "point": "d",
+          "text": "integrity;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_3-004-d"
+        },
+        {
+          "paragraph": "004",
+          "point": "e",
+          "text": "uniformity;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_3-004-e"
+        },
+        {
+          "paragraph": "004",
+          "point": "f",
+          "text": "validity.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_3-004-f"
+        },
+        {
+          "paragraph": "005",
+          "point": null,
+          "text": "5. Financial entities shall use a valid and active legal entity identifier (LEI) or the European Unique Identifier referred to in Article 16 of Directive (EU) 2017/1132 (‘EUID’), and where available both of these identifiers, to identify all of their ICT third-party service providers that are legal persons, except for individuals acting in a business capacity.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_3-005"
+        },
+        {
+          "paragraph": "006",
+          "point": null,
+          "text": "6. Where an ICT service provided by a direct ICT third-party service provider is supporting a critical or important function of the financial entities, financial entities shall ensure through the direct ICT third-party service provider, that all the subcontractors of the direct ICT third-party service provider included in the register of information in accordance with paragraph 2, point (b), which effectively underpin/support ICT services supporting critical or important functions, use a valid and active LEI or provide their EUID, and where available both of these identifiers, except if those subcontractors are individuals acting in a business capacity.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_3-006"
+        }
+      ]
+    },
+    {
+      "number": "4",
+      "title": "Data format requirement",
+      "chapter": null,
+      "chapter-title": null,
+      "section": null,
+      "section-title": null,
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_4",
+      "units": [
+        {
+          "paragraph": "001",
+          "point": null,
+          "text": "1. Unless otherwise specified in the instructions, each template composing the register of information shall be a table with a predefined number of columns and an indefinite number of rows.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_4-001"
+        },
+        {
+          "paragraph": "002",
+          "point": null,
+          "text": "2. Financial entities shall complete each data element with a single value. Where more than one value is valid for a specific data element, financial entities shall add an additional row in the corresponding template for each valid value.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_4-002"
+        },
+        {
+          "paragraph": "003",
+          "point": null,
+          "text": "3. Financial entities shall complete all data elements in the register of information at entity level, sub-consolidated and consolidated level, as applicable.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_4-003"
+        }
+      ]
+    },
+    {
+      "number": "5",
+      "title": "Content of the register of information",
+      "chapter": null,
+      "chapter-title": null,
+      "section": null,
+      "section-title": null,
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_5",
+      "units": [
+        {
+          "paragraph": "001",
+          "point": null,
+          "text": "1. Financial entities shall include in the register of information, in accordance with the instructions set out in Annex I, the following information:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_5-001"
+        },
+        {
+          "paragraph": "001",
+          "point": "a",
+          "text": "general information on the financial entity maintaining and updating the register of information at entity, sub-consolidated and consolidated level, respectively, as specified in template B_01.01 of Annex I;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_5-001-a"
+        },
+        {
+          "paragraph": "001",
+          "point": "b",
+          "text": "general information on the entities in the consolidation as specified in template B_01.02 of Annex I;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_5-001-b"
+        },
+        {
+          "paragraph": "001",
+          "point": "c",
+          "text": "identification of the branches of financial entities located outside the home country listed in template B_01.02, where applicable, as specified in template B_01.03 of Annex I;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_5-001-c"
+        },
+        {
+          "paragraph": "001",
+          "point": "d",
+          "text": "general information on the contractual arrangements as specified in template B_02.01 of Annex I;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_5-001-d"
+        },
+        {
+          "paragraph": "001",
+          "point": "e",
+          "text": "specific information on the contractual arrangements as specified in template B_02.02 of Annex I;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_5-001-e"
+        },
+        {
+          "paragraph": "001",
+          "point": "f",
+          "text": "information on the links between intra-group contractual arrangements and contractual arrangements with ICT third-party service providers which are not part of the group using the contractual reference numbers when part of the ICT service supply chain is intra-group as specified in template B_02.03 of Annex I;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_5-001-f"
+        },
+        {
+          "paragraph": "001",
+          "point": "g",
+          "text": "information on the entities signing the contractual arrangements with the direct ICT third-party service providers for receiving ICT services or on behalf of the entities using the ICT services as specified in template B_03.01 of Annex I;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_5-001-g"
+        },
+        {
+          "paragraph": "001",
+          "point": "h",
+          "text": "identification of the ICT third-party service providers signing the contractual arrangements for providing ICT services as specified in template B_03.02 of Annex I;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_5-001-h"
+        },
+        {
+          "paragraph": "001",
+          "point": "i",
+          "text": "identification of the entities signing the contractual arrangements for providing ICT services to other entities in the consolidation as specified in template B_03.03 of Annex I;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_5-001-i"
+        },
+        {
+          "paragraph": "001",
+          "point": "j",
+          "text": "information on the entities making use of the ICT services provided by the ICT third-party service providers as specified in template B_04.01 of Annex I;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_5-001-j"
+        },
+        {
+          "paragraph": "001",
+          "point": "k",
+          "text": "information on the direct ICT third-party service providers and subcontractors, as specified in template B_05.01 of Annex I;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_5-001-k"
+        },
+        {
+          "paragraph": "001",
+          "point": "l",
+          "text": "information on the ICT service supply chain, as specified in template B_05.02 of Annex I;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_5-001-l"
+        },
+        {
+          "paragraph": "001",
+          "point": "m",
+          "text": "information on the identification of functions as specified in template B_06.01 of Annex I;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_5-001-m"
+        },
+        {
+          "paragraph": "001",
+          "point": "n",
+          "text": "information on the assessment of the ICT services provided by ICT third-party service providers supporting a critical or important function or material parts thereof as specified in template B_07.01 of Annex I;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_5-001-n"
+        },
+        {
+          "paragraph": "001",
+          "point": "o",
+          "text": "information on the terminology used by financial entities and the terms included in the closed lists and classification systems used when filling in the templates as specified in template B_99.01 of Annex I.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_5-001-o"
+        },
+        {
+          "paragraph": "002",
+          "point": null,
+          "text": "2. Where relevant for their risk management or contract management purposes, financial entities may include into the register of information additional information in the format that is most appropriate for the purposes of such additional information.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_5-002"
+        }
+      ]
+    },
+    {
+      "number": "6",
+      "title": "Scope of the register of information at sub-consolidated and consolidated level",
+      "chapter": null,
+      "chapter-title": null,
+      "section": null,
+      "section-title": null,
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_6",
+      "units": [
+        {
+          "paragraph": "001",
+          "point": null,
+          "text": "1. In the case of groups, the parent undertakings shall take into account the relevant sectorial Union legislation when determining which entities to be included in the register of information.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_6-001"
+        },
+        {
+          "paragraph": "002",
+          "point": null,
+          "text": "2. A register of information maintained and updated at sub-consolidated and consolidated levels shall include all financial entities and ICT intra-group service providers, which are part of the sub-group and group.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_6-002"
+        }
+      ]
+    },
+    {
+      "number": "7",
+      "title": "Entry into force",
+      "chapter": null,
+      "chapter-title": null,
+      "section": null,
+      "section-title": null,
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_7",
+      "units": [
+        {
+          "paragraph": "001",
+          "point": null,
+          "text": "This Regulation shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_7-001"
+        }
+      ]
+    }
+  ],
+  "supplemental-units": [
+    {
+      "id": "recitals",
+      "title": "Recitals",
+      "coverage": "All recitals in the official source; recorded as contextual material, not independently testable obligations.",
+      "disposition": "recital",
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng"
+    },
+    {
+      "id": "annexes",
+      "title": "Annexes, tables and prescribed templates",
+      "coverage": "All annex material in the official source; retained in its native legal format and linked rather than re-authored as OSCAL control prose.",
+      "disposition": "informative-material",
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng"
+    }
+  ]
+}

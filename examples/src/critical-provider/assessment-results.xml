@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<assessment-results xmlns="http://csrc.nist.gov/ns/oscal/1.0" uuid="817a3f05-e7c6-42ec-b405-a54b0c19ddbf">
+  <metadata>
+    <title>Critical ICT third-party provider oversight - Assessment Results (sanitized example)</title>
+    <published>2026-08-15T00:00:00Z</published>
+    <last-modified>2026-08-15T00:00:00Z</last-modified>
+    <version>1.0.0-example</version>
+    <oscal-version>1.2.3</oscal-version>
+    <prop name="sample-data" value="true" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <prop name="scenario" value="critical-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <prop name="actor" value="critical-ict-third-party-service-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <prop name="entity-type" value="critical-ict-third-party-service-provider" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <role id="assessor">
+      <title>Fictional assessor</title>
+    </role>
+    <party uuid="35835cc4-cdff-4c1e-a0dc-10679d673dca" type="organization">
+      <name>Fictional Critical ICT Provider C</name>
+    </party>
+    <responsible-party role-id="assessor">
+      <party-uuid>35835cc4-cdff-4c1e-a0dc-10679d673dca</party-uuid>
+    </responsible-party>
+    <remarks>
+      <p>This artifact is fictional and sanitized. It contains no production configuration, personal data, secrets, supervisory decision, or evidence of compliance.</p>
+    </remarks>
+  </metadata>
+  <import-ap href="assessment-plan.xml" />
+  <result uuid="659e6976-44cf-4b1f-bd95-c27899ff605e">
+    <title>Sanitized representative assessment result</title>
+    <description>
+      <p>Synthetic result demonstrating observation, risk, and finding traceability.</p>
+    </description>
+    <start>2026-08-01T09:00:00Z</start>
+    <end>2026-08-01T10:00:00Z</end>
+    <reviewed-controls>
+      <control-selection>
+        <include-control control-id="dora-2025-295-art-003-par-001" />
+      </control-selection>
+    </reviewed-controls>
+    <observation uuid="08cfbddc-1c59-4fd8-922b-086488dd0536">
+      <title>Synthetic implementation observation</title>
+      <description>
+        <p>The synthetic examination found that the oversight timeline was not documented.</p>
+      </description>
+      <method>EXAMINE</method>
+      <type>finding</type>
+      <subject subject-uuid="00568702-3108-47a4-a20e-ff5c1656f1d5" type="component" />
+      <collected>2026-08-01T09:30:00Z</collected>
+    </observation>
+    <risk uuid="a622cede-199b-4008-b2cb-07cd337df078">
+      <title>Synthetic evidence-maintenance risk</title>
+      <description>
+        <p>An undocumented timeline could impair monitoring of a fictional remediation plan.</p>
+      </description>
+      <statement>
+        <p>This sample risk is illustrative and is not a risk determination about any entity.</p>
+      </statement>
+      <status>open</status>
+      <deadline>2026-12-31T23:59:59Z</deadline>
+      <related-observation observation-uuid="08cfbddc-1c59-4fd8-922b-086488dd0536" />
+    </risk>
+    <finding uuid="793accb6-3068-4507-8288-c75655ece709">
+      <title>Synthetic representative finding</title>
+      <description>
+        <p>The synthetic examination found that the oversight timeline was not documented.</p>
+      </description>
+      <target type="objective-id" target-id="dora-2025-295-art-003-par-001_obj">
+        <description>
+          <p>The fictional assessment objective was not fully satisfied.</p>
+        </description>
+        <status state="not-satisfied" />
+      </target>
+      <implementation-statement-uuid>29856607-29a6-4f3d-b798-8519f65ff77b</implementation-statement-uuid>
+      <related-observation observation-uuid="08cfbddc-1c59-4fd8-922b-086488dd0536" />
+      <associated-risk risk-uuid="a622cede-199b-4008-b2cb-07cd337df078" />
+    </finding>
+  </result>
+  <back-matter>
+    <resource uuid="e6bd359f-ea35-480c-bb0a-81f0c3784254">
+      <title>Sanitized oversight findings sample</title>
+      <prop name="external-artifact-id" value="DORA-NATIVE-CTPP-FINDINGS-001" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="sample-data" value="true" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <rlink href="../../../native-artifacts/critical-provider/oversight-findings-sample.json" media-type="application/json">
+        <hash algorithm="SHA-256">f5b7183b669c65487ce64ec80b56bad2055cbfbaaba060971939f78c6d1ba022</hash>
+      </rlink>
+    </resource>
+  </back-matter>
+</assessment-results>

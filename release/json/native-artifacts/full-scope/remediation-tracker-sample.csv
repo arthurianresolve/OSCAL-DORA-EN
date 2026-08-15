@@ -1,0 +1,2 @@
+artifact_id,item_id,risk_ref,owner_role,target_date,status,sample,contains_real_data
+DORA-NATIVE-FULL-REMEDIATION-001,POAM-EXAMPLE-001,RISK-EXAMPLE-001,ict-risk-owner,2026-09-30,planned,true,false

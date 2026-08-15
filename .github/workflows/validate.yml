@@ -1,0 +1,69 @@
+name: Validate corpus
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Python ${{ matrix.python }} / Java ${{ matrix.java }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - python: '3.11'
+            java: '11'
+          - python: '3.14'
+            java: '17'
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+
+      - name: Set up Python
+        uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: ${{ matrix.python }}
+          cache: pip
+          cache-dependency-path: requirements-dev.lock
+
+      - name: Set up Java
+        uses: actions/setup-java@b6effb05e454b25005698d916606bdc6ffcbf961 # v5
+        with:
+          distribution: temurin
+          java-version: ${{ matrix.java }}
+
+      - name: Install validation dependencies
+        run: python -m pip install --require-hashes -r requirements-dev.lock
+
+      - name: Fetch digest-pinned OSCAL tools
+        run: python tools/toolchain.py fetch
+
+      - name: Check generated content
+        run: python tools/build.py --check --offline
+
+      - name: Validate OSCAL and data contracts
+        run: python tools/validate.py --offline --skip-generated-check
+
+      - name: Run project rules
+        run: python -m pytest
+
+      - name: Smoke test deterministic release packaging
+        if: matrix.python == '3.14'
+        run: |
+          export SOURCE_DATE_EPOCH="$(git show -s --format=%ct HEAD)"
+          version="0.0.0-dev.0"
+          python tools/package_release.py --version "$version"
+          mkdir -p build/reproducibility
+          cp "dist/oscal-dora-en-$version.zip" build/reproducibility/first.zip
+          python tools/package_release.py --version "$version"
+          cmp build/reproducibility/first.zip "dist/oscal-dora-en-$version.zip"
+
+      - name: Require a clean deterministic build
+        run: test -z "$(git status --porcelain --untracked-files=all)"

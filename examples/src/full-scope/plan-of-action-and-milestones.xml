@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plan-of-action-and-milestones xmlns="http://csrc.nist.gov/ns/oscal/1.0" uuid="b85ea691-1c8c-4857-a016-b5daae9dd1ed">
+  <metadata>
+    <title>Full-scope financial entity - Plan of Action and Milestones (sanitized example)</title>
+    <published>2026-08-15T00:00:00Z</published>
+    <last-modified>2026-08-15T00:00:00Z</last-modified>
+    <version>1.0.0-example</version>
+    <oscal-version>1.2.3</oscal-version>
+    <prop name="sample-data" value="true" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <prop name="scenario" value="full-scope" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <prop name="actor" value="financial-entity" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <prop name="entity-type" value="credit-institution" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <role id="system-owner">
+      <title>Fictional system owner</title>
+    </role>
+    <party uuid="88d5fdc6-1165-4255-a2b7-40eb38aeec22" type="organization">
+      <name>Fictional Financial Entity A</name>
+    </party>
+    <responsible-party role-id="system-owner">
+      <party-uuid>88d5fdc6-1165-4255-a2b7-40eb38aeec22</party-uuid>
+    </responsible-party>
+    <remarks>
+      <p>This artifact is fictional and sanitized. It contains no production configuration, personal data, secrets, supervisory decision, or evidence of compliance.</p>
+    </remarks>
+  </metadata>
+  <import-ssp href="system-security-plan.xml" />
+  <system-id identifier-type="http://ietf.org/rfc/rfc4122">27e3d6df-34d3-4b25-b553-e1113ebec8b2</system-id>
+  <observation uuid="2dafb5a7-e6b2-4646-b5a1-9d49db56261f">
+    <title>Synthetic implementation observation</title>
+    <description>
+      <p>The synthetic exercise found that one governance record lacked its scheduled review date.</p>
+    </description>
+    <method>EXAMINE</method>
+    <type>finding</type>
+    <subject subject-uuid="31ec0209-0a39-4dc3-bbd2-13d685f564e5" type="component" />
+    <collected>2026-08-01T09:30:00Z</collected>
+  </observation>
+  <risk uuid="02b8558e-6323-49c9-87f1-e8d3a001cf9d">
+    <title>Synthetic evidence-maintenance risk</title>
+    <description>
+      <p>A missing review date could allow a fictional governance record to become stale.</p>
+    </description>
+    <statement>
+      <p>This sample risk is illustrative and is not a risk determination about any entity.</p>
+    </statement>
+    <status>open</status>
+    <deadline>2026-12-31T23:59:59Z</deadline>
+    <response uuid="9cbbf379-b38a-4165-95f8-6e5609b73ee3" lifecycle="planned">
+      <title>Synthetic remediation response</title>
+      <description>
+        <p>Add and verify a review date in the fictional governance record.</p>
+      </description>
+      <prop name="type" value="mitigate" />
+      <task uuid="2267b49d-8553-4860-8d12-34e7069b6e17" type="milestone">
+        <title>Complete and verify the fictional remediation</title>
+        <description>
+          <p>Add and verify a review date in the fictional governance record.</p>
+        </description>
+        <timing>
+          <within-date-range start="2026-09-01T00:00:00Z" end="2026-12-31T23:59:59Z" />
+        </timing>
+      </task>
+    </response>
+    <related-observation observation-uuid="2dafb5a7-e6b2-4646-b5a1-9d49db56261f" />
+  </risk>
+  <poam-item uuid="33732ad5-9559-498e-89f9-107bf608f8b4">
+    <title>Synthetic evidence-maintenance remediation</title>
+    <description>
+      <p>Add and verify a review date in the fictional governance record.</p>
+    </description>
+    <prop name="sample-data" value="true" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+    <related-observation observation-uuid="2dafb5a7-e6b2-4646-b5a1-9d49db56261f" />
+    <associated-risk risk-uuid="02b8558e-6323-49c9-87f1-e8d3a001cf9d" />
+  </poam-item>
+  <back-matter>
+    <resource uuid="040fc132-4586-4bb6-a77f-1ee62754f7f3">
+      <title>Full-scope financial entity assessment results</title>
+      <rlink href="assessment-results.xml" media-type="application/oscal.assessment-results+xml">
+        <hash algorithm="SHA-256">7894500649c3e48d40d5a9430676d0d695eab9cbd20f3ca6e5c7dc4883029990</hash>
+      </rlink>
+    </resource>
+    <resource uuid="53744403-9418-4dcc-8db5-fdfffd259b42">
+      <title>Sanitized remediation tracker sample</title>
+      <prop name="external-artifact-id" value="DORA-NATIVE-FULL-REMEDIATION-001" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <prop name="sample-data" value="true" ns="https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora" />
+      <rlink href="../../../native-artifacts/full-scope/remediation-tracker-sample.csv" media-type="text/csv">
+        <hash algorithm="SHA-256">1a67d3d96fb476331a04e797d28161b339b8bf77dd6a4da6ee83f1b9f12355ca</hash>
+      </rlink>
+    </resource>
+  </back-matter>
+</plan-of-action-and-milestones>

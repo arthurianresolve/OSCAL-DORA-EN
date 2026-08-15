@@ -1,0 +1,112 @@
+name: Publish signed corpus release
+
+on:
+  push:
+    tags: ['v*']
+
+jobs:
+  build:
+    permissions:
+      contents: read
+    outputs:
+      version: ${{ steps.release-version.outputs.version }}
+      prerelease: ${{ steps.release-version.outputs.prerelease }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          fetch-depth: 0
+
+      - name: Require the tagged commit to be on main
+        run: |
+          git fetch --no-tags origin main
+          git merge-base --is-ancestor "$GITHUB_SHA" origin/main
+
+      - name: Validate release version
+        id: release-version
+        shell: bash
+        run: |
+          python - <<'PY'
+          import os
+          from tools.package_release import SEMVER
+
+          version = os.environ["GITHUB_REF_NAME"].removeprefix("v")
+          if SEMVER.fullmatch(version) is None:
+              raise SystemExit(f"tag is not v followed by a Semantic Version: {version!r}")
+          core_and_prerelease = version.split("+", 1)[0]
+          prerelease = "true" if "-" in core_and_prerelease else "false"
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
+              output.write(f"version={version}\n")
+              output.write(f"prerelease={prerelease}\n")
+          PY
+
+      - name: Set up Python
+        uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.14'
+          cache: pip
+          cache-dependency-path: requirements-dev.lock
+
+      - name: Set up Java
+        uses: actions/setup-java@b6effb05e454b25005698d916606bdc6ffcbf961 # v5
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Install and validate
+        run: |
+          python -m pip install --require-hashes -r requirements-dev.lock
+          python tools/toolchain.py fetch
+          python tools/build.py --check --offline
+          python tools/validate.py --offline --skip-generated-check --release-ready
+          python -m pytest
+          test -z "$(git status --porcelain --untracked-files=all)"
+
+      - name: Build deterministic release bundle twice
+        run: |
+          export SOURCE_DATE_EPOCH="$(git show -s --format=%ct HEAD)"
+          version="${{ steps.release-version.outputs.version }}"
+          python tools/package_release.py --version "$version"
+          mkdir -p build/reproducibility
+          cp "dist/oscal-dora-en-$version.zip" build/reproducibility/first.zip
+          python tools/package_release.py --version "$version"
+          cmp build/reproducibility/first.zip "dist/oscal-dora-en-$version.zip"
+
+      - name: Upload validated release bundle
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: release-bundle
+          path: dist/
+          if-no-files-found: error
+          retention-days: 7
+
+  publish:
+    needs: build
+    permissions:
+      contents: write
+      id-token: write
+      attestations: write
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download validated release bundle
+        uses: actions/download-artifact@018cc2cf5baa6db3ef3c5f8a56943fffe632ef53 # v6
+        with:
+          name: release-bundle
+          path: dist
+
+      - name: Attest release archive
+        uses: actions/attest-build-provenance@43d14bc2b83dec42d39ecae14e916627a18bb661 # v3
+        with:
+          subject-path: dist/*.zip
+
+      - name: Publish release assets
+        uses: softprops/action-gh-release@c12583777ecdfd3be55c69cf75464299dc01057e # v3
+        with:
+          generate_release_notes: true
+          prerelease: ${{ needs.build.outputs.prerelease }}
+          files: |
+            dist/*.zip
+            dist/provenance.json
+            dist/SHA256SUMS

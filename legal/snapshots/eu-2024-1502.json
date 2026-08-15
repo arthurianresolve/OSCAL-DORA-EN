@@ -1,0 +1,320 @@
+{
+  "$schema": "../source-snapshot.schema.json",
+  "schema-version": "1.0.0",
+  "instrument-id": "eu-2024-1502",
+  "as-of": "2026-08-15",
+  "source-uri": "https://eur-lex.europa.eu/eli/reg_del/2024/1502/oj/eng",
+  "source-representation-sha256": "c25563d10dc22338b6c51bd58a8ffac92099eb4e29c92d09587e1b6ee71a5262",
+  "normalized-content-sha256": "4092cda04e1b0ca4da3638879bd71d5392389032841fdd73bf239e0e767f7334",
+  "extraction-basis": "official-eur-lex-html",
+  "articles": [
+    {
+      "number": "1",
+      "title": "Assessment approach",
+      "chapter": null,
+      "chapter-title": null,
+      "section": null,
+      "section-title": null,
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1502/oj/eng#art_1",
+      "units": [
+        {
+          "paragraph": "001",
+          "point": null,
+          "text": "1. When considering the criteria set out in Article 31(2) of Regulation (EU) 2022/2554 to designate an ICT third-party service provider that is critical for financial entities, the ESAs shall apply the following approach: By way of derogation from the first sub paragraph, for the assessment of the criterion (c) of Article 31(2) of Regulation (EU) 2022/2554, the first step shall be covered by the assessment to be carried out for the criteria (a), (b) and (d) of Article 31(2) of Regulation (EU) 2022/2554.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1502/oj/eng#art_1-001"
+        },
+        {
+          "paragraph": "001",
+          "point": "a",
+          "text": "as a first step, the ESAs shall assess whether the ICT third-party service provider fulfils all of the ‘step 1’ sub-criteria set out in Articles 2(1), 3(1), and 5(1);",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1502/oj/eng#art_1-001-a"
+        },
+        {
+          "paragraph": "001",
+          "point": "b",
+          "text": "as a second step, for those ICT third-party service providers that fulfil all of the ‘step 1’ sub-criteria referred to in point (a), the ESAs shall carry out their assessment in the light of the ‘step 2’ sub-criteria referred to in Articles 2(5), 3(4), 4(1), and 5(5).",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1502/oj/eng#art_1-001-b"
+        },
+        {
+          "paragraph": "002",
+          "point": null,
+          "text": "2. After the end of the time period for the submission of a reasoned statement referred to in Article 31(5), first subparagraph, of Regulation (EU) 2022/2554, the ESAs, through the Joint Committee and upon recommendation from the Oversight Forum, shall designate an ICT third-party service provider as critical for financial entities if it fulfils all the ‘step 1’ sub-criteria referred to in paragraph 1, point (a), and following a positive outcome of the assessment carried out in relation to the ‘step 2’ sub-criteria referred to in paragraph 1, point (b).",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1502/oj/eng#art_1-002"
+        }
+      ]
+    },
+    {
+      "number": "2",
+      "title": "Systemic impact of ICT third-party service providers on the stability, continuity or quality of the provision of financial services",
+      "chapter": null,
+      "chapter-title": null,
+      "section": null,
+      "section-title": null,
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1502/oj/eng#art_2",
+      "units": [
+        {
+          "paragraph": "001",
+          "point": null,
+          "text": "1. When considering the criterion set out in Article 31(2), point (a), of Regulation (EU) 2022/2554, the ESAs shall assess whether the ICT third-party service provider fulfils the following ‘step 1’ sub-criteria:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1502/oj/eng#art_2-001"
+        },
+        {
+          "paragraph": "001",
+          "point": "a",
+          "text": "sub-criterion 1.1: share of the number of financial entities, broken down by categories of financial entities as listed in Article 2(1) of Regulation (EU) 2022/2554, to which ICT services are provided by the same ICT third-party service provider where the ICT services support critical or important functions;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1502/oj/eng#art_2-001-a"
+        },
+        {
+          "paragraph": "001",
+          "point": "b",
+          "text": "sub-criterion 1.2: share of the total value of assets of financial entities, broken down by categories of financial entities as listed in Article 2(1) of Regulation (EU) 2022/2554, to which ICT services are provided by the same ICT third-party provider where the ICT services support critical or important functions of financial entities.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1502/oj/eng#art_2-001-b"
+        },
+        {
+          "paragraph": "002",
+          "point": null,
+          "text": "2. The sub-criterion 1.1 set out in paragraph 1, point (a), shall be calculated as follows:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1502/oj/eng#art_2-002"
+        },
+        {
+          "paragraph": "003",
+          "point": null,
+          "text": "3. The sub-criterion 1.2 set out in paragraph 1, point (b), shall be calculated as follows:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1502/oj/eng#art_2-003"
+        },
+        {
+          "paragraph": "004",
+          "point": null,
+          "text": "4. An ICT third-party service provider shall be considered as having fulfilled the ‘step 1’ sub-criteria referred to in paragraph 1 where both of the shares as calculated in accordance with paragraphs 2 and 3 are of at least 10 % of the total number for at least one category of financial entities as set out in Article 2(1) of Regulation (EU) 2022/2554.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1502/oj/eng#art_2-004"
+        },
+        {
+          "paragraph": "005",
+          "point": null,
+          "text": "5. When considering the criterion set out in Article 31(2), point (a), of Regulation (EU) 2022/2554 and where the ICT third-party service provider fulfils the ‘step 1’ sub-criteria referred to in paragraph 1 of this Article, the ESAs shall carry out their assessment in the light of the following ‘step 2’ sub-criteria:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1502/oj/eng#art_2-005"
+        },
+        {
+          "paragraph": "005",
+          "point": "a",
+          "text": "sub-criterion 1.3: the intensity of the impact of discontinuing the ICT services provided by the ICT third-party service provider on the activities and operations of financial entities identified in the ‘step 1’ sub-criteria referred to in paragraph 1 of this Article and the number of those financial entities affected;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1502/oj/eng#art_2-005-a"
+        },
+        {
+          "paragraph": "005",
+          "point": "b",
+          "text": "sub-criterion 1.4: the dependence of the critical ICT third-party service provider on the same subcontractors providing ICT services supporting critical or important functions of financial entities.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1502/oj/eng#art_2-005-b"
+        }
+      ]
+    },
+    {
+      "number": "3",
+      "title": "Systemic character and importance of the ICT services provided to financial entities",
+      "chapter": null,
+      "chapter-title": null,
+      "section": null,
+      "section-title": null,
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1502/oj/eng#art_3",
+      "units": [
+        {
+          "paragraph": "001",
+          "point": null,
+          "text": "1. When considering the criterion set out in Article 31(2), point (b), of Regulation (EU) 2022/2554, the ESAs shall assess whether the ICT third-party service provider fulfils the following ‘step 1’ sub-criteria:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1502/oj/eng#art_3-001"
+        },
+        {
+          "paragraph": "001",
+          "point": "a",
+          "text": "sub-criterion 2.1: number of global systemically important institutions (G-SIIs) and other systemically important institutions (O-SIIs) that are credit institutions to which ICT services are provided by the same ICT third-party service provider where the ICT services support critical or important functions;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1502/oj/eng#art_3-001-a"
+        },
+        {
+          "paragraph": "001",
+          "point": "b",
+          "text": "sub-criterion 2.2: number of financial entities, other than credit institutions and G-SIIs and O-SIIs referred to in point (a) above, identified as systemic by competent authorities referred to under Article 46 of Regulation (EU) 2022/2554 to which ICT services are provided by the same ICT third-party service provider where the ICT services support critical or important functions.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1502/oj/eng#art_3-001-b"
+        },
+        {
+          "paragraph": "002",
+          "point": null,
+          "text": "2. An ICT third-party service provider shall be considered as having fulfilled the sub-criterion set out in paragraph 1, point (a), if the ICT services it provides are used at least by either of the following:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1502/oj/eng#art_3-002"
+        },
+        {
+          "paragraph": "002",
+          "point": "a",
+          "text": "one G-SII;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1502/oj/eng#art_3-002-a"
+        },
+        {
+          "paragraph": "002",
+          "point": "b",
+          "text": "at least three O-SIIs;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1502/oj/eng#art_3-002-b"
+        },
+        {
+          "paragraph": "002",
+          "point": "c",
+          "text": "at least one O-SII with an O-SII score above 3 000 calculated in accordance with Article 131(3) of Directive 2013/36/EU of the European Parliament and of the Council (2).",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1502/oj/eng#art_3-002-c"
+        },
+        {
+          "paragraph": "003",
+          "point": null,
+          "text": "3. An ICT third-party service provider shall be considered as having fulfilled the sub-criterion set out in paragraph 1, point (b), if the ICT services that it provides are used at least by either of the following:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1502/oj/eng#art_3-003"
+        },
+        {
+          "paragraph": "003",
+          "point": "a",
+          "text": "one financial entity that is a financial entity as referred to in Article 2(1), points (g), (h), (i) or (j) of Regulation (EU) 2022/2554 and which is identified as ‘systemic’ by competent authorities;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1502/oj/eng#art_3-003-a"
+        },
+        {
+          "paragraph": "003",
+          "point": "b",
+          "text": "at least three financial entities, other than credit institutions and than financial entities referred to in Article 2(1), points (g), (h), (i) or (j) of Regulation (EU) 2022/2554 and which are identified as ‘systemic’ by competent authorities.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1502/oj/eng#art_3-003-b"
+        },
+        {
+          "paragraph": "004",
+          "point": null,
+          "text": "4. When considering the criterion set out in Article 31(2), point (b), of Regulation (EU) 2022/2554 and where the ICT third-party service provider fulfils the ‘step 1’ sub-criteria referred to in paragraph 1 of this Article, the ESAs shall carry out their assessment in the light of the following ‘step 2’ sub-criterion:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1502/oj/eng#art_3-004"
+        }
+      ]
+    },
+    {
+      "number": "4",
+      "title": "Criticality or importance of the functions",
+      "chapter": null,
+      "chapter-title": null,
+      "section": null,
+      "section-title": null,
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1502/oj/eng#art_4",
+      "units": [
+        {
+          "paragraph": "001",
+          "point": null,
+          "text": "When considering the criterion set out in Article 31(2), point (c), of Regulation (EU) 2022/2554, the ESAs shall carry out their assessment in the light of the following ‘step 2’ sub-criterion:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1502/oj/eng#art_4-001"
+        }
+      ]
+    },
+    {
+      "number": "5",
+      "title": "Degree of substitutability",
+      "chapter": null,
+      "chapter-title": null,
+      "section": null,
+      "section-title": null,
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1502/oj/eng#art_5",
+      "units": [
+        {
+          "paragraph": "001",
+          "point": null,
+          "text": "1. When considering the criterion set out in Article 31(2), point (d), of Regulation (EU) 2022/2554, the ESAs shall assess whether the ICT third-party service provider fulfils the following ‘step 1’ sub-criteria:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1502/oj/eng#art_5-001"
+        },
+        {
+          "paragraph": "001",
+          "point": "a",
+          "text": "sub-criterion 4.1: the share of the total number of financial entities, broken down by categories of financial entities as set out in Article 2(1) of Regulation (EU) 2022/2554, for which no alternative ICT third-party service provider is available which has the required capacity to provide the same ICT services that support critical or important functions of financial entities as the one provided by the relevant ICT third-party service provider;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1502/oj/eng#art_5-001-a"
+        },
+        {
+          "paragraph": "001",
+          "point": "b",
+          "text": "sub-criterion 4.2: the share of the total number of financial entities, broken down by categories of financial entities as set out in Article 2(1) of Regulation (EU) 2022/2554, for which it is highly difficult to migrate an ICT service provided by the relevant ICT third-party service provider that supports critical or important functions of financial entities to another ICT third-party service provider.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1502/oj/eng#art_5-001-b"
+        },
+        {
+          "paragraph": "002",
+          "point": null,
+          "text": "2. The sub-criterion 4.1 set out in paragraph 1, point (a), shall be calculated as follows:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1502/oj/eng#art_5-002"
+        },
+        {
+          "paragraph": "003",
+          "point": null,
+          "text": "3. The sub-criterion set out in paragraph 1, point (b), shall be calculated as follows:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1502/oj/eng#art_5-003"
+        },
+        {
+          "paragraph": "004",
+          "point": null,
+          "text": "4. An ICT third-party service provider shall be considered as having fulfilled both sub-criteria 4.1 and 4.2 where either of the following is met:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1502/oj/eng#art_5-004"
+        },
+        {
+          "paragraph": "004",
+          "point": "a",
+          "text": "the share of the total number of financial entities referred to in paragraph 1, point (a), is of at least 10 % of the total number of financial entities for a category of financial entities as set out in Article 2(1) of Regulation (EU) 2022/2554;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1502/oj/eng#art_5-004-a"
+        },
+        {
+          "paragraph": "004",
+          "point": "b",
+          "text": "the share of the total number of financial entities referred to in paragraph 1, point (b), is of at least 10 % of the total number of financial entities or a category of financial entities as set out in Article 2(1) of Regulation (EU) 2022/2554.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1502/oj/eng#art_5-004-b"
+        },
+        {
+          "paragraph": "005",
+          "point": null,
+          "text": "5. When considering the criterion set out in Article 31(2), point (d), of Regulation (EU) 2022/2554 and where the ICT third-party service provider fulfils the ‘step 1’ sub-criteria referred to in paragraph 1 of this Article, the ESAs shall carry out their assessment in the light of the step two sub-criterion specified in Article 31(2), point (d)(i) of Regulation (EU) 2022/2554.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1502/oj/eng#art_5-005"
+        }
+      ]
+    },
+    {
+      "number": "6",
+      "title": "Information sources to enable criticality assessment",
+      "chapter": null,
+      "chapter-title": null,
+      "section": null,
+      "section-title": null,
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1502/oj/eng#art_6",
+      "units": [
+        {
+          "paragraph": "001",
+          "point": null,
+          "text": "1. The ESAs shall use the data provided by the registers of information referred to in Article 28(3) of Regulation (EU) 2022/2554, for the assessment of the sub-criteria listed in Articles 2 to 5. The ESAs may also use additional available data they have at their disposal from all sources of information to perform the criticality assessment.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1502/oj/eng#art_6-001"
+        },
+        {
+          "paragraph": "002",
+          "point": null,
+          "text": "2. The ESAs shall take into account the most recent data available to them during the assessment year, or where applicable, the data that has been made available to them at the latest by 31 December of the year preceding the criticality assessment.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1502/oj/eng#art_6-002"
+        }
+      ]
+    },
+    {
+      "number": "7",
+      "title": "Entry into force and application",
+      "chapter": null,
+      "chapter-title": null,
+      "section": null,
+      "section-title": null,
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1502/oj/eng#art_7",
+      "units": [
+        {
+          "paragraph": "001",
+          "point": null,
+          "text": "This Regulation shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union. However, the Lead Overseer shall apply the sub-criterion 1.4 referred to in Article 2, paragraph 5, point (b) as of 16 January 2025.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1502/oj/eng#art_7-001"
+        }
+      ]
+    }
+  ],
+  "supplemental-units": [
+    {
+      "id": "recitals",
+      "title": "Recitals",
+      "coverage": "All recitals in the official source; recorded as contextual material, not independently testable obligations.",
+      "disposition": "recital",
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2024/1502/oj/eng"
+    }
+  ]
+}

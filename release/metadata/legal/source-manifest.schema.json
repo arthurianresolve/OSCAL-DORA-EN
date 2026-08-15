@@ -1,0 +1,97 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://arthurianresolve.github.io/OSCAL-DORA-EN/schema/source-manifest.schema.json",
+  "title": "OSCAL DORA legal source manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema-version", "as-of", "language", "oscal-version", "instruments"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "schema-version": { "const": "1.0.0" },
+    "as-of": { "type": "string", "format": "date" },
+    "language": { "const": "en" },
+    "oscal-version": { "const": "1.2.3" },
+    "inventory-source": { "type": "string", "format": "uri" },
+    "instruments": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/instrument" }
+    }
+  },
+  "$defs": {
+    "checksum": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["algorithm", "scope", "value"],
+      "properties": {
+        "algorithm": { "const": "sha-256" },
+        "scope": {
+          "enum": ["official-representation", "normalized-extracted-source-units", "bounded-source-snapshot"]
+        },
+        "value": { "type": "string", "pattern": "^[a-f0-9]{64}$" }
+      }
+    },
+    "instrument": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "instrument-id", "catalog-id", "level", "kind", "title", "short-title",
+        "language", "official-uri", "fetch-uri", "source-format", "publication-date",
+        "status", "legal-effect", "normative-effect", "source-checksum", "snapshot"
+      ],
+      "properties": {
+        "instrument-id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$" },
+        "catalog-id": { "type": "string", "pattern": "^dora-[a-z0-9-]+$" },
+        "level": { "enum": [1, 2, 3] },
+        "kind": {
+          "enum": [
+            "regulation", "directive", "delegated-regulation", "implementing-regulation",
+            "corrigendum", "joint-guidelines", "esa-decision", "opinion",
+            "qa-collection", "designation-list"
+          ]
+        },
+        "title": { "type": "string", "minLength": 1 },
+        "short-title": { "type": "string", "minLength": 1 },
+        "celex": { "type": "string" },
+        "eli": { "type": "string", "format": "uri" },
+        "language": { "const": "en" },
+        "official-uri": { "type": "string", "format": "uri" },
+        "fetch-uri": { "type": "string", "format": "uri" },
+        "source-format": { "enum": ["eurlex-html", "pdf", "dynamic-html"] },
+        "publication-date": { "type": "string", "format": "date" },
+        "effective-from": { "type": "string", "format": "date" },
+        "application-from": { "type": "string", "format": "date" },
+        "status": {
+          "enum": ["in-force", "transposition-required", "final", "current-dynamic-snapshot"]
+        },
+        "legal-effect": {
+          "enum": [
+            "binding-directly-applicable", "binding-directive-requires-transposition",
+            "binding-corrigendum", "non-binding-guideline", "binding-on-addressees",
+            "non-binding-opinion", "non-binding-interpretive", "informative-publication"
+          ]
+        },
+        "normative-effect": { "type": "string", "minLength": 1 },
+        "source-checksum": { "$ref": "#/$defs/checksum" },
+        "snapshot": { "type": "string", "pattern": "^legal/snapshots/.+\\.json$" },
+        "supersedes": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
+        "corrects": { "type": "string" },
+        "dynamic": { "type": "boolean" },
+        "catalog": { "type": "boolean" },
+        "default-actor": { "type": "string" },
+        "default-applicability-rule-ids": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "standard-framework", "article-16-framework", "microenterprise", "non-microenterprise",
+              "payment-services", "tlpt-designated", "critical-ict-provider", "article-45-participant",
+              "critical-or-important-functions", "group-level-entity", "group-level-sub-consolidated",
+              "group-level-consolidated"
+            ]
+          },
+          "uniqueItems": true
+        }
+      }
+    }
+  }
+}

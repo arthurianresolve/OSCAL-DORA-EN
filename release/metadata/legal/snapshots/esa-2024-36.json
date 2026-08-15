@@ -1,0 +1,38 @@
+{
+  "$schema": "../source-snapshot.schema.json",
+  "schema-version": "1.0.0",
+  "instrument-id": "esa-2024-36",
+  "as-of": "2026-08-15",
+  "source-uri": "https://www.eiopa.europa.eu/publications/joint-guidelines-oversight-cooperation-and-information-exchange-between-esas-and-competent_en",
+  "source-representation-sha256": "e3a05ce966f7c7bd12d13ea37e95e36ea85c17a589cbcc51fdc3f294dec94a20",
+  "normalized-content-sha256": "91e366e86c14110942d4c8e6727b43ce7dc1741129a650ae31d65ba35583474b",
+  "extraction-basis": "curated-official-source-seed",
+  "articles": [
+    {
+      "number": "1",
+      "title": "Status and addressees",
+      "chapter": null,
+      "chapter-title": null,
+      "section": null,
+      "section-title": null,
+      "source-anchor": "https://www.eiopa.europa.eu/publications/joint-guidelines-oversight-cooperation-and-information-exchange-between-esas-and-competent_en#section-1",
+      "units": [
+        {
+          "paragraph": "001",
+          "point": null,
+          "text": "The joint guidelines support oversight cooperation and information exchange between the ESAs and competent authorities. They are Level 3 comply-or-explain guidance addressed to competent authorities, not directly binding company requirements.",
+          "source-anchor": "https://www.eiopa.europa.eu/publications/joint-guidelines-oversight-cooperation-and-information-exchange-between-esas-and-competent_en#section-1"
+        }
+      ]
+    }
+  ],
+  "supplemental-units": [
+    {
+      "id": "official-document",
+      "title": "Official Level 3 document",
+      "coverage": "The complete official document remains authoritative and is linked as a native artifact; catalog prose is a bounded status-aware engineering locator.",
+      "disposition": "informative-material",
+      "source-anchor": "https://www.eiopa.europa.eu/publications/joint-guidelines-oversight-cooperation-and-information-exchange-between-esas-and-competent_en"
+    }
+  ]
+}

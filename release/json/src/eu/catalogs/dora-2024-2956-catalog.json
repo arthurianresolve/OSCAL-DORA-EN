@@ -1,0 +1,4455 @@
+{
+  "catalog": {
+    "uuid": "c7d60209-1046-571f-b3b5-033b3a293a51",
+    "metadata": {
+      "title": "Commission Implementing Regulation (EU) 2024/2956 laying down standard templates for the DORA register of information",
+      "published": "2024-12-02T00:00:00Z",
+      "last-modified": "2026-08-15T00:00:00Z",
+      "version": "2026.08.15-eu-2024-2956",
+      "oscal-version": "1.2.3",
+      "props": [
+        {
+          "name": "instrument-id",
+          "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+          "value": "eu-2024-2956"
+        },
+        {
+          "name": "instrument-level",
+          "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+          "value": "2"
+        },
+        {
+          "name": "instrument-kind",
+          "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+          "value": "implementing-regulation"
+        },
+        {
+          "name": "instrument-legal-effect",
+          "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+          "value": "binding-directly-applicable"
+        },
+        {
+          "name": "normative-effect",
+          "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+          "value": "Binding implementing standards; prescribed register templates remain native external artifacts linked from OSCAL."
+        },
+        {
+          "name": "status",
+          "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+          "value": "in-force"
+        },
+        {
+          "name": "language",
+          "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+          "value": "en"
+        },
+        {
+          "name": "corpus-as-of",
+          "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+          "value": "2026-08-15"
+        },
+        {
+          "name": "source-sha256",
+          "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+          "value": "0ba142207b9ab0609c1f273ea1497fc874b2d052a802568b82a7beb145c8849c"
+        },
+        {
+          "name": "source-checksum-scope",
+          "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+          "value": "normalized-extracted-source-units"
+        },
+        {
+          "name": "coverage-status",
+          "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+          "value": "complete-operative-text"
+        },
+        {
+          "name": "release-readiness",
+          "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+          "value": "blocked-pending-review"
+        },
+        {
+          "name": "pending-review-count",
+          "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+          "value": "43"
+        },
+        {
+          "name": "effective-from",
+          "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+          "value": "2024-12-22"
+        }
+      ],
+      "links": [
+        {
+          "href": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng",
+          "rel": "canonical"
+        },
+        {
+          "href": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng",
+          "rel": "native-legal-artifact"
+        }
+      ],
+      "remarks": "This catalog is a compliance-engineering source representation. OSCAL validity does not establish DORA compliance, legal applicability, certification, or supervisory acceptance."
+    },
+    "groups": [
+      {
+        "id": "dora-2024-2956-operative-provisions",
+        "class": "legal-structure",
+        "title": "Operative provisions and source statements",
+        "props": [
+          {
+            "name": "instrument-id",
+            "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+            "value": "eu-2024-2956"
+          }
+        ],
+        "controls": [
+          {
+            "id": "dora-2024-2956-art-001-par-001",
+            "class": "legal-definition",
+            "title": "Article 1 — Definitions — paragraph 1",
+            "props": [
+              {
+                "name": "label",
+                "value": "Art. 1(1)"
+              },
+              {
+                "name": "legal-effect",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "definition"
+              },
+              {
+                "name": "instrument-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "eu-2024-2956"
+              },
+              {
+                "name": "article",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "001"
+              },
+              {
+                "name": "paragraph",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "001"
+              },
+              {
+                "name": "source-unit-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-2956-art-001-par-001"
+              },
+              {
+                "name": "source-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "in-force"
+              },
+              {
+                "name": "review-decision",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "include"
+              },
+              {
+                "name": "review-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "pending-review"
+              },
+              {
+                "name": "review-proposal-source",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "machine-proposed"
+              },
+              {
+                "name": "review-method",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "deterministic-modality-actor-applicability-classifier"
+              },
+              {
+                "name": "review-method-version",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "1.0.0"
+              },
+              {
+                "name": "effective-from",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-12-22"
+              }
+            ],
+            "links": [
+              {
+                "href": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_1-001",
+                "rel": "source"
+              }
+            ],
+            "parts": [
+              {
+                "id": "dora-2024-2956-art-001-par-001-smt",
+                "name": "statement",
+                "prose": "For the purposes of this Regulation, the following definitions apply:"
+              }
+            ]
+          },
+          {
+            "id": "dora-2024-2956-art-001-par-001-pt-a",
+            "class": "legal-definition",
+            "title": "Article 1 — Definitions — point a",
+            "props": [
+              {
+                "name": "label",
+                "value": "Art. 1(1)(a)"
+              },
+              {
+                "name": "legal-effect",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "definition"
+              },
+              {
+                "name": "instrument-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "eu-2024-2956"
+              },
+              {
+                "name": "article",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "001"
+              },
+              {
+                "name": "paragraph",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "001"
+              },
+              {
+                "name": "point",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "a"
+              },
+              {
+                "name": "source-unit-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-2956-art-001-par-001-pt-a"
+              },
+              {
+                "name": "source-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "in-force"
+              },
+              {
+                "name": "review-decision",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "include"
+              },
+              {
+                "name": "review-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "pending-review"
+              },
+              {
+                "name": "review-proposal-source",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "machine-proposed"
+              },
+              {
+                "name": "review-method",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "deterministic-modality-actor-applicability-classifier"
+              },
+              {
+                "name": "review-method-version",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "1.0.0"
+              },
+              {
+                "name": "actor",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "financial-entity"
+              },
+              {
+                "name": "effective-from",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-12-22"
+              }
+            ],
+            "links": [
+              {
+                "href": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_1-001-a",
+                "rel": "source"
+              }
+            ],
+            "parts": [
+              {
+                "id": "dora-2024-2956-art-001-par-001-pt-a-smt",
+                "name": "statement",
+                "prose": "a financial entity to provide its ICT services directly to that financial entity;"
+              }
+            ]
+          },
+          {
+            "id": "dora-2024-2956-art-001-par-001-pt-b",
+            "class": "legal-definition",
+            "title": "Article 1 — Definitions — point b",
+            "props": [
+              {
+                "name": "label",
+                "value": "Art. 1(1)(b)"
+              },
+              {
+                "name": "legal-effect",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "definition"
+              },
+              {
+                "name": "instrument-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "eu-2024-2956"
+              },
+              {
+                "name": "article",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "001"
+              },
+              {
+                "name": "paragraph",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "001"
+              },
+              {
+                "name": "point",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "b"
+              },
+              {
+                "name": "source-unit-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-2956-art-001-par-001-pt-b"
+              },
+              {
+                "name": "source-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "in-force"
+              },
+              {
+                "name": "review-decision",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "include"
+              },
+              {
+                "name": "review-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "pending-review"
+              },
+              {
+                "name": "review-proposal-source",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "machine-proposed"
+              },
+              {
+                "name": "review-method",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "deterministic-modality-actor-applicability-classifier"
+              },
+              {
+                "name": "review-method-version",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "1.0.0"
+              },
+              {
+                "name": "actor",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "financial-entity"
+              },
+              {
+                "name": "effective-from",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-12-22"
+              }
+            ],
+            "links": [
+              {
+                "href": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_1-001-b",
+                "rel": "source"
+              }
+            ],
+            "parts": [
+              {
+                "id": "dora-2024-2956-art-001-par-001-pt-b-smt",
+                "name": "statement",
+                "prose": "a financial or a non-financial entity to provide its services to other financial entities within the same group;"
+              }
+            ]
+          },
+          {
+            "id": "dora-2024-2956-art-002-par-001",
+            "class": "legal-obligation",
+            "title": "Article 2 — Ranking of ICT third-party providers in the supply chain — paragraph 1",
+            "props": [
+              {
+                "name": "label",
+                "value": "Art. 2(1)"
+              },
+              {
+                "name": "legal-effect",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "obligation"
+              },
+              {
+                "name": "instrument-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "eu-2024-2956"
+              },
+              {
+                "name": "article",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "002"
+              },
+              {
+                "name": "paragraph",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "001"
+              },
+              {
+                "name": "source-unit-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-2956-art-002-par-001"
+              },
+              {
+                "name": "source-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "in-force"
+              },
+              {
+                "name": "review-decision",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "include"
+              },
+              {
+                "name": "review-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "pending-review"
+              },
+              {
+                "name": "review-proposal-source",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "machine-proposed"
+              },
+              {
+                "name": "review-method",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "deterministic-modality-actor-applicability-classifier"
+              },
+              {
+                "name": "review-method-version",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "1.0.0"
+              },
+              {
+                "name": "actor",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "financial-entity"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-entity"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-sub-consolidated"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-consolidated"
+              },
+              {
+                "name": "effective-from",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-12-22"
+              }
+            ],
+            "links": [
+              {
+                "href": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_2-001",
+                "rel": "source"
+              }
+            ],
+            "parts": [
+              {
+                "id": "dora-2024-2956-art-002-par-001-smt",
+                "name": "statement",
+                "prose": "Financial entities shall assign a rank to each ICT third-party service provider. The rank shall be any natural number higher or equal to ‘1’ where the lower the natural number assigned to the rank, the closer the arrangement is to the financial entity. The rank of the direct ICT third-party service provider in the ICT service supply chain shall always be ‘1’. The rank of the subcontractor in the ICT service supply chain shall always be higher than ‘1’."
+              }
+            ]
+          },
+          {
+            "id": "dora-2024-2956-art-003-par-001",
+            "class": "legal-obligation",
+            "title": "Article 3 — General requirements for the templates of the register of information — paragraph 1",
+            "props": [
+              {
+                "name": "label",
+                "value": "Art. 3(1)"
+              },
+              {
+                "name": "legal-effect",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "obligation"
+              },
+              {
+                "name": "instrument-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "eu-2024-2956"
+              },
+              {
+                "name": "article",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "003"
+              },
+              {
+                "name": "paragraph",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "001"
+              },
+              {
+                "name": "source-unit-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-2956-art-003-par-001"
+              },
+              {
+                "name": "source-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "in-force"
+              },
+              {
+                "name": "review-decision",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "include"
+              },
+              {
+                "name": "review-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "pending-review"
+              },
+              {
+                "name": "review-proposal-source",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "machine-proposed"
+              },
+              {
+                "name": "review-method",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "deterministic-modality-actor-applicability-classifier"
+              },
+              {
+                "name": "review-method-version",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "1.0.0"
+              },
+              {
+                "name": "actor",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "financial-entity"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-entity"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-sub-consolidated"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-consolidated"
+              },
+              {
+                "name": "effective-from",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-12-22"
+              }
+            ],
+            "links": [
+              {
+                "href": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_3-001",
+                "rel": "source"
+              }
+            ],
+            "parts": [
+              {
+                "id": "dora-2024-2956-art-003-par-001-smt",
+                "name": "statement",
+                "prose": "1. Financial entities shall use the templates set out in Annex I to IV to maintain and update the register of information in accordance with Article 28(3) of Regulation (EU) 2022/2554, at entity level, or at sub-consolidated and consolidated level."
+              }
+            ]
+          },
+          {
+            "id": "dora-2024-2956-art-003-par-002",
+            "class": "legal-obligation",
+            "title": "Article 3 — General requirements for the templates of the register of information — paragraph 2",
+            "props": [
+              {
+                "name": "label",
+                "value": "Art. 3(2)"
+              },
+              {
+                "name": "legal-effect",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "obligation"
+              },
+              {
+                "name": "instrument-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "eu-2024-2956"
+              },
+              {
+                "name": "article",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "003"
+              },
+              {
+                "name": "paragraph",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "002"
+              },
+              {
+                "name": "source-unit-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-2956-art-003-par-002"
+              },
+              {
+                "name": "source-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "in-force"
+              },
+              {
+                "name": "review-decision",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "include"
+              },
+              {
+                "name": "review-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "pending-review"
+              },
+              {
+                "name": "review-proposal-source",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "machine-proposed"
+              },
+              {
+                "name": "review-method",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "deterministic-modality-actor-applicability-classifier"
+              },
+              {
+                "name": "review-method-version",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "1.0.0"
+              },
+              {
+                "name": "actor",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "financial-entity"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-entity"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-sub-consolidated"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-consolidated"
+              },
+              {
+                "name": "effective-from",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-12-22"
+              }
+            ],
+            "links": [
+              {
+                "href": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_3-002",
+                "rel": "source"
+              }
+            ],
+            "parts": [
+              {
+                "id": "dora-2024-2956-art-003-par-002-smt",
+                "name": "statement",
+                "prose": "2. Financial entities shall ensure that the templates referred to in paragraph 1 include all of the following:"
+              }
+            ]
+          },
+          {
+            "id": "dora-2024-2956-art-003-par-002-pt-a",
+            "class": "legal-obligation",
+            "title": "Article 3 — General requirements for the templates of the register of information — point a",
+            "props": [
+              {
+                "name": "label",
+                "value": "Art. 3(2)(a)"
+              },
+              {
+                "name": "legal-effect",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "obligation"
+              },
+              {
+                "name": "instrument-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "eu-2024-2956"
+              },
+              {
+                "name": "article",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "003"
+              },
+              {
+                "name": "paragraph",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "002"
+              },
+              {
+                "name": "point",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "a"
+              },
+              {
+                "name": "source-unit-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-2956-art-003-par-002-pt-a"
+              },
+              {
+                "name": "source-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "in-force"
+              },
+              {
+                "name": "review-decision",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "include"
+              },
+              {
+                "name": "review-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "pending-review"
+              },
+              {
+                "name": "review-proposal-source",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "machine-proposed"
+              },
+              {
+                "name": "review-method",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "deterministic-modality-actor-applicability-classifier"
+              },
+              {
+                "name": "review-method-version",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "1.0.0"
+              },
+              {
+                "name": "actor",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "financial-entity"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-entity"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-sub-consolidated"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-consolidated"
+              },
+              {
+                "name": "effective-from",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-12-22"
+              }
+            ],
+            "links": [
+              {
+                "href": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_3-002-a",
+                "rel": "source"
+              }
+            ],
+            "parts": [
+              {
+                "id": "dora-2024-2956-art-003-par-002-pt-a-smt",
+                "name": "statement",
+                "prose": "the relevant information in relation to all the ICT services provided by direct ICT third-party providers;"
+              }
+            ]
+          },
+          {
+            "id": "dora-2024-2956-art-003-par-002-pt-b",
+            "class": "legal-obligation",
+            "title": "Article 3 — General requirements for the templates of the register of information — point b",
+            "props": [
+              {
+                "name": "label",
+                "value": "Art. 3(2)(b)"
+              },
+              {
+                "name": "legal-effect",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "obligation"
+              },
+              {
+                "name": "instrument-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "eu-2024-2956"
+              },
+              {
+                "name": "article",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "003"
+              },
+              {
+                "name": "paragraph",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "002"
+              },
+              {
+                "name": "point",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "b"
+              },
+              {
+                "name": "source-unit-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-2956-art-003-par-002-pt-b"
+              },
+              {
+                "name": "source-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "in-force"
+              },
+              {
+                "name": "review-decision",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "include"
+              },
+              {
+                "name": "review-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "pending-review"
+              },
+              {
+                "name": "review-proposal-source",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "machine-proposed"
+              },
+              {
+                "name": "review-method",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "deterministic-modality-actor-applicability-classifier"
+              },
+              {
+                "name": "review-method-version",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "1.0.0"
+              },
+              {
+                "name": "actor",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "financial-entity"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-entity"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-sub-consolidated"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-consolidated"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "critical-or-important-functions"
+              },
+              {
+                "name": "effective-from",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-12-22"
+              }
+            ],
+            "links": [
+              {
+                "href": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_3-002-b",
+                "rel": "source"
+              }
+            ],
+            "parts": [
+              {
+                "id": "dora-2024-2956-art-003-par-002-pt-b-smt",
+                "name": "statement",
+                "prose": "information on all subcontractors that effectively underpin ICT services supporting critical or important functions or material parts thereof."
+              }
+            ]
+          },
+          {
+            "id": "dora-2024-2956-art-003-par-003",
+            "class": "legal-obligation",
+            "title": "Article 3 — General requirements for the templates of the register of information — paragraph 3",
+            "props": [
+              {
+                "name": "label",
+                "value": "Art. 3(3)"
+              },
+              {
+                "name": "legal-effect",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "obligation"
+              },
+              {
+                "name": "instrument-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "eu-2024-2956"
+              },
+              {
+                "name": "article",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "003"
+              },
+              {
+                "name": "paragraph",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "003"
+              },
+              {
+                "name": "source-unit-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-2956-art-003-par-003"
+              },
+              {
+                "name": "source-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "in-force"
+              },
+              {
+                "name": "review-decision",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "include"
+              },
+              {
+                "name": "review-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "pending-review"
+              },
+              {
+                "name": "review-proposal-source",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "machine-proposed"
+              },
+              {
+                "name": "review-method",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "deterministic-modality-actor-applicability-classifier"
+              },
+              {
+                "name": "review-method-version",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "1.0.0"
+              },
+              {
+                "name": "actor",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "financial-entity"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-entity"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-sub-consolidated"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-consolidated"
+              },
+              {
+                "name": "effective-from",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-12-22"
+              }
+            ],
+            "links": [
+              {
+                "href": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_3-003",
+                "rel": "source"
+              }
+            ],
+            "parts": [
+              {
+                "id": "dora-2024-2956-art-003-par-003-smt",
+                "name": "statement",
+                "prose": "3. Financial entities shall ensure that the information contained in the templates referred to in paragraph 1 is accurate and consistent. Financial entities shall review the information contained in the templates regularly and shall promptly correct any errors or discrepancies detected. In case of groups, financial entities responsible for maintaining and updating the register of information at sub-consolidated and consolidated level shall ensure that information in relation to entity level in the consolidation is correct and consistent with the information at the sub-consolidated and consolidated level."
+              }
+            ]
+          },
+          {
+            "id": "dora-2024-2956-art-003-par-004",
+            "class": "legal-obligation",
+            "title": "Article 3 — General requirements for the templates of the register of information — paragraph 4",
+            "props": [
+              {
+                "name": "label",
+                "value": "Art. 3(4)"
+              },
+              {
+                "name": "legal-effect",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "obligation"
+              },
+              {
+                "name": "instrument-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "eu-2024-2956"
+              },
+              {
+                "name": "article",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "003"
+              },
+              {
+                "name": "paragraph",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "004"
+              },
+              {
+                "name": "source-unit-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-2956-art-003-par-004"
+              },
+              {
+                "name": "source-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "in-force"
+              },
+              {
+                "name": "review-decision",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "include"
+              },
+              {
+                "name": "review-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "pending-review"
+              },
+              {
+                "name": "review-proposal-source",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "machine-proposed"
+              },
+              {
+                "name": "review-method",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "deterministic-modality-actor-applicability-classifier"
+              },
+              {
+                "name": "review-method-version",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "1.0.0"
+              },
+              {
+                "name": "actor",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "financial-entity"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-entity"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-sub-consolidated"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-consolidated"
+              },
+              {
+                "name": "effective-from",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-12-22"
+              }
+            ],
+            "links": [
+              {
+                "href": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_3-004",
+                "rel": "source"
+              }
+            ],
+            "parts": [
+              {
+                "id": "dora-2024-2956-art-003-par-004-smt",
+                "name": "statement",
+                "prose": "4. Financial entities shall ensure that the information contained in the templates referred to in paragraph 1 adhere to the following principles of data quality:"
+              }
+            ]
+          },
+          {
+            "id": "dora-2024-2956-art-003-par-004-pt-a",
+            "class": "legal-obligation",
+            "title": "Article 3 — General requirements for the templates of the register of information — point a",
+            "props": [
+              {
+                "name": "label",
+                "value": "Art. 3(4)(a)"
+              },
+              {
+                "name": "legal-effect",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "obligation"
+              },
+              {
+                "name": "instrument-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "eu-2024-2956"
+              },
+              {
+                "name": "article",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "003"
+              },
+              {
+                "name": "paragraph",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "004"
+              },
+              {
+                "name": "point",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "a"
+              },
+              {
+                "name": "source-unit-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-2956-art-003-par-004-pt-a"
+              },
+              {
+                "name": "source-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "in-force"
+              },
+              {
+                "name": "review-decision",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "include"
+              },
+              {
+                "name": "review-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "pending-review"
+              },
+              {
+                "name": "review-proposal-source",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "machine-proposed"
+              },
+              {
+                "name": "review-method",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "deterministic-modality-actor-applicability-classifier"
+              },
+              {
+                "name": "review-method-version",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "1.0.0"
+              },
+              {
+                "name": "actor",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "financial-entity"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-entity"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-sub-consolidated"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-consolidated"
+              },
+              {
+                "name": "effective-from",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-12-22"
+              }
+            ],
+            "links": [
+              {
+                "href": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_3-004-a",
+                "rel": "source"
+              }
+            ],
+            "parts": [
+              {
+                "id": "dora-2024-2956-art-003-par-004-pt-a-smt",
+                "name": "statement",
+                "prose": "accuracy;"
+              }
+            ]
+          },
+          {
+            "id": "dora-2024-2956-art-003-par-004-pt-b",
+            "class": "legal-obligation",
+            "title": "Article 3 — General requirements for the templates of the register of information — point b",
+            "props": [
+              {
+                "name": "label",
+                "value": "Art. 3(4)(b)"
+              },
+              {
+                "name": "legal-effect",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "obligation"
+              },
+              {
+                "name": "instrument-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "eu-2024-2956"
+              },
+              {
+                "name": "article",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "003"
+              },
+              {
+                "name": "paragraph",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "004"
+              },
+              {
+                "name": "point",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "b"
+              },
+              {
+                "name": "source-unit-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-2956-art-003-par-004-pt-b"
+              },
+              {
+                "name": "source-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "in-force"
+              },
+              {
+                "name": "review-decision",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "include"
+              },
+              {
+                "name": "review-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "pending-review"
+              },
+              {
+                "name": "review-proposal-source",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "machine-proposed"
+              },
+              {
+                "name": "review-method",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "deterministic-modality-actor-applicability-classifier"
+              },
+              {
+                "name": "review-method-version",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "1.0.0"
+              },
+              {
+                "name": "actor",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "financial-entity"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-entity"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-sub-consolidated"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-consolidated"
+              },
+              {
+                "name": "effective-from",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-12-22"
+              }
+            ],
+            "links": [
+              {
+                "href": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_3-004-b",
+                "rel": "source"
+              }
+            ],
+            "parts": [
+              {
+                "id": "dora-2024-2956-art-003-par-004-pt-b-smt",
+                "name": "statement",
+                "prose": "completeness;"
+              }
+            ]
+          },
+          {
+            "id": "dora-2024-2956-art-003-par-004-pt-c",
+            "class": "legal-obligation",
+            "title": "Article 3 — General requirements for the templates of the register of information — point c",
+            "props": [
+              {
+                "name": "label",
+                "value": "Art. 3(4)(c)"
+              },
+              {
+                "name": "legal-effect",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "obligation"
+              },
+              {
+                "name": "instrument-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "eu-2024-2956"
+              },
+              {
+                "name": "article",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "003"
+              },
+              {
+                "name": "paragraph",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "004"
+              },
+              {
+                "name": "point",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "c"
+              },
+              {
+                "name": "source-unit-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-2956-art-003-par-004-pt-c"
+              },
+              {
+                "name": "source-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "in-force"
+              },
+              {
+                "name": "review-decision",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "include"
+              },
+              {
+                "name": "review-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "pending-review"
+              },
+              {
+                "name": "review-proposal-source",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "machine-proposed"
+              },
+              {
+                "name": "review-method",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "deterministic-modality-actor-applicability-classifier"
+              },
+              {
+                "name": "review-method-version",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "1.0.0"
+              },
+              {
+                "name": "actor",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "financial-entity"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-entity"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-sub-consolidated"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-consolidated"
+              },
+              {
+                "name": "effective-from",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-12-22"
+              }
+            ],
+            "links": [
+              {
+                "href": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_3-004-c",
+                "rel": "source"
+              }
+            ],
+            "parts": [
+              {
+                "id": "dora-2024-2956-art-003-par-004-pt-c-smt",
+                "name": "statement",
+                "prose": "consistency;"
+              }
+            ]
+          },
+          {
+            "id": "dora-2024-2956-art-003-par-004-pt-d",
+            "class": "legal-obligation",
+            "title": "Article 3 — General requirements for the templates of the register of information — point d",
+            "props": [
+              {
+                "name": "label",
+                "value": "Art. 3(4)(d)"
+              },
+              {
+                "name": "legal-effect",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "obligation"
+              },
+              {
+                "name": "instrument-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "eu-2024-2956"
+              },
+              {
+                "name": "article",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "003"
+              },
+              {
+                "name": "paragraph",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "004"
+              },
+              {
+                "name": "point",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "d"
+              },
+              {
+                "name": "source-unit-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-2956-art-003-par-004-pt-d"
+              },
+              {
+                "name": "source-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "in-force"
+              },
+              {
+                "name": "review-decision",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "include"
+              },
+              {
+                "name": "review-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "pending-review"
+              },
+              {
+                "name": "review-proposal-source",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "machine-proposed"
+              },
+              {
+                "name": "review-method",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "deterministic-modality-actor-applicability-classifier"
+              },
+              {
+                "name": "review-method-version",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "1.0.0"
+              },
+              {
+                "name": "actor",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "financial-entity"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-entity"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-sub-consolidated"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-consolidated"
+              },
+              {
+                "name": "effective-from",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-12-22"
+              }
+            ],
+            "links": [
+              {
+                "href": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_3-004-d",
+                "rel": "source"
+              }
+            ],
+            "parts": [
+              {
+                "id": "dora-2024-2956-art-003-par-004-pt-d-smt",
+                "name": "statement",
+                "prose": "integrity;"
+              }
+            ]
+          },
+          {
+            "id": "dora-2024-2956-art-003-par-004-pt-e",
+            "class": "legal-obligation",
+            "title": "Article 3 — General requirements for the templates of the register of information — point e",
+            "props": [
+              {
+                "name": "label",
+                "value": "Art. 3(4)(e)"
+              },
+              {
+                "name": "legal-effect",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "obligation"
+              },
+              {
+                "name": "instrument-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "eu-2024-2956"
+              },
+              {
+                "name": "article",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "003"
+              },
+              {
+                "name": "paragraph",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "004"
+              },
+              {
+                "name": "point",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "e"
+              },
+              {
+                "name": "source-unit-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-2956-art-003-par-004-pt-e"
+              },
+              {
+                "name": "source-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "in-force"
+              },
+              {
+                "name": "review-decision",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "include"
+              },
+              {
+                "name": "review-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "pending-review"
+              },
+              {
+                "name": "review-proposal-source",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "machine-proposed"
+              },
+              {
+                "name": "review-method",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "deterministic-modality-actor-applicability-classifier"
+              },
+              {
+                "name": "review-method-version",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "1.0.0"
+              },
+              {
+                "name": "actor",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "financial-entity"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-entity"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-sub-consolidated"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-consolidated"
+              },
+              {
+                "name": "effective-from",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-12-22"
+              }
+            ],
+            "links": [
+              {
+                "href": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_3-004-e",
+                "rel": "source"
+              }
+            ],
+            "parts": [
+              {
+                "id": "dora-2024-2956-art-003-par-004-pt-e-smt",
+                "name": "statement",
+                "prose": "uniformity;"
+              }
+            ]
+          },
+          {
+            "id": "dora-2024-2956-art-003-par-004-pt-f",
+            "class": "legal-obligation",
+            "title": "Article 3 — General requirements for the templates of the register of information — point f",
+            "props": [
+              {
+                "name": "label",
+                "value": "Art. 3(4)(f)"
+              },
+              {
+                "name": "legal-effect",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "obligation"
+              },
+              {
+                "name": "instrument-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "eu-2024-2956"
+              },
+              {
+                "name": "article",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "003"
+              },
+              {
+                "name": "paragraph",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "004"
+              },
+              {
+                "name": "point",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "f"
+              },
+              {
+                "name": "source-unit-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-2956-art-003-par-004-pt-f"
+              },
+              {
+                "name": "source-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "in-force"
+              },
+              {
+                "name": "review-decision",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "include"
+              },
+              {
+                "name": "review-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "pending-review"
+              },
+              {
+                "name": "review-proposal-source",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "machine-proposed"
+              },
+              {
+                "name": "review-method",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "deterministic-modality-actor-applicability-classifier"
+              },
+              {
+                "name": "review-method-version",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "1.0.0"
+              },
+              {
+                "name": "actor",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "financial-entity"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-entity"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-sub-consolidated"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-consolidated"
+              },
+              {
+                "name": "effective-from",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-12-22"
+              }
+            ],
+            "links": [
+              {
+                "href": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_3-004-f",
+                "rel": "source"
+              }
+            ],
+            "parts": [
+              {
+                "id": "dora-2024-2956-art-003-par-004-pt-f-smt",
+                "name": "statement",
+                "prose": "validity."
+              }
+            ]
+          },
+          {
+            "id": "dora-2024-2956-art-003-par-005",
+            "class": "legal-obligation",
+            "title": "Article 3 — General requirements for the templates of the register of information — paragraph 5",
+            "props": [
+              {
+                "name": "label",
+                "value": "Art. 3(5)"
+              },
+              {
+                "name": "legal-effect",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "obligation"
+              },
+              {
+                "name": "instrument-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "eu-2024-2956"
+              },
+              {
+                "name": "article",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "003"
+              },
+              {
+                "name": "paragraph",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "005"
+              },
+              {
+                "name": "source-unit-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-2956-art-003-par-005"
+              },
+              {
+                "name": "source-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "in-force"
+              },
+              {
+                "name": "review-decision",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "include"
+              },
+              {
+                "name": "review-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "pending-review"
+              },
+              {
+                "name": "review-proposal-source",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "machine-proposed"
+              },
+              {
+                "name": "review-method",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "deterministic-modality-actor-applicability-classifier"
+              },
+              {
+                "name": "review-method-version",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "1.0.0"
+              },
+              {
+                "name": "actor",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "financial-entity"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-entity"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-sub-consolidated"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-consolidated"
+              },
+              {
+                "name": "effective-from",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-12-22"
+              }
+            ],
+            "links": [
+              {
+                "href": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_3-005",
+                "rel": "source"
+              }
+            ],
+            "parts": [
+              {
+                "id": "dora-2024-2956-art-003-par-005-smt",
+                "name": "statement",
+                "prose": "5. Financial entities shall use a valid and active legal entity identifier (LEI) or the European Unique Identifier referred to in Article 16 of Directive (EU) 2017/1132 (‘EUID’), and where available both of these identifiers, to identify all of their ICT third-party service providers that are legal persons, except for individuals acting in a business capacity."
+              }
+            ]
+          },
+          {
+            "id": "dora-2024-2956-art-003-par-006",
+            "class": "legal-obligation",
+            "title": "Article 3 — General requirements for the templates of the register of information — paragraph 6",
+            "props": [
+              {
+                "name": "label",
+                "value": "Art. 3(6)"
+              },
+              {
+                "name": "legal-effect",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "obligation"
+              },
+              {
+                "name": "instrument-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "eu-2024-2956"
+              },
+              {
+                "name": "article",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "003"
+              },
+              {
+                "name": "paragraph",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "006"
+              },
+              {
+                "name": "source-unit-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-2956-art-003-par-006"
+              },
+              {
+                "name": "source-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "in-force"
+              },
+              {
+                "name": "review-decision",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "include"
+              },
+              {
+                "name": "review-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "pending-review"
+              },
+              {
+                "name": "review-proposal-source",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "machine-proposed"
+              },
+              {
+                "name": "review-method",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "deterministic-modality-actor-applicability-classifier"
+              },
+              {
+                "name": "review-method-version",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "1.0.0"
+              },
+              {
+                "name": "actor",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "financial-entity"
+              },
+              {
+                "name": "actor",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "ict-third-party-service-provider"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-entity"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-sub-consolidated"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-consolidated"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "critical-or-important-functions"
+              },
+              {
+                "name": "effective-from",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-12-22"
+              }
+            ],
+            "links": [
+              {
+                "href": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_3-006",
+                "rel": "source"
+              }
+            ],
+            "parts": [
+              {
+                "id": "dora-2024-2956-art-003-par-006-smt",
+                "name": "statement",
+                "prose": "6. Where an ICT service provided by a direct ICT third-party service provider is supporting a critical or important function of the financial entities, financial entities shall ensure through the direct ICT third-party service provider, that all the subcontractors of the direct ICT third-party service provider included in the register of information in accordance with paragraph 2, point (b), which effectively underpin/support ICT services supporting critical or important functions, use a valid and active LEI or provide their EUID, and where available both of these identifiers, except if those subcontractors are individuals acting in a business capacity."
+              }
+            ]
+          },
+          {
+            "id": "dora-2024-2956-art-004-par-001",
+            "class": "legal-obligation",
+            "title": "Article 4 — Data format requirement — paragraph 1",
+            "props": [
+              {
+                "name": "label",
+                "value": "Art. 4(1)"
+              },
+              {
+                "name": "legal-effect",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "obligation"
+              },
+              {
+                "name": "instrument-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "eu-2024-2956"
+              },
+              {
+                "name": "article",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "004"
+              },
+              {
+                "name": "paragraph",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "001"
+              },
+              {
+                "name": "source-unit-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-2956-art-004-par-001"
+              },
+              {
+                "name": "source-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "in-force"
+              },
+              {
+                "name": "review-decision",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "include"
+              },
+              {
+                "name": "review-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "pending-review"
+              },
+              {
+                "name": "review-proposal-source",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "machine-proposed"
+              },
+              {
+                "name": "review-method",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "deterministic-modality-actor-applicability-classifier"
+              },
+              {
+                "name": "review-method-version",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "1.0.0"
+              },
+              {
+                "name": "actor",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "financial-entity"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-entity"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-sub-consolidated"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-consolidated"
+              },
+              {
+                "name": "effective-from",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-12-22"
+              }
+            ],
+            "links": [
+              {
+                "href": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_4-001",
+                "rel": "source"
+              }
+            ],
+            "parts": [
+              {
+                "id": "dora-2024-2956-art-004-par-001-smt",
+                "name": "statement",
+                "prose": "1. Unless otherwise specified in the instructions, each template composing the register of information shall be a table with a predefined number of columns and an indefinite number of rows."
+              }
+            ]
+          },
+          {
+            "id": "dora-2024-2956-art-004-par-002",
+            "class": "legal-obligation",
+            "title": "Article 4 — Data format requirement — paragraph 2",
+            "props": [
+              {
+                "name": "label",
+                "value": "Art. 4(2)"
+              },
+              {
+                "name": "legal-effect",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "obligation"
+              },
+              {
+                "name": "instrument-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "eu-2024-2956"
+              },
+              {
+                "name": "article",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "004"
+              },
+              {
+                "name": "paragraph",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "002"
+              },
+              {
+                "name": "source-unit-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-2956-art-004-par-002"
+              },
+              {
+                "name": "source-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "in-force"
+              },
+              {
+                "name": "review-decision",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "include"
+              },
+              {
+                "name": "review-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "pending-review"
+              },
+              {
+                "name": "review-proposal-source",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "machine-proposed"
+              },
+              {
+                "name": "review-method",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "deterministic-modality-actor-applicability-classifier"
+              },
+              {
+                "name": "review-method-version",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "1.0.0"
+              },
+              {
+                "name": "actor",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "financial-entity"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-entity"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-sub-consolidated"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-consolidated"
+              },
+              {
+                "name": "effective-from",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-12-22"
+              }
+            ],
+            "links": [
+              {
+                "href": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_4-002",
+                "rel": "source"
+              }
+            ],
+            "parts": [
+              {
+                "id": "dora-2024-2956-art-004-par-002-smt",
+                "name": "statement",
+                "prose": "2. Financial entities shall complete each data element with a single value. Where more than one value is valid for a specific data element, financial entities shall add an additional row in the corresponding template for each valid value."
+              }
+            ]
+          },
+          {
+            "id": "dora-2024-2956-art-004-par-003",
+            "class": "legal-obligation",
+            "title": "Article 4 — Data format requirement — paragraph 3",
+            "props": [
+              {
+                "name": "label",
+                "value": "Art. 4(3)"
+              },
+              {
+                "name": "legal-effect",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "obligation"
+              },
+              {
+                "name": "instrument-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "eu-2024-2956"
+              },
+              {
+                "name": "article",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "004"
+              },
+              {
+                "name": "paragraph",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "003"
+              },
+              {
+                "name": "source-unit-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-2956-art-004-par-003"
+              },
+              {
+                "name": "source-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "in-force"
+              },
+              {
+                "name": "review-decision",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "include"
+              },
+              {
+                "name": "review-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "pending-review"
+              },
+              {
+                "name": "review-proposal-source",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "machine-proposed"
+              },
+              {
+                "name": "review-method",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "deterministic-modality-actor-applicability-classifier"
+              },
+              {
+                "name": "review-method-version",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "1.0.0"
+              },
+              {
+                "name": "actor",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "financial-entity"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-entity"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-sub-consolidated"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-consolidated"
+              },
+              {
+                "name": "effective-from",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-12-22"
+              }
+            ],
+            "links": [
+              {
+                "href": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_4-003",
+                "rel": "source"
+              }
+            ],
+            "parts": [
+              {
+                "id": "dora-2024-2956-art-004-par-003-smt",
+                "name": "statement",
+                "prose": "3. Financial entities shall complete all data elements in the register of information at entity level, sub-consolidated and consolidated level, as applicable."
+              }
+            ]
+          },
+          {
+            "id": "dora-2024-2956-art-005-par-001",
+            "class": "legal-obligation",
+            "title": "Article 5 — Content of the register of information — paragraph 1",
+            "props": [
+              {
+                "name": "label",
+                "value": "Art. 5(1)"
+              },
+              {
+                "name": "legal-effect",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "obligation"
+              },
+              {
+                "name": "instrument-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "eu-2024-2956"
+              },
+              {
+                "name": "article",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "005"
+              },
+              {
+                "name": "paragraph",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "001"
+              },
+              {
+                "name": "source-unit-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-2956-art-005-par-001"
+              },
+              {
+                "name": "source-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "in-force"
+              },
+              {
+                "name": "review-decision",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "include"
+              },
+              {
+                "name": "review-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "pending-review"
+              },
+              {
+                "name": "review-proposal-source",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "machine-proposed"
+              },
+              {
+                "name": "review-method",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "deterministic-modality-actor-applicability-classifier"
+              },
+              {
+                "name": "review-method-version",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "1.0.0"
+              },
+              {
+                "name": "actor",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "financial-entity"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-entity"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-sub-consolidated"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-consolidated"
+              },
+              {
+                "name": "effective-from",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-12-22"
+              }
+            ],
+            "links": [
+              {
+                "href": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_5-001",
+                "rel": "source"
+              }
+            ],
+            "parts": [
+              {
+                "id": "dora-2024-2956-art-005-par-001-smt",
+                "name": "statement",
+                "prose": "1. Financial entities shall include in the register of information, in accordance with the instructions set out in Annex I, the following information:"
+              }
+            ]
+          },
+          {
+            "id": "dora-2024-2956-art-005-par-001-pt-a",
+            "class": "legal-obligation",
+            "title": "Article 5 — Content of the register of information — point a",
+            "props": [
+              {
+                "name": "label",
+                "value": "Art. 5(1)(a)"
+              },
+              {
+                "name": "legal-effect",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "obligation"
+              },
+              {
+                "name": "instrument-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "eu-2024-2956"
+              },
+              {
+                "name": "article",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "005"
+              },
+              {
+                "name": "paragraph",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "001"
+              },
+              {
+                "name": "point",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "a"
+              },
+              {
+                "name": "source-unit-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-2956-art-005-par-001-pt-a"
+              },
+              {
+                "name": "source-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "in-force"
+              },
+              {
+                "name": "review-decision",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "include"
+              },
+              {
+                "name": "review-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "pending-review"
+              },
+              {
+                "name": "review-proposal-source",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "machine-proposed"
+              },
+              {
+                "name": "review-method",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "deterministic-modality-actor-applicability-classifier"
+              },
+              {
+                "name": "review-method-version",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "1.0.0"
+              },
+              {
+                "name": "actor",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "financial-entity"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-entity"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-sub-consolidated"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-consolidated"
+              },
+              {
+                "name": "effective-from",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-12-22"
+              }
+            ],
+            "links": [
+              {
+                "href": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_5-001-a",
+                "rel": "source"
+              }
+            ],
+            "parts": [
+              {
+                "id": "dora-2024-2956-art-005-par-001-pt-a-smt",
+                "name": "statement",
+                "prose": "general information on the financial entity maintaining and updating the register of information at entity, sub-consolidated and consolidated level, respectively, as specified in template B_01.01 of Annex I;"
+              }
+            ]
+          },
+          {
+            "id": "dora-2024-2956-art-005-par-001-pt-b",
+            "class": "legal-obligation",
+            "title": "Article 5 — Content of the register of information — point b",
+            "props": [
+              {
+                "name": "label",
+                "value": "Art. 5(1)(b)"
+              },
+              {
+                "name": "legal-effect",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "obligation"
+              },
+              {
+                "name": "instrument-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "eu-2024-2956"
+              },
+              {
+                "name": "article",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "005"
+              },
+              {
+                "name": "paragraph",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "001"
+              },
+              {
+                "name": "point",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "b"
+              },
+              {
+                "name": "source-unit-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-2956-art-005-par-001-pt-b"
+              },
+              {
+                "name": "source-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "in-force"
+              },
+              {
+                "name": "review-decision",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "include"
+              },
+              {
+                "name": "review-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "pending-review"
+              },
+              {
+                "name": "review-proposal-source",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "machine-proposed"
+              },
+              {
+                "name": "review-method",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "deterministic-modality-actor-applicability-classifier"
+              },
+              {
+                "name": "review-method-version",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "1.0.0"
+              },
+              {
+                "name": "actor",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "financial-entity"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-entity"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-sub-consolidated"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-consolidated"
+              },
+              {
+                "name": "effective-from",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-12-22"
+              }
+            ],
+            "links": [
+              {
+                "href": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_5-001-b",
+                "rel": "source"
+              }
+            ],
+            "parts": [
+              {
+                "id": "dora-2024-2956-art-005-par-001-pt-b-smt",
+                "name": "statement",
+                "prose": "general information on the entities in the consolidation as specified in template B_01.02 of Annex I;"
+              }
+            ]
+          },
+          {
+            "id": "dora-2024-2956-art-005-par-001-pt-c",
+            "class": "legal-condition",
+            "title": "Article 5 — Content of the register of information — point c",
+            "props": [
+              {
+                "name": "label",
+                "value": "Art. 5(1)(c)"
+              },
+              {
+                "name": "legal-effect",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "condition"
+              },
+              {
+                "name": "instrument-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "eu-2024-2956"
+              },
+              {
+                "name": "article",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "005"
+              },
+              {
+                "name": "paragraph",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "001"
+              },
+              {
+                "name": "point",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "c"
+              },
+              {
+                "name": "source-unit-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-2956-art-005-par-001-pt-c"
+              },
+              {
+                "name": "source-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "in-force"
+              },
+              {
+                "name": "review-decision",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "include"
+              },
+              {
+                "name": "review-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "pending-review"
+              },
+              {
+                "name": "review-proposal-source",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "machine-proposed"
+              },
+              {
+                "name": "review-method",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "deterministic-modality-actor-applicability-classifier"
+              },
+              {
+                "name": "review-method-version",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "1.0.0"
+              },
+              {
+                "name": "actor",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "financial-entity"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-entity"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-sub-consolidated"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-consolidated"
+              },
+              {
+                "name": "effective-from",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-12-22"
+              }
+            ],
+            "links": [
+              {
+                "href": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_5-001-c",
+                "rel": "source"
+              }
+            ],
+            "parts": [
+              {
+                "id": "dora-2024-2956-art-005-par-001-pt-c-smt",
+                "name": "statement",
+                "prose": "identification of the branches of financial entities located outside the home country listed in template B_01.02, where applicable, as specified in template B_01.03 of Annex I;"
+              }
+            ]
+          },
+          {
+            "id": "dora-2024-2956-art-005-par-001-pt-d",
+            "class": "legal-obligation",
+            "title": "Article 5 — Content of the register of information — point d",
+            "props": [
+              {
+                "name": "label",
+                "value": "Art. 5(1)(d)"
+              },
+              {
+                "name": "legal-effect",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "obligation"
+              },
+              {
+                "name": "instrument-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "eu-2024-2956"
+              },
+              {
+                "name": "article",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "005"
+              },
+              {
+                "name": "paragraph",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "001"
+              },
+              {
+                "name": "point",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "d"
+              },
+              {
+                "name": "source-unit-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-2956-art-005-par-001-pt-d"
+              },
+              {
+                "name": "source-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "in-force"
+              },
+              {
+                "name": "review-decision",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "include"
+              },
+              {
+                "name": "review-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "pending-review"
+              },
+              {
+                "name": "review-proposal-source",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "machine-proposed"
+              },
+              {
+                "name": "review-method",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "deterministic-modality-actor-applicability-classifier"
+              },
+              {
+                "name": "review-method-version",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "1.0.0"
+              },
+              {
+                "name": "actor",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "financial-entity"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-entity"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-sub-consolidated"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-consolidated"
+              },
+              {
+                "name": "effective-from",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-12-22"
+              }
+            ],
+            "links": [
+              {
+                "href": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_5-001-d",
+                "rel": "source"
+              }
+            ],
+            "parts": [
+              {
+                "id": "dora-2024-2956-art-005-par-001-pt-d-smt",
+                "name": "statement",
+                "prose": "general information on the contractual arrangements as specified in template B_02.01 of Annex I;"
+              }
+            ]
+          },
+          {
+            "id": "dora-2024-2956-art-005-par-001-pt-e",
+            "class": "legal-obligation",
+            "title": "Article 5 — Content of the register of information — point e",
+            "props": [
+              {
+                "name": "label",
+                "value": "Art. 5(1)(e)"
+              },
+              {
+                "name": "legal-effect",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "obligation"
+              },
+              {
+                "name": "instrument-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "eu-2024-2956"
+              },
+              {
+                "name": "article",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "005"
+              },
+              {
+                "name": "paragraph",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "001"
+              },
+              {
+                "name": "point",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "e"
+              },
+              {
+                "name": "source-unit-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-2956-art-005-par-001-pt-e"
+              },
+              {
+                "name": "source-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "in-force"
+              },
+              {
+                "name": "review-decision",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "include"
+              },
+              {
+                "name": "review-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "pending-review"
+              },
+              {
+                "name": "review-proposal-source",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "machine-proposed"
+              },
+              {
+                "name": "review-method",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "deterministic-modality-actor-applicability-classifier"
+              },
+              {
+                "name": "review-method-version",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "1.0.0"
+              },
+              {
+                "name": "actor",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "financial-entity"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-entity"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-sub-consolidated"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-consolidated"
+              },
+              {
+                "name": "effective-from",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-12-22"
+              }
+            ],
+            "links": [
+              {
+                "href": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_5-001-e",
+                "rel": "source"
+              }
+            ],
+            "parts": [
+              {
+                "id": "dora-2024-2956-art-005-par-001-pt-e-smt",
+                "name": "statement",
+                "prose": "specific information on the contractual arrangements as specified in template B_02.02 of Annex I;"
+              }
+            ]
+          },
+          {
+            "id": "dora-2024-2956-art-005-par-001-pt-f",
+            "class": "legal-obligation",
+            "title": "Article 5 — Content of the register of information — point f",
+            "props": [
+              {
+                "name": "label",
+                "value": "Art. 5(1)(f)"
+              },
+              {
+                "name": "legal-effect",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "obligation"
+              },
+              {
+                "name": "instrument-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "eu-2024-2956"
+              },
+              {
+                "name": "article",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "005"
+              },
+              {
+                "name": "paragraph",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "001"
+              },
+              {
+                "name": "point",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "f"
+              },
+              {
+                "name": "source-unit-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-2956-art-005-par-001-pt-f"
+              },
+              {
+                "name": "source-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "in-force"
+              },
+              {
+                "name": "review-decision",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "include"
+              },
+              {
+                "name": "review-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "pending-review"
+              },
+              {
+                "name": "review-proposal-source",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "machine-proposed"
+              },
+              {
+                "name": "review-method",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "deterministic-modality-actor-applicability-classifier"
+              },
+              {
+                "name": "review-method-version",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "1.0.0"
+              },
+              {
+                "name": "actor",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "ict-third-party-service-provider"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-entity"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-sub-consolidated"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-consolidated"
+              },
+              {
+                "name": "effective-from",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-12-22"
+              }
+            ],
+            "links": [
+              {
+                "href": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_5-001-f",
+                "rel": "source"
+              }
+            ],
+            "parts": [
+              {
+                "id": "dora-2024-2956-art-005-par-001-pt-f-smt",
+                "name": "statement",
+                "prose": "information on the links between intra-group contractual arrangements and contractual arrangements with ICT third-party service providers which are not part of the group using the contractual reference numbers when part of the ICT service supply chain is intra-group as specified in template B_02.03 of Annex I;"
+              }
+            ]
+          },
+          {
+            "id": "dora-2024-2956-art-005-par-001-pt-g",
+            "class": "legal-obligation",
+            "title": "Article 5 — Content of the register of information — point g",
+            "props": [
+              {
+                "name": "label",
+                "value": "Art. 5(1)(g)"
+              },
+              {
+                "name": "legal-effect",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "obligation"
+              },
+              {
+                "name": "instrument-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "eu-2024-2956"
+              },
+              {
+                "name": "article",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "005"
+              },
+              {
+                "name": "paragraph",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "001"
+              },
+              {
+                "name": "point",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "g"
+              },
+              {
+                "name": "source-unit-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-2956-art-005-par-001-pt-g"
+              },
+              {
+                "name": "source-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "in-force"
+              },
+              {
+                "name": "review-decision",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "include"
+              },
+              {
+                "name": "review-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "pending-review"
+              },
+              {
+                "name": "review-proposal-source",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "machine-proposed"
+              },
+              {
+                "name": "review-method",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "deterministic-modality-actor-applicability-classifier"
+              },
+              {
+                "name": "review-method-version",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "1.0.0"
+              },
+              {
+                "name": "actor",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "ict-third-party-service-provider"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-entity"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-sub-consolidated"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-consolidated"
+              },
+              {
+                "name": "effective-from",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-12-22"
+              }
+            ],
+            "links": [
+              {
+                "href": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_5-001-g",
+                "rel": "source"
+              }
+            ],
+            "parts": [
+              {
+                "id": "dora-2024-2956-art-005-par-001-pt-g-smt",
+                "name": "statement",
+                "prose": "information on the entities signing the contractual arrangements with the direct ICT third-party service providers for receiving ICT services or on behalf of the entities using the ICT services as specified in template B_03.01 of Annex I;"
+              }
+            ]
+          },
+          {
+            "id": "dora-2024-2956-art-005-par-001-pt-h",
+            "class": "legal-obligation",
+            "title": "Article 5 — Content of the register of information — point h",
+            "props": [
+              {
+                "name": "label",
+                "value": "Art. 5(1)(h)"
+              },
+              {
+                "name": "legal-effect",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "obligation"
+              },
+              {
+                "name": "instrument-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "eu-2024-2956"
+              },
+              {
+                "name": "article",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "005"
+              },
+              {
+                "name": "paragraph",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "001"
+              },
+              {
+                "name": "point",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "h"
+              },
+              {
+                "name": "source-unit-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-2956-art-005-par-001-pt-h"
+              },
+              {
+                "name": "source-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "in-force"
+              },
+              {
+                "name": "review-decision",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "include"
+              },
+              {
+                "name": "review-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "pending-review"
+              },
+              {
+                "name": "review-proposal-source",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "machine-proposed"
+              },
+              {
+                "name": "review-method",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "deterministic-modality-actor-applicability-classifier"
+              },
+              {
+                "name": "review-method-version",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "1.0.0"
+              },
+              {
+                "name": "actor",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "ict-third-party-service-provider"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-entity"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-sub-consolidated"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-consolidated"
+              },
+              {
+                "name": "effective-from",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-12-22"
+              }
+            ],
+            "links": [
+              {
+                "href": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_5-001-h",
+                "rel": "source"
+              }
+            ],
+            "parts": [
+              {
+                "id": "dora-2024-2956-art-005-par-001-pt-h-smt",
+                "name": "statement",
+                "prose": "identification of the ICT third-party service providers signing the contractual arrangements for providing ICT services as specified in template B_03.02 of Annex I;"
+              }
+            ]
+          },
+          {
+            "id": "dora-2024-2956-art-005-par-001-pt-i",
+            "class": "legal-obligation",
+            "title": "Article 5 — Content of the register of information — point i",
+            "props": [
+              {
+                "name": "label",
+                "value": "Art. 5(1)(i)"
+              },
+              {
+                "name": "legal-effect",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "obligation"
+              },
+              {
+                "name": "instrument-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "eu-2024-2956"
+              },
+              {
+                "name": "article",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "005"
+              },
+              {
+                "name": "paragraph",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "001"
+              },
+              {
+                "name": "point",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "i"
+              },
+              {
+                "name": "source-unit-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-2956-art-005-par-001-pt-i"
+              },
+              {
+                "name": "source-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "in-force"
+              },
+              {
+                "name": "review-decision",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "include"
+              },
+              {
+                "name": "review-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "pending-review"
+              },
+              {
+                "name": "review-proposal-source",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "machine-proposed"
+              },
+              {
+                "name": "review-method",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "deterministic-modality-actor-applicability-classifier"
+              },
+              {
+                "name": "review-method-version",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "1.0.0"
+              },
+              {
+                "name": "actor",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "financial-entity"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-entity"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-sub-consolidated"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-consolidated"
+              },
+              {
+                "name": "effective-from",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-12-22"
+              }
+            ],
+            "links": [
+              {
+                "href": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_5-001-i",
+                "rel": "source"
+              }
+            ],
+            "parts": [
+              {
+                "id": "dora-2024-2956-art-005-par-001-pt-i-smt",
+                "name": "statement",
+                "prose": "identification of the entities signing the contractual arrangements for providing ICT services to other entities in the consolidation as specified in template B_03.03 of Annex I;"
+              }
+            ]
+          },
+          {
+            "id": "dora-2024-2956-art-005-par-001-pt-j",
+            "class": "legal-obligation",
+            "title": "Article 5 — Content of the register of information — point j",
+            "props": [
+              {
+                "name": "label",
+                "value": "Art. 5(1)(j)"
+              },
+              {
+                "name": "legal-effect",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "obligation"
+              },
+              {
+                "name": "instrument-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "eu-2024-2956"
+              },
+              {
+                "name": "article",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "005"
+              },
+              {
+                "name": "paragraph",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "001"
+              },
+              {
+                "name": "point",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "j"
+              },
+              {
+                "name": "source-unit-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-2956-art-005-par-001-pt-j"
+              },
+              {
+                "name": "source-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "in-force"
+              },
+              {
+                "name": "review-decision",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "include"
+              },
+              {
+                "name": "review-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "pending-review"
+              },
+              {
+                "name": "review-proposal-source",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "machine-proposed"
+              },
+              {
+                "name": "review-method",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "deterministic-modality-actor-applicability-classifier"
+              },
+              {
+                "name": "review-method-version",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "1.0.0"
+              },
+              {
+                "name": "actor",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "ict-third-party-service-provider"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-entity"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-sub-consolidated"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-consolidated"
+              },
+              {
+                "name": "effective-from",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-12-22"
+              }
+            ],
+            "links": [
+              {
+                "href": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_5-001-j",
+                "rel": "source"
+              }
+            ],
+            "parts": [
+              {
+                "id": "dora-2024-2956-art-005-par-001-pt-j-smt",
+                "name": "statement",
+                "prose": "information on the entities making use of the ICT services provided by the ICT third-party service providers as specified in template B_04.01 of Annex I;"
+              }
+            ]
+          },
+          {
+            "id": "dora-2024-2956-art-005-par-001-pt-k",
+            "class": "legal-obligation",
+            "title": "Article 5 — Content of the register of information — point k",
+            "props": [
+              {
+                "name": "label",
+                "value": "Art. 5(1)(k)"
+              },
+              {
+                "name": "legal-effect",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "obligation"
+              },
+              {
+                "name": "instrument-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "eu-2024-2956"
+              },
+              {
+                "name": "article",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "005"
+              },
+              {
+                "name": "paragraph",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "001"
+              },
+              {
+                "name": "point",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "k"
+              },
+              {
+                "name": "source-unit-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-2956-art-005-par-001-pt-k"
+              },
+              {
+                "name": "source-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "in-force"
+              },
+              {
+                "name": "review-decision",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "include"
+              },
+              {
+                "name": "review-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "pending-review"
+              },
+              {
+                "name": "review-proposal-source",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "machine-proposed"
+              },
+              {
+                "name": "review-method",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "deterministic-modality-actor-applicability-classifier"
+              },
+              {
+                "name": "review-method-version",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "1.0.0"
+              },
+              {
+                "name": "actor",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "ict-third-party-service-provider"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-entity"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-sub-consolidated"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-consolidated"
+              },
+              {
+                "name": "effective-from",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-12-22"
+              }
+            ],
+            "links": [
+              {
+                "href": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_5-001-k",
+                "rel": "source"
+              }
+            ],
+            "parts": [
+              {
+                "id": "dora-2024-2956-art-005-par-001-pt-k-smt",
+                "name": "statement",
+                "prose": "information on the direct ICT third-party service providers and subcontractors, as specified in template B_05.01 of Annex I;"
+              }
+            ]
+          },
+          {
+            "id": "dora-2024-2956-art-005-par-001-pt-l",
+            "class": "legal-obligation",
+            "title": "Article 5 — Content of the register of information — point l",
+            "props": [
+              {
+                "name": "label",
+                "value": "Art. 5(1)(l)"
+              },
+              {
+                "name": "legal-effect",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "obligation"
+              },
+              {
+                "name": "instrument-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "eu-2024-2956"
+              },
+              {
+                "name": "article",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "005"
+              },
+              {
+                "name": "paragraph",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "001"
+              },
+              {
+                "name": "point",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "l"
+              },
+              {
+                "name": "source-unit-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-2956-art-005-par-001-pt-l"
+              },
+              {
+                "name": "source-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "in-force"
+              },
+              {
+                "name": "review-decision",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "include"
+              },
+              {
+                "name": "review-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "pending-review"
+              },
+              {
+                "name": "review-proposal-source",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "machine-proposed"
+              },
+              {
+                "name": "review-method",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "deterministic-modality-actor-applicability-classifier"
+              },
+              {
+                "name": "review-method-version",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "1.0.0"
+              },
+              {
+                "name": "actor",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "financial-entity"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-entity"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-sub-consolidated"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-consolidated"
+              },
+              {
+                "name": "effective-from",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-12-22"
+              }
+            ],
+            "links": [
+              {
+                "href": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_5-001-l",
+                "rel": "source"
+              }
+            ],
+            "parts": [
+              {
+                "id": "dora-2024-2956-art-005-par-001-pt-l-smt",
+                "name": "statement",
+                "prose": "information on the ICT service supply chain, as specified in template B_05.02 of Annex I;"
+              }
+            ]
+          },
+          {
+            "id": "dora-2024-2956-art-005-par-001-pt-m",
+            "class": "legal-obligation",
+            "title": "Article 5 — Content of the register of information — point m",
+            "props": [
+              {
+                "name": "label",
+                "value": "Art. 5(1)(m)"
+              },
+              {
+                "name": "legal-effect",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "obligation"
+              },
+              {
+                "name": "instrument-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "eu-2024-2956"
+              },
+              {
+                "name": "article",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "005"
+              },
+              {
+                "name": "paragraph",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "001"
+              },
+              {
+                "name": "point",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "m"
+              },
+              {
+                "name": "source-unit-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-2956-art-005-par-001-pt-m"
+              },
+              {
+                "name": "source-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "in-force"
+              },
+              {
+                "name": "review-decision",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "include"
+              },
+              {
+                "name": "review-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "pending-review"
+              },
+              {
+                "name": "review-proposal-source",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "machine-proposed"
+              },
+              {
+                "name": "review-method",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "deterministic-modality-actor-applicability-classifier"
+              },
+              {
+                "name": "review-method-version",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "1.0.0"
+              },
+              {
+                "name": "actor",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "financial-entity"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-entity"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-sub-consolidated"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-consolidated"
+              },
+              {
+                "name": "effective-from",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-12-22"
+              }
+            ],
+            "links": [
+              {
+                "href": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_5-001-m",
+                "rel": "source"
+              }
+            ],
+            "parts": [
+              {
+                "id": "dora-2024-2956-art-005-par-001-pt-m-smt",
+                "name": "statement",
+                "prose": "information on the identification of functions as specified in template B_06.01 of Annex I;"
+              }
+            ]
+          },
+          {
+            "id": "dora-2024-2956-art-005-par-001-pt-n",
+            "class": "legal-obligation",
+            "title": "Article 5 — Content of the register of information — point n",
+            "props": [
+              {
+                "name": "label",
+                "value": "Art. 5(1)(n)"
+              },
+              {
+                "name": "legal-effect",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "obligation"
+              },
+              {
+                "name": "instrument-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "eu-2024-2956"
+              },
+              {
+                "name": "article",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "005"
+              },
+              {
+                "name": "paragraph",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "001"
+              },
+              {
+                "name": "point",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "n"
+              },
+              {
+                "name": "source-unit-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-2956-art-005-par-001-pt-n"
+              },
+              {
+                "name": "source-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "in-force"
+              },
+              {
+                "name": "review-decision",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "include"
+              },
+              {
+                "name": "review-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "pending-review"
+              },
+              {
+                "name": "review-proposal-source",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "machine-proposed"
+              },
+              {
+                "name": "review-method",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "deterministic-modality-actor-applicability-classifier"
+              },
+              {
+                "name": "review-method-version",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "1.0.0"
+              },
+              {
+                "name": "actor",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "ict-third-party-service-provider"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-entity"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-sub-consolidated"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-consolidated"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "critical-or-important-functions"
+              },
+              {
+                "name": "effective-from",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-12-22"
+              }
+            ],
+            "links": [
+              {
+                "href": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_5-001-n",
+                "rel": "source"
+              }
+            ],
+            "parts": [
+              {
+                "id": "dora-2024-2956-art-005-par-001-pt-n-smt",
+                "name": "statement",
+                "prose": "information on the assessment of the ICT services provided by ICT third-party service providers supporting a critical or important function or material parts thereof as specified in template B_07.01 of Annex I;"
+              }
+            ]
+          },
+          {
+            "id": "dora-2024-2956-art-005-par-001-pt-o",
+            "class": "legal-obligation",
+            "title": "Article 5 — Content of the register of information — point o",
+            "props": [
+              {
+                "name": "label",
+                "value": "Art. 5(1)(o)"
+              },
+              {
+                "name": "legal-effect",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "obligation"
+              },
+              {
+                "name": "instrument-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "eu-2024-2956"
+              },
+              {
+                "name": "article",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "005"
+              },
+              {
+                "name": "paragraph",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "001"
+              },
+              {
+                "name": "point",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "o"
+              },
+              {
+                "name": "source-unit-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-2956-art-005-par-001-pt-o"
+              },
+              {
+                "name": "source-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "in-force"
+              },
+              {
+                "name": "review-decision",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "include"
+              },
+              {
+                "name": "review-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "pending-review"
+              },
+              {
+                "name": "review-proposal-source",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "machine-proposed"
+              },
+              {
+                "name": "review-method",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "deterministic-modality-actor-applicability-classifier"
+              },
+              {
+                "name": "review-method-version",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "1.0.0"
+              },
+              {
+                "name": "actor",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "financial-entity"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-entity"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-sub-consolidated"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-consolidated"
+              },
+              {
+                "name": "effective-from",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-12-22"
+              }
+            ],
+            "links": [
+              {
+                "href": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_5-001-o",
+                "rel": "source"
+              }
+            ],
+            "parts": [
+              {
+                "id": "dora-2024-2956-art-005-par-001-pt-o-smt",
+                "name": "statement",
+                "prose": "information on the terminology used by financial entities and the terms included in the closed lists and classification systems used when filling in the templates as specified in template B_99.01 of Annex I."
+              }
+            ]
+          },
+          {
+            "id": "dora-2024-2956-art-005-par-002",
+            "class": "legal-permission",
+            "title": "Article 5 — Content of the register of information — paragraph 2",
+            "props": [
+              {
+                "name": "label",
+                "value": "Art. 5(2)"
+              },
+              {
+                "name": "legal-effect",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "permission"
+              },
+              {
+                "name": "instrument-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "eu-2024-2956"
+              },
+              {
+                "name": "article",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "005"
+              },
+              {
+                "name": "paragraph",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "002"
+              },
+              {
+                "name": "source-unit-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-2956-art-005-par-002"
+              },
+              {
+                "name": "source-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "in-force"
+              },
+              {
+                "name": "review-decision",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "include"
+              },
+              {
+                "name": "review-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "pending-review"
+              },
+              {
+                "name": "review-proposal-source",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "machine-proposed"
+              },
+              {
+                "name": "review-method",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "deterministic-modality-actor-applicability-classifier"
+              },
+              {
+                "name": "review-method-version",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "1.0.0"
+              },
+              {
+                "name": "actor",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "financial-entity"
+              },
+              {
+                "name": "effective-from",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-12-22"
+              }
+            ],
+            "links": [
+              {
+                "href": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_5-002",
+                "rel": "source"
+              }
+            ],
+            "parts": [
+              {
+                "id": "dora-2024-2956-art-005-par-002-smt",
+                "name": "statement",
+                "prose": "2. Where relevant for their risk management or contract management purposes, financial entities may include into the register of information additional information in the format that is most appropriate for the purposes of such additional information."
+              }
+            ]
+          },
+          {
+            "id": "dora-2024-2956-art-006-par-001",
+            "class": "legal-obligation",
+            "title": "Article 6 — Scope of the register of information at sub-consolidated and consolidated level — paragraph 1",
+            "props": [
+              {
+                "name": "label",
+                "value": "Art. 6(1)"
+              },
+              {
+                "name": "legal-effect",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "obligation"
+              },
+              {
+                "name": "instrument-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "eu-2024-2956"
+              },
+              {
+                "name": "article",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "006"
+              },
+              {
+                "name": "paragraph",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "001"
+              },
+              {
+                "name": "source-unit-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-2956-art-006-par-001"
+              },
+              {
+                "name": "source-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "in-force"
+              },
+              {
+                "name": "review-decision",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "include"
+              },
+              {
+                "name": "review-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "pending-review"
+              },
+              {
+                "name": "review-proposal-source",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "machine-proposed"
+              },
+              {
+                "name": "review-method",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "deterministic-modality-actor-applicability-classifier"
+              },
+              {
+                "name": "review-method-version",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "1.0.0"
+              },
+              {
+                "name": "actor",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "financial-entity"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-entity"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-sub-consolidated"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-consolidated"
+              },
+              {
+                "name": "effective-from",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-12-22"
+              }
+            ],
+            "links": [
+              {
+                "href": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_6-001",
+                "rel": "source"
+              }
+            ],
+            "parts": [
+              {
+                "id": "dora-2024-2956-art-006-par-001-smt",
+                "name": "statement",
+                "prose": "1. In the case of groups, the parent undertakings shall take into account the relevant sectorial Union legislation when determining which entities to be included in the register of information."
+              }
+            ]
+          },
+          {
+            "id": "dora-2024-2956-art-006-par-002",
+            "class": "legal-obligation",
+            "title": "Article 6 — Scope of the register of information at sub-consolidated and consolidated level — paragraph 2",
+            "props": [
+              {
+                "name": "label",
+                "value": "Art. 6(2)"
+              },
+              {
+                "name": "legal-effect",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "obligation"
+              },
+              {
+                "name": "instrument-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "eu-2024-2956"
+              },
+              {
+                "name": "article",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "006"
+              },
+              {
+                "name": "paragraph",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "002"
+              },
+              {
+                "name": "source-unit-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-2956-art-006-par-002"
+              },
+              {
+                "name": "source-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "in-force"
+              },
+              {
+                "name": "review-decision",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "include"
+              },
+              {
+                "name": "review-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "pending-review"
+              },
+              {
+                "name": "review-proposal-source",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "machine-proposed"
+              },
+              {
+                "name": "review-method",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "deterministic-modality-actor-applicability-classifier"
+              },
+              {
+                "name": "review-method-version",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "1.0.0"
+              },
+              {
+                "name": "actor",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "financial-entity"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-entity"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-sub-consolidated"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-consolidated"
+              },
+              {
+                "name": "effective-from",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-12-22"
+              }
+            ],
+            "links": [
+              {
+                "href": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_6-002",
+                "rel": "source"
+              }
+            ],
+            "parts": [
+              {
+                "id": "dora-2024-2956-art-006-par-002-smt",
+                "name": "statement",
+                "prose": "2. A register of information maintained and updated at sub-consolidated and consolidated levels shall include all financial entities and ICT intra-group service providers, which are part of the sub-group and group."
+              }
+            ]
+          },
+          {
+            "id": "dora-2024-2956-art-007-par-001",
+            "class": "legal-obligation",
+            "title": "Article 7 — Entry into force — paragraph 1",
+            "props": [
+              {
+                "name": "label",
+                "value": "Art. 7(1)"
+              },
+              {
+                "name": "legal-effect",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "obligation"
+              },
+              {
+                "name": "instrument-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "eu-2024-2956"
+              },
+              {
+                "name": "article",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "007"
+              },
+              {
+                "name": "paragraph",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "001"
+              },
+              {
+                "name": "source-unit-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-2956-art-007-par-001"
+              },
+              {
+                "name": "source-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "in-force"
+              },
+              {
+                "name": "review-decision",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "include"
+              },
+              {
+                "name": "review-status",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "pending-review"
+              },
+              {
+                "name": "review-proposal-source",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "machine-proposed"
+              },
+              {
+                "name": "review-method",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "deterministic-modality-actor-applicability-classifier"
+              },
+              {
+                "name": "review-method-version",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "1.0.0"
+              },
+              {
+                "name": "actor",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "financial-entity"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-entity"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-sub-consolidated"
+              },
+              {
+                "name": "applicability-rule-id",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "group-level-consolidated"
+              },
+              {
+                "name": "effective-from",
+                "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+                "value": "2024-12-22"
+              }
+            ],
+            "links": [
+              {
+                "href": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng#art_7-001",
+                "rel": "source"
+              }
+            ],
+            "parts": [
+              {
+                "id": "dora-2024-2956-art-007-par-001-smt",
+                "name": "statement",
+                "prose": "This Regulation shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

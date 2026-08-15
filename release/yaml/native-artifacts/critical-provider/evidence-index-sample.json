@@ -1,0 +1,13 @@
+{
+  "artifact_id": "DORA-NATIVE-CTPP-EVIDENCE-001",
+  "sample": true,
+  "contains_real_data": false,
+  "provider_id": "FICT-CTPP-001",
+  "entries": [
+    {
+      "evidence_id": "EVIDENCE-EXAMPLE-CTPP",
+      "description": "Fictional remediation-plan evidence reference; evidence content is intentionally not included.",
+      "locator": "urn:example:evidence:critical-provider:remediation-timeline"
+    }
+  ]
+}

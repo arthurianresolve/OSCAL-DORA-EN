@@ -1,0 +1,123 @@
+{
+  "$schema": "./secondary-crosswalk-observations.schema.json",
+  "schemaVersion": "1.0.0",
+  "observedAt": "2026-08-15",
+  "policy": {
+    "authority": "non-authoritative-secondary-observation",
+    "use": "Use only to prioritize independent review of an atomic DORA source control against lawfully accessed ISO/IEC 27001:2022+Amd 1:2024 content. A URL may be recorded as supporting evidence, but never as the sole basis for an accepted relationship.",
+    "prohibitedTransformations": [
+      "Do not bulk reproduce a source table without permission.",
+      "Do not turn a dash, blank, broad range, percentage, or the word many into an OSCAL relationship.",
+      "Do not expand an article-level row into atomic paragraph decisions.",
+      "Do not treat agreement among secondary sources as semantic equivalence.",
+      "Do not translate a publisher coverage percentage into mapping confidence.",
+      "Do not compose two relationships through a shared framework control into a DORA-to-ISO relationship without direct semantic review."
+    ]
+  },
+  "sources": [
+    {
+      "id": "openkritis-dora-financial-entities",
+      "title": "DORA Security Mapping - DORA für Finanzunternehmen",
+      "publisher": "OpenKRITIS / Paul Weissmann",
+      "url": "https://www.openkritis.de/massnahmen/dora-nis2-kritis-mapping.html",
+      "status": "unreviewed-candidate-source",
+      "authoritative": false,
+      "evidenceBasis": "Public HTML and the linked July 2024 methodology slides, observed directly on 2026-08-15.",
+      "observedContentSha256": "1c6318baac898149aa6f7021275590f1e2bac375f9ee70532ad808cb65fcbfba",
+      "scope": "47 financial-entity rows spanning 23 articles of Regulation (EU) 2022/2554; 38 rows show at least one ISO identifier and 9 show a dash.",
+      "granularity": "Paragraph-level in some rows, but other rows combine paragraphs or entire articles.",
+      "isoVersion": "ISO/IEC 27001:2022 is stated; consideration of ISO/IEC 27001:2022/Amd 1:2024 is not documented.",
+      "rights": "Copyright asserted and no open reuse licence identified; no table content is copied into this repository.",
+      "limitations": [
+        "The publisher labels the March 2025 compilation as a draft and disclaims completeness and correctness.",
+        "No directional relationship semantics, per-row rationale, reviewer, confidence, residual gap, or completeness method is supplied.",
+        "A dash is undefined and cannot be treated as no-relationship.",
+        "The Article 16 row uses the non-enumerable term many.",
+        "The financial table is not a crosswalk for the complete Level 1, Level 2, and Level 3 DORA ecosystem.",
+        "The linked slides contain inconsistent ISO year wording."
+      ]
+    },
+    {
+      "id": "kopexa-dora-iso-27001",
+      "title": "ISO 27001 und DORA: Cross-Mapping",
+      "publisher": "Kopexa",
+      "url": "https://kopexa.com/de/catalog/dora/iso-27001-mapping",
+      "status": "unreviewed-candidate-source",
+      "authoritative": false,
+      "evidenceBasis": "Public HTML observed directly on 2026-08-15.",
+      "observedContentSha256": "845108797fac915953597b73f637a4446b2db307a5c5e4bc78d6ffb76cdb39e7",
+      "scope": "Five thematic pillar rows and eight overlapping article-group rows.",
+      "granularity": "Article ranges and themes, not atomic DORA obligations.",
+      "isoVersion": "ISO/IEC 27001:2022 Annex A is referenced; consideration of Amendment 1:2024 is not documented.",
+      "rights": "All rights reserved; the publisher's imprint restricts reproduction, adaptation, and distribution. No mapping rows are copied.",
+      "limitations": [
+        "No reproducible mapping method, row evidence, source version, author, or review record is supplied.",
+        "Published 30 to 80 percent pillar estimates and the overall estimate do not state a denominator or calculation method.",
+        "Combining Articles 28 to 44 mixes financial-entity duties with oversight duties assigned to other actors."
+      ]
+    },
+    {
+      "id": "regulation-dora-iso-guide",
+      "title": "ISO 27001 to DORA: The Complete Mapping Guide",
+      "publisher": "Regulation DORA / Numatis Consulting",
+      "url": "https://www.regulation-dora.eu/blog/iso-27001-to-dora-mapping-guide",
+      "status": "unreviewed-candidate-source",
+      "authoritative": false,
+      "evidenceBasis": "Public HTML observed directly on 2026-08-15; the page names its author and publication/update dates.",
+      "observedContentSha256": "59f4dab312dcbe214b5d354d20bd7feb932a51d4fc596e1788160b40422c7317",
+      "scope": "Six detailed rows for the first DORA pillar, with prose-only treatment of other pillars.",
+      "granularity": "Article and topic level despite a control-by-control claim.",
+      "isoVersion": "ISO/IEC 27001:2022 is referenced; consideration of Amendment 1:2024 is not documented.",
+      "rights": "Terms prohibit reproduction, derivative works, scraping, and systematic collection without permission. No mapping rows are copied.",
+      "limitations": [
+        "No source-unit coverage, relationship rules, residual gaps, evidence record, or reproducible method is supplied.",
+        "The published 50 to 60 percent estimate has no stated denominator or calculation method.",
+        "The operator is a private consultancy, not an EU institution or supervisory authority."
+      ]
+    },
+    {
+      "id": "atoro-iso-27001-dora-guide",
+      "title": "ISO 27001 to DORA Mapping and Enhancement Guide",
+      "publisher": "Atoro / Tom McNamara",
+      "url": "https://www.linkedin.com/posts/tom-mcnamara-_iso27001doramapping-activity-7242912419981725696-oHcR",
+      "status": "unreviewed-candidate-source",
+      "authoritative": false,
+      "evidenceBasis": "The public LinkedIn viewer confirms the title and eight-page document; substantive content was evaluated from the user-supplied Markdown transcription on 2026-08-15.",
+      "scope": "30 rows limited to Regulation (EU) 2022/2554 Articles 5 through 14.",
+      "granularity": "Selected paragraph and point rows, with many DORA obligations in those articles omitted and all other DORA pillars and delegated instruments out of scope.",
+      "isoVersion": "No edition is stated. Most Annex A identifiers resemble the 2022 edition, but 8.1.2 is not an ISO/IEC 27001:2022 clause identifier and remains unresolved.",
+      "rights": "No open reuse licence was identified; the document is not redistributed and no mapping rows are copied.",
+      "limitations": [
+        "No mapping method, relationship semantics, rationale, reviewer, confidence, evidence locator, residual gap, or completeness test is supplied.",
+        "The guide's full-compliance conclusion is unsupported by its Articles 5 to 14 scope.",
+        "Article 11(1) is overstated as requiring a separate ICT continuity policy even though DORA permits a dedicated policy but does not require separation.",
+        "The Article 11(7) non-microenterprise applicability condition is omitted.",
+        "The Article 12(4) distinction between non-microenterprises and microenterprises is flattened.",
+        "Article 13(1) discusses threat intelligence but omits the evident A.5.7 candidate and instead cites incident-planning material.",
+        "At least one ISO identifier is invalid or ambiguous for the apparent edition."
+      ]
+    },
+    {
+      "id": "scf-strm-dora-iso-pivot",
+      "title": "SCF Connect Labs resources and DORA/ISO STRM mappings",
+      "publisher": "Secure Controls Framework Council",
+      "url": "https://tools.scfconnectlabs.com/",
+      "status": "unreviewed-candidate-source",
+      "authoritative": false,
+      "evidenceBasis": "Public SCF Connect Labs downloads, SCF methodology and terms, and the separate SCF 2026.2 DORA and ISO/IEC 27001:2022 STRM PDFs were observed directly on 2026-08-15.",
+      "scope": "The SCF 2026.2 DORA STRM has 513 DORA-to-SCF rows over 311 distinct DORA FDE identifiers and 103 SCF controls; the ISO/IEC 27001:2022 STRM has 329 ISO-to-SCF rows over 161 clause FDE identifiers and 51 SCF controls.",
+      "granularity": "DORA paragraph or nested-point FDEs and ISO clauses are separately mapped to SCF controls; there is no direct DORA-to-ISO mapping, and some DORA FDEs remain compound requirements.",
+      "isoVersion": "The public ISO STRM declares ISO/IEC 27001:2022 and covers clauses 1.0 through 10.2(g), not Annex A. It does not demonstrate complete treatment of ISO/IEC 27001:2022/Amd 1:2024.",
+      "rights": "SCF applies CC BY-ND 4.0 plus an EULA restricting adapted and AI-derived redistribution; no SCF rows, control text, or composed mapping is copied into this repository.",
+      "limitations": [
+        "The Labs full JSON and OSCAL Catalog contain ISO links but no DORA framework entries; the DORA mapping is published separately as a STRM PDF.",
+        "The Labs files advertise SCF 2026.1 while one OSCAL Catalog still identifies SCF 2025.3 and OSCAL 1.0.4; the current STRM PDFs identify SCF 2026.2.",
+        "The Labs OSCAL Catalog uses generic mapped-to links without set relationship, rationale, strength, reviewer, provenance, or residual-gap fields.",
+        "The DORA STRM covers selected Articles 4 through 31 and Article 45, not the complete Level 1 regulation or any Level 2 or Level 3 instrument.",
+        "The ISO STRM contains no Annex A identifiers; the Labs dataset places control identifiers under a separate ISO 27002 2022 label.",
+        "Two source requirements mapped to the same SCF control do not thereby have a determinate relationship to each other.",
+        "The PDFs do not provide named reviewers, per-row review dates, OSCAL confidence, or direction-specific residual gaps."
+      ]
+    }
+  ]
+}

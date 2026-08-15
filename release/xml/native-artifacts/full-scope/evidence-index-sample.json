@@ -1,0 +1,13 @@
+{
+  "artifact_id": "DORA-NATIVE-FULL-EVIDENCE-001",
+  "sample": true,
+  "contains_real_data": false,
+  "entity_id": "FICT-FE-001",
+  "entries": [
+    {
+      "evidence_id": "EVIDENCE-EXAMPLE-001",
+      "description": "Fictional governance review record; evidence content is intentionally not included.",
+      "locator": "urn:example:evidence:full-scope:governance-review"
+    }
+  ]
+}

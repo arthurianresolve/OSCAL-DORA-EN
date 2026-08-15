@@ -1,0 +1,202 @@
+{
+  "system-security-plan": {
+    "uuid": "280b0422-4fa5-4b38-acba-f67f00898714",
+    "metadata": {
+      "title": "Article 16 simplified-framework financial entity - System Security Plan (sanitized example)",
+      "published": "2026-08-15T00:00:00Z",
+      "last-modified": "2026-08-15T00:00:00Z",
+      "version": "1.0.0-example",
+      "oscal-version": "1.2.3",
+      "props": [
+        {
+          "name": "sample-data",
+          "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+          "value": "true"
+        },
+        {
+          "name": "scenario",
+          "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+          "value": "article-16"
+        },
+        {
+          "name": "actor",
+          "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+          "value": "financial-entity"
+        },
+        {
+          "name": "entity-type",
+          "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+          "value": "article-16-eligible-financial-entity"
+        }
+      ],
+      "roles": [
+        {
+          "id": "system-owner",
+          "title": "Fictional system owner"
+        }
+      ],
+      "parties": [
+        {
+          "uuid": "d1f2ce15-4ccf-4f80-bd37-b4fd23ff3007",
+          "type": "organization",
+          "name": "Fictional Financial Entity B"
+        }
+      ],
+      "responsible-parties": [
+        {
+          "role-id": "system-owner",
+          "party-uuids": [
+            "d1f2ce15-4ccf-4f80-bd37-b4fd23ff3007"
+          ]
+        }
+      ],
+      "remarks": "This artifact is fictional and sanitized. It contains no production configuration, personal data, secrets, supervisory decision, or evidence of compliance."
+    },
+    "import-profile": {
+      "href": "../../../profiles/generated/dora-article-16_profile.json"
+    },
+    "system-characteristics": {
+      "system-ids": [
+        {
+          "identifier-type": "http://ietf.org/rfc/rfc4122",
+          "id": "d774795c-3439-4672-8b90-7b1dd61b3333"
+        }
+      ],
+      "system-name": "Fictional Member Services Platform",
+      "description": "A sanitized reference boundary used only to demonstrate the OSCAL system lifecycle for DORA.",
+      "date-authorized": "2026-01-01",
+      "security-sensitivity-level": "moderate",
+      "system-information": {
+        "information-types": [
+          {
+            "uuid": "8ba46487-18e3-4334-906a-022cc60a30df",
+            "title": "Fictional operational resilience records",
+            "description": "Synthetic records that contain no customer, employee, provider, or supervisory data.",
+            "confidentiality-impact": {
+              "base": "fips-199-low"
+            },
+            "integrity-impact": {
+              "base": "fips-199-moderate"
+            },
+            "availability-impact": {
+              "base": "fips-199-moderate"
+            }
+          }
+        ]
+      },
+      "security-impact-level": {
+        "security-objective-confidentiality": "low",
+        "security-objective-integrity": "moderate",
+        "security-objective-availability": "moderate"
+      },
+      "status": {
+        "state": "operational"
+      },
+      "authorization-boundary": {
+        "description": "The example boundary contains only the fictional service represented by the linked component definition."
+      }
+    },
+    "system-implementation": {
+      "components": [
+        {
+          "uuid": "55993abe-da12-4b87-8981-de826dc7336d",
+          "type": "service",
+          "title": "Fictional Simplified ICT Risk Service",
+          "description": "Instantiation of the sanitized reference component.",
+          "props": [
+            {
+              "name": "source-component-definition",
+              "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+              "value": "article-16_component-definition.xml"
+            }
+          ],
+          "status": {
+            "state": "operational"
+          },
+          "responsible-roles": [
+            {
+              "role-id": "system-owner",
+              "party-uuids": [
+                "d1f2ce15-4ccf-4f80-bd37-b4fd23ff3007"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "control-implementation": {
+      "description": "Sanitized system-level implementation of one representative obligation from the imported DORA profile.",
+      "implemented-requirements": [
+        {
+          "uuid": "4447276f-5c43-4225-a1f0-e75f14aaa95b",
+          "control-id": "dora-2022-2554-art-016-par-001",
+          "props": [
+            {
+              "name": "external-entity-id",
+              "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+              "value": "FICT-FE-016"
+            }
+          ],
+          "by-components": [
+            {
+              "component-uuid": "55993abe-da12-4b87-8981-de826dc7336d",
+              "uuid": "21ee3f3e-af38-40fa-a45d-e22ab286b867",
+              "description": "The fictional entity operates a simplified ICT risk-management process and records backup exercises in a bounded evidence index.",
+              "implementation-status": {
+                "state": "partial"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "back-matter": {
+      "resources": [
+        {
+          "uuid": "a7d4eb0a-5c0d-4a9d-b1ef-76e2e113a2a5",
+          "title": "Article 16 simplified-framework financial entity component definition",
+          "rlinks": [
+            {
+              "href": "../../../components/src/article-16_component-definition.json",
+              "media-type": "application/oscal.component-definition+json",
+              "hashes": [
+                {
+                  "algorithm": "SHA-256",
+                  "value": "855c14043c0912b5633dc9bdde011d576ce2e7420d3d6e54d069a0dc5ffe6925"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "uuid": "b0882b49-6ad1-482c-8a50-df2dccee3803",
+          "title": "Sanitized simplified ICT risk register sample",
+          "props": [
+            {
+              "name": "external-artifact-id",
+              "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+              "value": "DORA-NATIVE-ART16-RISK-001"
+            },
+            {
+              "name": "sample-data",
+              "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+              "value": "true"
+            }
+          ],
+          "rlinks": [
+            {
+              "href": "../../../native-artifacts/article-16/simplified-ict-risk-register-sample.csv",
+              "media-type": "text/csv",
+              "hashes": [
+                {
+                  "algorithm": "SHA-256",
+                  "value": "26a75bc8f15622020b6b6f4ad71a4a9fcfff10e3d2df8009c20460a4a5562511"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

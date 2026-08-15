@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "version": "1.0.0",
+  "namespace": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+  "combination": "all-families",
+  "description": "Rule families and ungrouped rules are conjunctive. Members of an exclusive selector family are alternatives. Unknown input values are unresolved and block profile finalization unless another member of the same any-family matches. The proportionality property is deliberately absent from every expression.",
+  "families": {
+    "framework": {
+      "combination": "any",
+      "members": ["standard-framework", "article-16-framework"]
+    },
+    "enterprise-size": {
+      "combination": "any",
+      "members": ["microenterprise", "non-microenterprise"]
+    },
+    "group-level": {
+      "combination": "any",
+      "members": [
+        "group-level-entity",
+        "group-level-sub-consolidated",
+        "group-level-consolidated"
+      ]
+    }
+  },
+  "rules": {
+    "in-scope-financial-entity": {
+      "expression": {
+        "all": [
+          { "field": "actor", "equals": "financial-entity" },
+          { "field": "article2Exclusion.excluded", "equals": false }
+        ]
+      }
+    },
+    "standard-framework": {
+      "expression": { "field": "article16Eligible", "equals": false }
+    },
+    "article-16-framework": {
+      "expression": { "field": "article16Eligible", "equals": true }
+    },
+    "microenterprise": {
+      "expression": { "field": "microenterprise", "equals": true }
+    },
+    "non-microenterprise": {
+      "expression": { "field": "microenterprise", "equals": false }
+    },
+    "payment-services": {
+      "expression": { "field": "paymentServices", "equals": true }
+    },
+    "tlpt-designated": {
+      "expression": { "field": "tlptDesignated", "equals": true }
+    },
+    "critical-ict-provider": {
+      "expression": { "field": "criticalIctProviderDesignated", "equals": true }
+    },
+    "article-45-participant": {
+      "expression": { "field": "article45Participant", "equals": true }
+    },
+    "critical-or-important-functions": {
+      "expression": { "field": "criticalOrImportantFunctions", "equals": true }
+    },
+    "group-level-entity": {
+      "expression": { "field": "groupLevel", "equals": "entity" }
+    },
+    "group-level-sub-consolidated": {
+      "expression": { "field": "groupLevel", "equals": "sub-consolidated" }
+    },
+    "group-level-consolidated": {
+      "expression": { "field": "groupLevel", "equals": "consolidated" }
+    },
+    "ict-third-party-service-provider": {
+      "expression": { "field": "actor", "equals": "ict-third-party-service-provider" }
+    },
+    "critical-ict-third-party-provider": {
+      "expression": { "field": "actor", "equals": "critical-ict-third-party-provider" }
+    },
+    "competent-authority": {
+      "expression": { "field": "actor", "equals": "competent-authority" }
+    },
+    "lead-overseer": {
+      "expression": { "field": "actor", "equals": "lead-overseer" }
+    },
+    "joint-examination-team": {
+      "expression": { "field": "actor", "equals": "joint-examination-team" }
+    }
+  }
+}

@@ -1,0 +1,113 @@
+plan-of-action-and-milestones:
+  uuid: d5b6d002-e760-447f-94cc-7a5665e1a59c
+  metadata:
+    title: Article 16 simplified-framework financial entity - Plan of Action and Milestones (sanitized example)
+    published: '2026-08-15T00:00:00Z'
+    last-modified: '2026-08-15T00:00:00Z'
+    version: 1.0.0-example
+    oscal-version: 1.2.3
+    props:
+    - name: sample-data
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: 'true'
+    - name: scenario
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: article-16
+    - name: actor
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: financial-entity
+    - name: entity-type
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: article-16-eligible-financial-entity
+    roles:
+    - id: system-owner
+      title: Fictional system owner
+    parties:
+    - uuid: d1f2ce15-4ccf-4f80-bd37-b4fd23ff3007
+      type: organization
+      name: Fictional Financial Entity B
+    responsible-parties:
+    - role-id: system-owner
+      party-uuids:
+      - d1f2ce15-4ccf-4f80-bd37-b4fd23ff3007
+    remarks: This artifact is fictional and sanitized. It contains no production configuration, personal data, secrets, supervisory decision, or evidence of compliance.
+  import-ssp:
+    href: system-security-plan.yaml
+  system-id:
+    identifier-type: http://ietf.org/rfc/rfc4122
+    id: d774795c-3439-4672-8b90-7b1dd61b3333
+  observations:
+  - uuid: 97e5a480-75d0-4c5f-a174-afa9e629af96
+    title: Synthetic implementation observation
+    description: The synthetic restoration record did not contain the expected retention date.
+    methods:
+    - EXAMINE
+    types:
+    - finding
+    subjects:
+    - subject-uuid: 55993abe-da12-4b87-8981-de826dc7336d
+      type: component
+    collected: '2026-08-01T09:30:00Z'
+  risks:
+  - uuid: c3e7ed48-35e2-43e3-9b13-58f83d474ace
+    title: Synthetic evidence-maintenance risk
+    description: Missing retention metadata could weaken the fictional entity's simplified evidence trail.
+    statement: This sample risk is illustrative and is not a risk determination about any entity.
+    status: open
+    deadline: '2026-12-31T23:59:59Z'
+    remediations:
+    - uuid: 59447128-6df3-446d-86c6-ec359b1acf89
+      lifecycle: planned
+      title: Synthetic remediation response
+      description: Record a retention date and repeat the fictional retrieval check.
+      props:
+      - name: type
+        value: mitigate
+      tasks:
+      - uuid: 169f4b4f-4f86-40bc-8c16-9acf6e52c9b0
+        type: milestone
+        title: Complete and verify the fictional remediation
+        description: Record a retention date and repeat the fictional retrieval check.
+        timing:
+          within-date-range:
+            start: '2026-09-01T00:00:00Z'
+            end: '2026-12-31T23:59:59Z'
+    related-observations:
+    - observation-uuid: 97e5a480-75d0-4c5f-a174-afa9e629af96
+  poam-items:
+  - uuid: 836ceb1a-33ca-4f73-ba5e-4f3d654923e8
+    title: Synthetic evidence-maintenance remediation
+    description: Record a retention date and repeat the fictional retrieval check.
+    props:
+    - name: sample-data
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: 'true'
+    related-observations:
+    - observation-uuid: 97e5a480-75d0-4c5f-a174-afa9e629af96
+    related-risks:
+    - risk-uuid: c3e7ed48-35e2-43e3-9b13-58f83d474ace
+  back-matter:
+    resources:
+    - uuid: 414e5558-4efb-435b-9a14-96894ead1633
+      title: Article 16 simplified-framework financial entity assessment results
+      rlinks:
+      - href: assessment-results.yaml
+        media-type: application/oscal.assessment-results+yaml
+        hashes:
+        - algorithm: SHA-256
+          value: 007c270c21b56e6200df04295e8951d76ff04670b5885a19e277bc7020d9a438
+    - uuid: 4c0167a2-03ed-49d7-a533-ffeb3a78b2f2
+      title: Sanitized remediation tracker sample
+      props:
+      - name: external-artifact-id
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: DORA-NATIVE-ART16-REMEDIATION-001
+      - name: sample-data
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 'true'
+      rlinks:
+      - href: ../../../native-artifacts/article-16/remediation-tracker-sample.csv
+        media-type: text/csv
+        hashes:
+        - algorithm: SHA-256
+          value: 9d99d6a5f700286b5c770a5e93c0bdf387b00da0a9845c63e98dfbe5c4bf4ad0

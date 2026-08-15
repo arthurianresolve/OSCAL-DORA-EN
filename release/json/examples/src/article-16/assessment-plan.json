@@ -1,0 +1,182 @@
+{
+  "assessment-plan": {
+    "uuid": "df3ae950-6848-4e9f-a73a-16abd6aed584",
+    "metadata": {
+      "title": "Article 16 simplified-framework financial entity - Assessment Plan (sanitized example)",
+      "published": "2026-08-15T00:00:00Z",
+      "last-modified": "2026-08-15T00:00:00Z",
+      "version": "1.0.0-example",
+      "oscal-version": "1.2.3",
+      "props": [
+        {
+          "name": "sample-data",
+          "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+          "value": "true"
+        },
+        {
+          "name": "scenario",
+          "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+          "value": "article-16"
+        },
+        {
+          "name": "actor",
+          "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+          "value": "financial-entity"
+        },
+        {
+          "name": "entity-type",
+          "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+          "value": "article-16-eligible-financial-entity"
+        }
+      ],
+      "roles": [
+        {
+          "id": "assessor",
+          "title": "Fictional assessor"
+        }
+      ],
+      "parties": [
+        {
+          "uuid": "bbf016a3-1f69-4c61-8600-e9bb3232599e",
+          "type": "organization",
+          "name": "Fictional Financial Entity B"
+        }
+      ],
+      "responsible-parties": [
+        {
+          "role-id": "assessor",
+          "party-uuids": [
+            "bbf016a3-1f69-4c61-8600-e9bb3232599e"
+          ]
+        }
+      ],
+      "remarks": "This artifact is fictional and sanitized. It contains no production configuration, personal data, secrets, supervisory decision, or evidence of compliance."
+    },
+    "import-ssp": {
+      "href": "system-security-plan.json"
+    },
+    "local-definitions": {
+      "activities": [
+        {
+          "uuid": "ee1661e9-c079-4951-8456-bc3b8509cd41",
+          "title": "Review representative DORA implementation",
+          "description": "Examine the simplified risk register and test restoration-record retrieval.",
+          "props": [
+            {
+              "name": "method",
+              "value": "EXAMINE"
+            }
+          ],
+          "related-controls": {
+            "control-selections": [
+              {
+                "include-controls": [
+                  {
+                    "control-id": "dora-2022-2554-art-016-par-001"
+                  }
+                ]
+              }
+            ]
+          },
+          "responsible-roles": [
+            {
+              "role-id": "assessor",
+              "party-uuids": [
+                "bbf016a3-1f69-4c61-8600-e9bb3232599e"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "reviewed-controls": {
+      "control-selections": [
+        {
+          "include-controls": [
+            {
+              "control-id": "dora-2022-2554-art-016-par-001"
+            }
+          ]
+        }
+      ],
+      "control-objective-selections": [
+        {
+          "include-all": {}
+        }
+      ]
+    },
+    "assessment-subjects": [
+      {
+        "type": "component",
+        "description": "The fictional service component is the only assessment subject.",
+        "include-subjects": [
+          {
+            "subject-uuid": "55993abe-da12-4b87-8981-de826dc7336d",
+            "type": "component"
+          }
+        ]
+      }
+    ],
+    "tasks": [
+      {
+        "uuid": "f3adcf06-32b7-4202-9975-ee809176edf5",
+        "type": "action",
+        "title": "Execute the sanitized assessment activity",
+        "description": "Perform the examination without accessing production systems or real evidence.",
+        "associated-activities": [
+          {
+            "activity-uuid": "ee1661e9-c079-4951-8456-bc3b8509cd41",
+            "subjects": [
+              {
+                "type": "component",
+                "include-subjects": [
+                  {
+                    "subject-uuid": "55993abe-da12-4b87-8981-de826dc7336d",
+                    "type": "component"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "responsible-roles": [
+          {
+            "role-id": "assessor"
+          }
+        ]
+      }
+    ],
+    "back-matter": {
+      "resources": [
+        {
+          "uuid": "f6b04079-b8f3-48e8-b9c6-411915ea22f3",
+          "title": "Sanitized evidence index sample",
+          "props": [
+            {
+              "name": "external-artifact-id",
+              "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+              "value": "DORA-NATIVE-ART16-EVIDENCE-001"
+            },
+            {
+              "name": "sample-data",
+              "ns": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+              "value": "true"
+            }
+          ],
+          "rlinks": [
+            {
+              "href": "../../../native-artifacts/article-16/evidence-index-sample.json",
+              "media-type": "application/json",
+              "hashes": [
+                {
+                  "algorithm": "SHA-256",
+                  "value": "57f9e84648d5a1993dc2c0bcc525fa096cf15f9b503fdde66eb86e02e889744b"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

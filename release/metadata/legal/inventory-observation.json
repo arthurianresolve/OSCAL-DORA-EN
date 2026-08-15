@@ -1,0 +1,31 @@
+{
+  "$schema": "./inventory-observation.schema.json",
+  "schema-version": "1.0.0",
+  "as-of": "2026-08-15",
+  "source-uri": "https://www.eiopa.europa.eu/digital-operational-resilience-act-dora_en",
+  "normalization-method": "eiopa-dora-legal-provisions-link-set-v1",
+  "normalized-link-set-sha256": "3e5b1dab9d6d2618ad9254f82b3c58bc27e659f8bf050d92790da1df12acbd2d",
+  "links": [
+    "https://eur-lex.europa.eu/eli/dir/2022/2556/oj/eng",
+    "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+    "https://eur-lex.europa.eu/eli/reg_impl/2025/302/oj/eng",
+    "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32024R1772",
+    "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32024R1773",
+    "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32024R1774",
+    "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R0301",
+    "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R0420",
+    "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R0532",
+    "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R1190",
+    "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202402956",
+    "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202500295",
+    "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=PI_COM%3AC%282024%29896",
+    "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=PI_COM%3AC%282024%29902",
+    "https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act/preparation-dora-application",
+    "https://www.eiopa.europa.eu/about/governance-structure/joint-committee/joint-qas_en",
+    "https://www.eiopa.europa.eu/document/download/f92c9ae0-889f-45ed-89bc-7123012e0417_en?filename=JC%202024-34_Guidelines%20on%20costs%20and%20losses_DORA.pdf",
+    "https://www.eiopa.europa.eu/form/q-a-on-regulation_en",
+    "https://www.eiopa.europa.eu/publications/eiopa-opinion-scope-dora-light-review-solvency-ii-framework_en",
+    "https://www.eiopa.europa.eu/publications/esas-decision-reporting-competent-authorities-esas-information-necessary-designation-critical-ict_en",
+    "https://www.eiopa.europa.eu/publications/joint-guidelines-oversight-cooperation-and-information-exchange-between-esas-and-competent_en"
+  ]
+}

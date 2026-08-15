@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://arthurianresolve.github.io/OSCAL-DORA-EN/schema/level3-source-units.schema.json",
+  "title": "Curated DORA Level 3 source-unit seed",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema-version", "as-of", "review-record", "instruments"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "schema-version": { "const": "1.0.0" },
+    "as-of": { "type": "string", "format": "date" },
+    "review-record": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status", "scope", "method", "method-version", "evidence-reference", "note"],
+      "properties": {
+        "status": { "const": "accepted" },
+        "scope": { "type": "string", "minLength": 1 },
+        "method": { "type": "string", "minLength": 1 },
+        "method-version": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$" },
+        "evidence-reference": { "type": "string", "minLength": 1 },
+        "note": { "type": "string", "minLength": 1 }
+      }
+    },
+    "instruments": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": { "$ref": "#/$defs/instrument" }
+    }
+  },
+  "$defs": {
+    "instrument": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["articles"],
+      "properties": {
+        "articles": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/article" } }
+      }
+    },
+    "article": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["number", "title", "units"],
+      "properties": {
+        "number": { "type": "string", "pattern": "^[0-9]+$" },
+        "title": { "type": "string", "minLength": 1 },
+        "units": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/unit" } }
+      }
+    },
+    "unit": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "paragraph", "point", "text", "disposition", "actors", "applicability-rule-ids"
+      ],
+      "properties": {
+        "paragraph": { "type": "string", "pattern": "^[0-9]+$" },
+        "point": { "type": ["string", "null"] },
+        "text": { "type": "string", "minLength": 1 },
+        "disposition": {
+          "enum": [
+            "obligation", "permission", "condition", "exemption", "definition", "recital",
+            "authority-duty", "amendment", "informative-material"
+          ]
+        },
+        "actors": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
+        "applicability-rule-ids": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "standard-framework", "article-16-framework", "microenterprise", "non-microenterprise",
+              "payment-services", "tlpt-designated", "critical-ict-provider", "article-45-participant",
+              "critical-or-important-functions", "group-level-entity", "group-level-sub-consolidated",
+              "group-level-consolidated"
+            ]
+          },
+          "uniqueItems": true
+        }
+      }
+    }
+  }
+}

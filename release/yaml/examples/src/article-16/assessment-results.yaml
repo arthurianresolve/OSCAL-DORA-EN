@@ -1,0 +1,98 @@
+assessment-results:
+  uuid: 8c944892-fc86-46f9-88e6-c8331b8607bf
+  metadata:
+    title: Article 16 simplified-framework financial entity - Assessment Results (sanitized example)
+    published: '2026-08-15T00:00:00Z'
+    last-modified: '2026-08-15T00:00:00Z'
+    version: 1.0.0-example
+    oscal-version: 1.2.3
+    props:
+    - name: sample-data
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: 'true'
+    - name: scenario
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: article-16
+    - name: actor
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: financial-entity
+    - name: entity-type
+      ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+      value: article-16-eligible-financial-entity
+    roles:
+    - id: assessor
+      title: Fictional assessor
+    parties:
+    - uuid: bbf016a3-1f69-4c61-8600-e9bb3232599e
+      type: organization
+      name: Fictional Financial Entity B
+    responsible-parties:
+    - role-id: assessor
+      party-uuids:
+      - bbf016a3-1f69-4c61-8600-e9bb3232599e
+    remarks: This artifact is fictional and sanitized. It contains no production configuration, personal data, secrets, supervisory decision, or evidence of compliance.
+  import-ap:
+    href: assessment-plan.yaml
+  results:
+  - uuid: 964a1dac-1889-4538-a9a9-584530153107
+    title: Sanitized representative assessment result
+    description: Synthetic result demonstrating observation, risk, and finding traceability.
+    start: '2026-08-01T09:00:00Z'
+    end: '2026-08-01T10:00:00Z'
+    reviewed-controls:
+      control-selections:
+      - include-controls:
+        - control-id: dora-2022-2554-art-016-par-001
+    observations:
+    - uuid: 97e5a480-75d0-4c5f-a174-afa9e629af96
+      title: Synthetic implementation observation
+      description: The synthetic restoration record did not contain the expected retention date.
+      methods:
+      - EXAMINE
+      types:
+      - finding
+      subjects:
+      - subject-uuid: 55993abe-da12-4b87-8981-de826dc7336d
+        type: component
+      collected: '2026-08-01T09:30:00Z'
+    risks:
+    - uuid: c3e7ed48-35e2-43e3-9b13-58f83d474ace
+      title: Synthetic evidence-maintenance risk
+      description: Missing retention metadata could weaken the fictional entity's simplified evidence trail.
+      statement: This sample risk is illustrative and is not a risk determination about any entity.
+      status: open
+      deadline: '2026-12-31T23:59:59Z'
+      related-observations:
+      - observation-uuid: 97e5a480-75d0-4c5f-a174-afa9e629af96
+    findings:
+    - uuid: 1dd3d041-58f1-4926-a887-75c886b4f553
+      title: Synthetic representative finding
+      description: The synthetic restoration record did not contain the expected retention date.
+      target:
+        type: objective-id
+        target-id: dora-2022-2554-art-016-par-001_obj
+        description: The fictional assessment objective was not fully satisfied.
+        status:
+          state: not-satisfied
+      implementation-statement-uuid: 21ee3f3e-af38-40fa-a45d-e22ab286b867
+      related-observations:
+      - observation-uuid: 97e5a480-75d0-4c5f-a174-afa9e629af96
+      related-risks:
+      - risk-uuid: c3e7ed48-35e2-43e3-9b13-58f83d474ace
+  back-matter:
+    resources:
+    - uuid: c8133a7c-ebb3-4cd7-83ba-bce0b66faddd
+      title: Sanitized incident log sample
+      props:
+      - name: external-artifact-id
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: DORA-NATIVE-ART16-INCIDENT-001
+      - name: sample-data
+        ns: https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora
+        value: 'true'
+      rlinks:
+      - href: ../../../native-artifacts/article-16/incident-log-sample.json
+        media-type: application/json
+        hashes:
+        - algorithm: SHA-256
+          value: 11b1c5a70e804a5639c7451ee99fb750a32e18150e7858c722f42d59ec4d5033

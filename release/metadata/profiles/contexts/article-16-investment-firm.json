@@ -1,0 +1,23 @@
+{
+  "$schema": "../../rules/applicability-context.schema.json",
+  "schemaVersion": "1.0.0",
+  "profile": {
+    "id": "dora-article-16",
+    "title": "DORA EU profile - Article 16 investment firm",
+    "version": "1.0.0",
+    "lastModified": "2026-08-15T00:00:00Z"
+  },
+  "actor": "financial-entity",
+  "financialEntityType": "investment-firm",
+  "article2Exclusion": { "excluded": false, "basis": null },
+  "memberState": null,
+  "competentAuthority": null,
+  "microenterprise": false,
+  "article16Eligible": true,
+  "groupLevel": "entity",
+  "paymentServices": false,
+  "tlptDesignated": false,
+  "criticalIctProviderDesignated": false,
+  "article45Participant": false,
+  "criticalOrImportantFunctions": true
+}

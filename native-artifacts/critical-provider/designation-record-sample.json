@@ -1,0 +1,9 @@
+{
+  "artifact_id": "DORA-NATIVE-CTPP-DESIGNATION-001",
+  "sample": true,
+  "contains_real_data": false,
+  "provider_id": "FICT-CTPP-001",
+  "designation": "fictional-critical-provider-scenario",
+  "lead_overseer": "Fictional Lead Overseer",
+  "effective_from": "2026-01-01"
+}

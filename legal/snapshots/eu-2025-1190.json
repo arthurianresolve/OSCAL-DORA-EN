@@ -1,0 +1,2135 @@
+{
+  "$schema": "../source-snapshot.schema.json",
+  "schema-version": "1.0.0",
+  "instrument-id": "eu-2025-1190",
+  "as-of": "2026-08-15",
+  "source-uri": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng",
+  "source-representation-sha256": "02522d64e37e7154a7bc9c97675d54cce4f1a775b4d2ce0235a54c5e65ed838a",
+  "normalized-content-sha256": "ccfc73c917e3733692e67abea9a32d5416487fd5f63b92d3706be07275b54f5a",
+  "extraction-basis": "official-eur-lex-html",
+  "articles": [
+    {
+      "number": "1",
+      "title": "Definitions",
+      "chapter": null,
+      "chapter-title": null,
+      "section": null,
+      "section-title": null,
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_1",
+      "units": [
+        {
+          "paragraph": "001",
+          "point": null,
+          "text": "For the purposes of this Regulation, the following definitions shall apply:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_1-001"
+        },
+        {
+          "paragraph": "001",
+          "point": "1",
+          "text": "‘control team’ means the team composed of staff of the tested financial entity and, where relevant in consideration of the scope of the TLPT, staff of its third-party service providers and any other party, who manages the test;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_1-001-1"
+        },
+        {
+          "paragraph": "001",
+          "point": "2",
+          "text": "‘control team lead’ means the staff member of the financial entity responsible for the conduct of all TLPT-related activities for the financial entity in the context of a given test;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_1-001-2"
+        },
+        {
+          "paragraph": "001",
+          "point": "3",
+          "text": "‘blue team’ means the staff of the financial entity and, where relevant, staff of the financial entity’s third-party service providers and any other party deemed relevant in consideration of the scope of the TLPT, of the financial entity’s third-party service providers, that are defending a financial entity's use of network and information systems by maintaining its security posture against simulated or real attacks and that is not aware of the TLPT;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_1-001-3"
+        },
+        {
+          "paragraph": "001",
+          "point": "4",
+          "text": "‘blue team tasks’ means tasks that are typically carried out by the blue team such as security operation centre (SOC), ICT infrastructure services, helpdesk services, incident management services at operational level;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_1-001-4"
+        },
+        {
+          "paragraph": "001",
+          "point": "5",
+          "text": "‘red team’ means the testers, internal or external, contracted for, or assigned to, a TLPT;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_1-001-5"
+        },
+        {
+          "paragraph": "001",
+          "point": "6",
+          "text": "‘purple teaming’ means a collaborative testing activity that involves both the testers and the blue team;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_1-001-6"
+        },
+        {
+          "paragraph": "001",
+          "point": "7",
+          "text": "‘TLPT authority’ means any of the following:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_1-001-7"
+        },
+        {
+          "paragraph": "001",
+          "point": "7-a",
+          "text": "the single public authority in the financial sector designated in accordance with Article 26(9) of Regulation (EU) 2022/2554;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_1-001-7-a"
+        },
+        {
+          "paragraph": "001",
+          "point": "7-b",
+          "text": "the authority in the financial sector to which the exercise of some or all of the tasks in relation to TLPT is delegated in accordance with Article 26(10) of Regulation (EU) 2022/2554;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_1-001-7-b"
+        },
+        {
+          "paragraph": "001",
+          "point": "7-c",
+          "text": "any of the competent authorities referred to in Article 46 of Regulation (EU) 2022/2554;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_1-001-7-c"
+        },
+        {
+          "paragraph": "001",
+          "point": "a",
+          "text": "the single public authority in the financial sector designated in accordance with Article 26(9) of Regulation (EU) 2022/2554;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_1-001-a"
+        },
+        {
+          "paragraph": "001",
+          "point": "b",
+          "text": "the authority in the financial sector to which the exercise of some or all of the tasks in relation to TLPT is delegated in accordance with Article 26(10) of Regulation (EU) 2022/2554;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_1-001-b"
+        },
+        {
+          "paragraph": "001",
+          "point": "c",
+          "text": "any of the competent authorities referred to in Article 46 of Regulation (EU) 2022/2554;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_1-001-c"
+        },
+        {
+          "paragraph": "001",
+          "point": "8",
+          "text": "‘TLPT Cyber Team’ or ‘TCT’ means the staff within the TLPT authorities that is responsible for TLPT-related matters;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_1-001-8"
+        },
+        {
+          "paragraph": "001",
+          "point": "9",
+          "text": "‘test managers’ means staff designated to lead the activities of the TLPT authority for a specific TLPT to monitor compliance with this Regulation;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_1-001-9"
+        },
+        {
+          "paragraph": "001",
+          "point": "10",
+          "text": "‘threat intelligence provider’ means the experts, contracted by the financial entity for each TLPT, and external to the financial entity and to ICT intra-group service providers if any, who collect and analyse targeted threat intelligence relevant for the financial entities in scope of a specific TLPT exercise and develop matching relevant and realistic threat scenarios;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_1-001-10"
+        },
+        {
+          "paragraph": "001",
+          "point": "11",
+          "text": "‘TLPT providers’ means testers and threat intelligence providers;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_1-001-11"
+        },
+        {
+          "paragraph": "001",
+          "point": "12",
+          "text": "‘leg-up’ means the assistance or information provided by the control team to the testers to enable the testers to continue the execution of an attack path where they are not able to advance on their own, and where no other reasonable alternative exists, including for insufficient time or resources in a given TLPT;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_1-001-12"
+        },
+        {
+          "paragraph": "001",
+          "point": "13",
+          "text": "‘attack path’ means the route followed by testers during the active red team testing phase of the TLPT to reach the flags specified for that TLPT;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_1-001-13"
+        },
+        {
+          "paragraph": "001",
+          "point": "14",
+          "text": "‘flags’ are key objectives in the ICT systems supporting critical or important functions of a financial entity that the testers try to achieve through the test;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_1-001-14"
+        },
+        {
+          "paragraph": "001",
+          "point": "15",
+          "text": "‘sensitive information’ means information that can readily be leveraged to carry out attacks against the ICT systems of the financial entity, intellectual property, confidential business data, or personal data, that can directly or indirectly harm the financial entity and its ecosystem would it fall in the hands of malicious actors;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_1-001-15"
+        },
+        {
+          "paragraph": "001",
+          "point": "16",
+          "text": "‘pool’ means all the financial entities participating in a pooled TLPT pursuant to Article 26(4) of Regulation (EU) 2022/2554;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_1-001-16"
+        },
+        {
+          "paragraph": "001",
+          "point": "17",
+          "text": "‘host Member State’ means the host Member State in accordance with the Union sectoral law applicable to each financial entity;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_1-001-17"
+        },
+        {
+          "paragraph": "001",
+          "point": "18",
+          "text": "‘joint TLPT’ means a TLPT, other than a pooled TLPT as referred to in Article 26(4) of Regulation (EU) 2022/2554, involving several financial entities using the same ICT intra-group service provider, or belonging to the same group and sharing ICT systems.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_1-001-18"
+        }
+      ]
+    },
+    {
+      "number": "2",
+      "title": "Identification of financial entities required to perform TLPT",
+      "chapter": null,
+      "chapter-title": null,
+      "section": null,
+      "section-title": null,
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2",
+      "units": [
+        {
+          "paragraph": "001",
+          "point": null,
+          "text": "1. TLPT authorities shall assess whether any financial entity is required to perform TLPT, taking into account the impact of those financial entities, their systemic character and their ICT risk profile, on the basis of all of the following criteria: For the purposes of point (a)(i), the TLPT authority shall, where possible, consider: For the purposes of point (a)(v), the TLPT authority shall, where possible, consider:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-001"
+        },
+        {
+          "paragraph": "001",
+          "point": "a",
+          "text": "impact-related and systemic character related factors:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-001-a"
+        },
+        {
+          "paragraph": "001",
+          "point": "a-i",
+          "text": "the size of the financial entity, determined on the basis of whether the financial entity provides financial services in one or more Member States and by comparing the activities of the financial entity to those of other financial entities providing similar services;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-001-a-i"
+        },
+        {
+          "paragraph": "001",
+          "point": "a-ii",
+          "text": "the extent and nature of the interconnectedness of the financial entity with other financial entities in the financial sector in one or more Member States;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-001-a-ii"
+        },
+        {
+          "paragraph": "001",
+          "point": "a-iii",
+          "text": "the criticality or importance of the services that the financial entity provides to the financial sector;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-001-a-iii"
+        },
+        {
+          "paragraph": "001",
+          "point": "a-iv",
+          "text": "the substitutability of the services that the financial entity provides;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-001-a-iv"
+        },
+        {
+          "paragraph": "001",
+          "point": "a-v",
+          "text": "the complexity of the business model of the financial entity and the related services and processes;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-001-a-v"
+        },
+        {
+          "paragraph": "001",
+          "point": "a-vi",
+          "text": "whether the financial entity is part of a group of systemic character at Union or national level in the financial sector and sharing ICT systems;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-001-a-vi"
+        },
+        {
+          "paragraph": "001",
+          "point": "i",
+          "text": "the size of the financial entity, determined on the basis of whether the financial entity provides financial services in one or more Member States and by comparing the activities of the financial entity to those of other financial entities providing similar services;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-001-i"
+        },
+        {
+          "paragraph": "001",
+          "point": "ii",
+          "text": "the extent and nature of the interconnectedness of the financial entity with other financial entities in the financial sector in one or more Member States;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-001-ii"
+        },
+        {
+          "paragraph": "001",
+          "point": "iii",
+          "text": "the criticality or importance of the services that the financial entity provides to the financial sector;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-001-iii"
+        },
+        {
+          "paragraph": "001",
+          "point": "iv",
+          "text": "the substitutability of the services that the financial entity provides;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-001-iv"
+        },
+        {
+          "paragraph": "001",
+          "point": "v",
+          "text": "the complexity of the business model of the financial entity and the related services and processes;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-001-v"
+        },
+        {
+          "paragraph": "001",
+          "point": "vi",
+          "text": "whether the financial entity is part of a group of systemic character at Union or national level in the financial sector and sharing ICT systems;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-001-vi"
+        },
+        {
+          "paragraph": "001",
+          "point": "b",
+          "text": "ICT risk-related factors:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-001-b"
+        },
+        {
+          "paragraph": "001",
+          "point": "b-i",
+          "text": "the risk profile of the financial entity;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-001-b-i"
+        },
+        {
+          "paragraph": "001",
+          "point": "b-ii",
+          "text": "the threat landscape of the financial entity;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-001-b-ii"
+        },
+        {
+          "paragraph": "001",
+          "point": "b-iii",
+          "text": "the degree of dependence of critical or important functions or their supporting functions of the financial entity on ICT systems and processes;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-001-b-iii"
+        },
+        {
+          "paragraph": "001",
+          "point": "b-iv",
+          "text": "the complexity of the ICT architecture of the financial entity;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-001-b-iv"
+        },
+        {
+          "paragraph": "001",
+          "point": "b-v",
+          "text": "the ICT services and functions supported by ICT third-party service providers, and the quantity and type of contractual arrangements with ICT third-party service providers or ICT intra-group service providers;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-001-b-v"
+        },
+        {
+          "paragraph": "001",
+          "point": "b-vi",
+          "text": "the outcomes of any supervisory reviews relevant for the assessment of the ICT maturity of the financial entity;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-001-b-vi"
+        },
+        {
+          "paragraph": "001",
+          "point": "b-vii",
+          "text": "the maturity of ICT business continuity plans and ICT response and recovery plans;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-001-b-vii"
+        },
+        {
+          "paragraph": "001",
+          "point": "b-viii",
+          "text": "the maturity of the operational ICT security detection and mitigation measures, including the ability to:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-001-b-viii"
+        },
+        {
+          "paragraph": "001",
+          "point": "b-viii-1",
+          "text": "monitor the financial entity’s ICT infrastructure on a permanent basis;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-001-b-viii-1"
+        },
+        {
+          "paragraph": "001",
+          "point": "b-viii-2",
+          "text": "detect ICT-related events in real time;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-001-b-viii-2"
+        },
+        {
+          "paragraph": "001",
+          "point": "b-viii-3",
+          "text": "analyse the events referred to in point (2);",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-001-b-viii-3"
+        },
+        {
+          "paragraph": "001",
+          "point": "b-viii-4",
+          "text": "respond to the events referred to in point (2) in a timely and effective manner;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-001-b-viii-4"
+        },
+        {
+          "paragraph": "001",
+          "point": "b-ix",
+          "text": "whether the financial entity is part of a group active in the financial sector at Union or national level that shares ICT systems.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-001-b-ix"
+        },
+        {
+          "paragraph": "001",
+          "point": "i-02",
+          "text": "the risk profile of the financial entity;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-001-i"
+        },
+        {
+          "paragraph": "001",
+          "point": "ii-02",
+          "text": "the threat landscape of the financial entity;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-001-ii"
+        },
+        {
+          "paragraph": "001",
+          "point": "iii-02",
+          "text": "the degree of dependence of critical or important functions or their supporting functions of the financial entity on ICT systems and processes;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-001-iii"
+        },
+        {
+          "paragraph": "001",
+          "point": "iv-02",
+          "text": "the complexity of the ICT architecture of the financial entity;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-001-iv"
+        },
+        {
+          "paragraph": "001",
+          "point": "v-02",
+          "text": "the ICT services and functions supported by ICT third-party service providers, and the quantity and type of contractual arrangements with ICT third-party service providers or ICT intra-group service providers;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-001-v"
+        },
+        {
+          "paragraph": "001",
+          "point": "vi-02",
+          "text": "the outcomes of any supervisory reviews relevant for the assessment of the ICT maturity of the financial entity;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-001-vi"
+        },
+        {
+          "paragraph": "001",
+          "point": "vii",
+          "text": "the maturity of ICT business continuity plans and ICT response and recovery plans;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-001-vii"
+        },
+        {
+          "paragraph": "001",
+          "point": "viii",
+          "text": "the maturity of the operational ICT security detection and mitigation measures, including the ability to:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-001-viii"
+        },
+        {
+          "paragraph": "001",
+          "point": "viii-1",
+          "text": "monitor the financial entity’s ICT infrastructure on a permanent basis;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-001-viii-1"
+        },
+        {
+          "paragraph": "001",
+          "point": "viii-2",
+          "text": "detect ICT-related events in real time;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-001-viii-2"
+        },
+        {
+          "paragraph": "001",
+          "point": "viii-3",
+          "text": "analyse the events referred to in point (2);",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-001-viii-3"
+        },
+        {
+          "paragraph": "001",
+          "point": "viii-4",
+          "text": "respond to the events referred to in point (2) in a timely and effective manner;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-001-viii-4"
+        },
+        {
+          "paragraph": "001",
+          "point": "1",
+          "text": "monitor the financial entity’s ICT infrastructure on a permanent basis;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-001-1"
+        },
+        {
+          "paragraph": "001",
+          "point": "2",
+          "text": "detect ICT-related events in real time;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-001-2"
+        },
+        {
+          "paragraph": "001",
+          "point": "3",
+          "text": "analyse the events referred to in point (2);",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-001-3"
+        },
+        {
+          "paragraph": "001",
+          "point": "4",
+          "text": "respond to the events referred to in point (2) in a timely and effective manner;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-001-4"
+        },
+        {
+          "paragraph": "001",
+          "point": "ix",
+          "text": "whether the financial entity is part of a group active in the financial sector at Union or national level that shares ICT systems.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-001-ix"
+        },
+        {
+          "paragraph": "001",
+          "point": "a-02",
+          "text": "the market share position of the financial entity at Union and national level;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-001-a"
+        },
+        {
+          "paragraph": "001",
+          "point": "b-02",
+          "text": "the range of activities offered by the financial entity;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-001-b"
+        },
+        {
+          "paragraph": "001",
+          "point": "c",
+          "text": "the market share of the services provided by the financial entity or of the activities undertaken at Union and national level.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-001-c"
+        },
+        {
+          "paragraph": "001",
+          "point": "a-03",
+          "text": "whether the financial entity operates more than one business model;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-001-a"
+        },
+        {
+          "paragraph": "001",
+          "point": "b-03",
+          "text": "the interconnectedness of different business processes and the related services.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-001-b"
+        },
+        {
+          "paragraph": "002",
+          "point": null,
+          "text": "2. TLPT authorities shall require all of the following financial entities to perform TLPT, unless the assessment referred to in paragraph 1 in respect of a financial entity indicates that its impact, the financial stability concerns relating to that financial entity, or its ICT risk profile, does not justify the performance of a TLPT: For the purposes of (f)(ii), where the trading venue is part of a group sharing ICT systems or the same ICT intra-group service provider, the turnover of the securities and derivatives contracts on all trading venues pertaining to the same group and established in the Union shall be considered. For the purposes of point (g), TLPT authorities shall identify a subset of all insurance and reinsurance undertakings by applying the criteria laid down in points (g)(i), (ii), and (iii). Insurance and reinsurance undertakings included in that subset shall be required to perform TLPT where they also meet any of the following criteria:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-002"
+        },
+        {
+          "paragraph": "002",
+          "point": "a",
+          "text": "credit institutions that meet any of the following conditions:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-002-a"
+        },
+        {
+          "paragraph": "002",
+          "point": "a-i",
+          "text": "they have been identified as global systemically important institutions (G-SIIs) in accordance with Article 131 of Directive 2013/36/EU of the European Parliament and of the Council (7);",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-002-a-i"
+        },
+        {
+          "paragraph": "002",
+          "point": "a-ii",
+          "text": "they have been identified as other systemically important institutions (O-SIIs) in accordance with Article 131 of Directive 2013/36/EU;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-002-a-ii"
+        },
+        {
+          "paragraph": "002",
+          "point": "a-iii",
+          "text": "they are part of a G-SIIs or O-SIIs;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-002-a-iii"
+        },
+        {
+          "paragraph": "002",
+          "point": "i",
+          "text": "they have been identified as global systemically important institutions (G-SIIs) in accordance with Article 131 of Directive 2013/36/EU of the European Parliament and of the Council (7);",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-002-i"
+        },
+        {
+          "paragraph": "002",
+          "point": "ii",
+          "text": "they have been identified as other systemically important institutions (O-SIIs) in accordance with Article 131 of Directive 2013/36/EU;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-002-ii"
+        },
+        {
+          "paragraph": "002",
+          "point": "iii",
+          "text": "they are part of a G-SIIs or O-SIIs;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-002-iii"
+        },
+        {
+          "paragraph": "002",
+          "point": "b",
+          "text": "payment institutions that exceeded in each of the 2 calendar years preceding the assessment by the TLPT authority EUR 150 billion of total value of payment transactions as defined in Article 4, point (5), of Directive (EU) 2015/2366 of the European Parliament and of the Council (8);",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-002-b"
+        },
+        {
+          "paragraph": "002",
+          "point": "c",
+          "text": "electronic money institutions that exceeded in each of the 2 calendar years preceding the assessment by the TLPT authority either EUR 150 billion of total value of payment transactions as defined in Article 4, point (5), of Directive (EU) 2015/2366 or EUR 40 billion of total value of the amount of outstanding electronic money;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-002-c"
+        },
+        {
+          "paragraph": "002",
+          "point": "d",
+          "text": "central securities depositories;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-002-d"
+        },
+        {
+          "paragraph": "002",
+          "point": "e",
+          "text": "central counterparties;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-002-e"
+        },
+        {
+          "paragraph": "002",
+          "point": "f",
+          "text": "trading venues with an electronic trading system that meet any of the following criteria:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-002-f"
+        },
+        {
+          "paragraph": "002",
+          "point": "f-i",
+          "text": "the trading venue has the highest market share in terms of turnover at national level in each of the 2 calendar years preceding the assessment by the TLPT authority in any of the following:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-002-f-i"
+        },
+        {
+          "paragraph": "002",
+          "point": "f-i-1",
+          "text": "transferable securities as defined in Article 4(1), point (44)(a), of Directive 2014/65/EU of the European Parliament and of the Council (9);",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-002-f-i-1"
+        },
+        {
+          "paragraph": "002",
+          "point": "f-i-2",
+          "text": "transferable securities as defined in Article 4(1), point (44)(b), of Directive 2014/65/EU;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-002-f-i-2"
+        },
+        {
+          "paragraph": "002",
+          "point": "f-i-3",
+          "text": "derivatives as defined in Article 2(1), point (29), of Regulation (EU) No 600/2014 of the European Parliament and of the Council (10);",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-002-f-i-3"
+        },
+        {
+          "paragraph": "002",
+          "point": "f-i-4",
+          "text": "structured finance products as defined in Article 2(1), point (28), of Regulation (EU) No 600/2014;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-002-f-i-4"
+        },
+        {
+          "paragraph": "002",
+          "point": "f-i-5",
+          "text": "emission allowances as referred to in Section C, point (11), of Annex I to Directive 2014/65/EU;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-002-f-i-5"
+        },
+        {
+          "paragraph": "002",
+          "point": "f-ii",
+          "text": "the trading venue has a market share in terms of turnover at Union level that exceeds 5 % in each of the 2 calendar years preceding the assessment by the TLPT authority in any of the following:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-002-f-ii"
+        },
+        {
+          "paragraph": "002",
+          "point": "f-ii-1",
+          "text": "shares in companies and other securities equivalent to shares in companies, partnerships or other entities, and depositary receipts in respect of shares;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-002-f-ii-1"
+        },
+        {
+          "paragraph": "002",
+          "point": "f-ii-2",
+          "text": "bonds or other forms of securitised debt, including depositary receipts in respect of such securities;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-002-f-ii-2"
+        },
+        {
+          "paragraph": "002",
+          "point": "f-ii-3",
+          "text": "derivatives as defined in Article 2(1), point (29), of Regulation (EU) No 600/2014,",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-002-f-ii-3"
+        },
+        {
+          "paragraph": "002",
+          "point": "f-ii-4",
+          "text": "structured finance products as defined in Article 2(1), point (28), of Regulation (EU) No 600/2014;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-002-f-ii-4"
+        },
+        {
+          "paragraph": "002",
+          "point": "f-ii-5",
+          "text": "emission allowances as referred to in Section C, point (11), of Annex I to Directive 2014/65/EU;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-002-f-ii-5"
+        },
+        {
+          "paragraph": "002",
+          "point": "i-02",
+          "text": "the trading venue has the highest market share in terms of turnover at national level in each of the 2 calendar years preceding the assessment by the TLPT authority in any of the following:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-002-i"
+        },
+        {
+          "paragraph": "002",
+          "point": "i-1",
+          "text": "transferable securities as defined in Article 4(1), point (44)(a), of Directive 2014/65/EU of the European Parliament and of the Council (9);",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-002-i-1"
+        },
+        {
+          "paragraph": "002",
+          "point": "i-2",
+          "text": "transferable securities as defined in Article 4(1), point (44)(b), of Directive 2014/65/EU;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-002-i-2"
+        },
+        {
+          "paragraph": "002",
+          "point": "i-3",
+          "text": "derivatives as defined in Article 2(1), point (29), of Regulation (EU) No 600/2014 of the European Parliament and of the Council (10);",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-002-i-3"
+        },
+        {
+          "paragraph": "002",
+          "point": "i-4",
+          "text": "structured finance products as defined in Article 2(1), point (28), of Regulation (EU) No 600/2014;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-002-i-4"
+        },
+        {
+          "paragraph": "002",
+          "point": "i-5",
+          "text": "emission allowances as referred to in Section C, point (11), of Annex I to Directive 2014/65/EU;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-002-i-5"
+        },
+        {
+          "paragraph": "002",
+          "point": "1",
+          "text": "transferable securities as defined in Article 4(1), point (44)(a), of Directive 2014/65/EU of the European Parliament and of the Council (9);",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-002-1"
+        },
+        {
+          "paragraph": "002",
+          "point": "2",
+          "text": "transferable securities as defined in Article 4(1), point (44)(b), of Directive 2014/65/EU;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-002-2"
+        },
+        {
+          "paragraph": "002",
+          "point": "3",
+          "text": "derivatives as defined in Article 2(1), point (29), of Regulation (EU) No 600/2014 of the European Parliament and of the Council (10);",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-002-3"
+        },
+        {
+          "paragraph": "002",
+          "point": "4",
+          "text": "structured finance products as defined in Article 2(1), point (28), of Regulation (EU) No 600/2014;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-002-4"
+        },
+        {
+          "paragraph": "002",
+          "point": "5",
+          "text": "emission allowances as referred to in Section C, point (11), of Annex I to Directive 2014/65/EU;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-002-5"
+        },
+        {
+          "paragraph": "002",
+          "point": "ii-02",
+          "text": "the trading venue has a market share in terms of turnover at Union level that exceeds 5 % in each of the 2 calendar years preceding the assessment by the TLPT authority in any of the following:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-002-ii"
+        },
+        {
+          "paragraph": "002",
+          "point": "ii-1",
+          "text": "shares in companies and other securities equivalent to shares in companies, partnerships or other entities, and depositary receipts in respect of shares;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-002-ii-1"
+        },
+        {
+          "paragraph": "002",
+          "point": "ii-2",
+          "text": "bonds or other forms of securitised debt, including depositary receipts in respect of such securities;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-002-ii-2"
+        },
+        {
+          "paragraph": "002",
+          "point": "ii-3",
+          "text": "derivatives as defined in Article 2(1), point (29), of Regulation (EU) No 600/2014,",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-002-ii-3"
+        },
+        {
+          "paragraph": "002",
+          "point": "ii-4",
+          "text": "structured finance products as defined in Article 2(1), point (28), of Regulation (EU) No 600/2014;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-002-ii-4"
+        },
+        {
+          "paragraph": "002",
+          "point": "ii-5",
+          "text": "emission allowances as referred to in Section C, point (11), of Annex I to Directive 2014/65/EU;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-002-ii-5"
+        },
+        {
+          "paragraph": "002",
+          "point": "1-02",
+          "text": "shares in companies and other securities equivalent to shares in companies, partnerships or other entities, and depositary receipts in respect of shares;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-002-1"
+        },
+        {
+          "paragraph": "002",
+          "point": "2-02",
+          "text": "bonds or other forms of securitised debt, including depositary receipts in respect of such securities;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-002-2"
+        },
+        {
+          "paragraph": "002",
+          "point": "3-02",
+          "text": "derivatives as defined in Article 2(1), point (29), of Regulation (EU) No 600/2014,",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-002-3"
+        },
+        {
+          "paragraph": "002",
+          "point": "4-02",
+          "text": "structured finance products as defined in Article 2(1), point (28), of Regulation (EU) No 600/2014;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-002-4"
+        },
+        {
+          "paragraph": "002",
+          "point": "5-02",
+          "text": "emission allowances as referred to in Section C, point (11), of Annex I to Directive 2014/65/EU;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-002-5"
+        },
+        {
+          "paragraph": "002",
+          "point": "g",
+          "text": "insurance and reinsurance undertakings that meet all the following criteria:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-002-g"
+        },
+        {
+          "paragraph": "002",
+          "point": "g-i",
+          "text": "they have a gross written premium (GWP) that exceeds EUR 1 500 000 000;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-002-g-i"
+        },
+        {
+          "paragraph": "002",
+          "point": "g-ii",
+          "text": "they have technical provisions that exceed EUR 10 000 000 000;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-002-g-ii"
+        },
+        {
+          "paragraph": "002",
+          "point": "g-iii",
+          "text": "insurance undertakings that pursue only life activities or that pursue both life and non-life activities and that have total assets that exceed 3,5 % of the sum of the total assets valuated in accordance with Article 75 of Directive 2009/138/EC of the European Parliament and of the Council (11) of the insurance and reinsurance undertakings established in the Member State.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-002-g-iii"
+        },
+        {
+          "paragraph": "002",
+          "point": "i-03",
+          "text": "they have a gross written premium (GWP) that exceeds EUR 1 500 000 000;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-002-i"
+        },
+        {
+          "paragraph": "002",
+          "point": "ii-03",
+          "text": "they have technical provisions that exceed EUR 10 000 000 000;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-002-ii"
+        },
+        {
+          "paragraph": "002",
+          "point": "iii-02",
+          "text": "insurance undertakings that pursue only life activities or that pursue both life and non-life activities and that have total assets that exceed 3,5 % of the sum of the total assets valuated in accordance with Article 75 of Directive 2009/138/EC of the European Parliament and of the Council (11) of the insurance and reinsurance undertakings established in the Member State.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-002-iii"
+        },
+        {
+          "paragraph": "002",
+          "point": "a-02",
+          "text": "gross written premium (GWP) that exceeds EUR 3 000 000 000;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-002-a"
+        },
+        {
+          "paragraph": "002",
+          "point": "b-02",
+          "text": "technical provisions that exceed EUR 30 000 000 000;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-002-b"
+        },
+        {
+          "paragraph": "002",
+          "point": "c-02",
+          "text": "total assets that exceed 10 % of the sum of the total assets valuated in accordance with Article 75 of Directive 2009/138/EC of the insurance and reinsurance undertakings established in the Member State.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-002-c"
+        },
+        {
+          "paragraph": "003",
+          "point": null,
+          "text": "3. Where more than one financial entity belonging to the same group and sharing ICT systems, or where more than one financial entity using the same ICT intra-group service provider, meet the criteria set out in paragraph 2, the TLPT authorities of those financial entities shall, in accordance with Article 16(2), decide whether the requirement to perform TLPT on an individual basis is relevant for those financial entities. Where the TLPT authority of the parent undertaking of a group of financial entities referred to in the first subparagraph is different from the TLPT authorities of the financial entities of the group, that authority shall be consulted by the TLPT authorities of the financial entities belonging to that group on whether it is appropriate to perform TLPT on an individual basis.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_2-003"
+        }
+      ]
+    },
+    {
+      "number": "3",
+      "title": "TCT and TLPT Test Managers",
+      "chapter": null,
+      "chapter-title": null,
+      "section": null,
+      "section-title": null,
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_3",
+      "units": [
+        {
+          "paragraph": "001",
+          "point": null,
+          "text": "1. A TLPT authority shall assign the responsibility for coordinating TLPT-related activities to a TCT. A TCT shall be composed of test managers that are assigned to oversee an individual TLPT.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_3-001"
+        },
+        {
+          "paragraph": "002",
+          "point": null,
+          "text": "2. For each test, the TLPT authority shall designate a test manager and at least one alternate.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_3-002"
+        },
+        {
+          "paragraph": "003",
+          "point": null,
+          "text": "3. The test managers shall monitor whether, and ensure that, the requirements laid down in this Regulation are complied with.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_3-003"
+        },
+        {
+          "paragraph": "004",
+          "point": null,
+          "text": "4. The test manager shall communicate the contact details of the TCT to the financial entity through the notification referred to in Article 9(1).",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_3-004"
+        },
+        {
+          "paragraph": "005",
+          "point": null,
+          "text": "5. The TLPT authority shall participate to all the phases of the TLPT.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_3-005"
+        }
+      ]
+    },
+    {
+      "number": "4",
+      "title": "Organisational arrangements for financial entities",
+      "chapter": null,
+      "chapter-title": null,
+      "section": null,
+      "section-title": null,
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_4",
+      "units": [
+        {
+          "paragraph": "001",
+          "point": null,
+          "text": "1. Financial entities shall appoint a control team lead which shall be responsible for the day-to-day management of the TLPT and the decisions and actions of the control team.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_4-001"
+        },
+        {
+          "paragraph": "002",
+          "point": null,
+          "text": "2. Financial entities shall establish organisational and procedural measures to ensure that:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_4-002"
+        },
+        {
+          "paragraph": "002",
+          "point": "a",
+          "text": "access to information pertaining to any planned or ongoing TLPT is limited on a need-to-know basis to the control team, the management body, the testers, the threat intelligence provider and the TLPT authority;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_4-002-a"
+        },
+        {
+          "paragraph": "002",
+          "point": "b",
+          "text": "the control team consults the test managers prior to involving any member of the blue team in a TLPT;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_4-002-b"
+        },
+        {
+          "paragraph": "002",
+          "point": "c",
+          "text": "the control team is informed of any detection of the TLPT by staff members of the financial entity or of its third-party service providers; in case of escalation of the resulting incident response, where needed, the control team contains such escalation;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_4-002-c"
+        },
+        {
+          "paragraph": "002",
+          "point": "d",
+          "text": "arrangements relating to the secrecy of the TLPT, applicable to staff of the financial entity, to the staff of the ICT third party service providers concerned, to testers and to the threat intelligence provider are in place;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_4-002-d"
+        },
+        {
+          "paragraph": "002",
+          "point": "e",
+          "text": "the control team provides any information pertaining to the TLPT to the test managers upon request;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_4-002-e"
+        },
+        {
+          "paragraph": "002",
+          "point": "f",
+          "text": "where possible, parties involved in the TLPT refer to it by code name only.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_4-002-f"
+        }
+      ]
+    },
+    {
+      "number": "5",
+      "title": "Risk management for TLPT",
+      "chapter": null,
+      "chapter-title": null,
+      "section": null,
+      "section-title": null,
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_5",
+      "units": [
+        {
+          "paragraph": "001",
+          "point": null,
+          "text": "1. During the preparation phase referred to in Article 9, the control team shall assess the risks associated with the testing of live production systems of critical or important functions of the financial entity, including potential impacts on: The control team shall review those impacts throughout the testing.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_5-001"
+        },
+        {
+          "paragraph": "001",
+          "point": "a",
+          "text": "the financial sector;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_5-001-a"
+        },
+        {
+          "paragraph": "001",
+          "point": "b",
+          "text": "the financial stability at Union or national level.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_5-001-b"
+        },
+        {
+          "paragraph": "002",
+          "point": null,
+          "text": "2. For the purposes of the risk assessment and management, the control team shall take into account at least the following types of risks related to:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_5-002"
+        },
+        {
+          "paragraph": "002",
+          "point": "a",
+          "text": "granting access to the threat intelligence provider and external testers, where applicable, to sensitive information on the financial entity;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_5-002-a"
+        },
+        {
+          "paragraph": "002",
+          "point": "b",
+          "text": "lack of compliance of the TLPT with Regulation (EU) 2022/2554 and with this Regulation where such lack of compliance results in a lack of the attestation referred to in Article 26(7) of Regulation (EU) 2022/2554, including where such lack of compliance is due to breaches of confidentiality on the TLPT or to a lack of ethical conduct;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_5-002-b"
+        },
+        {
+          "paragraph": "002",
+          "point": "c",
+          "text": "crisis and incident escalation;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_5-002-c"
+        },
+        {
+          "paragraph": "002",
+          "point": "d",
+          "text": "the active red team phase, including risks related to the interruption of critical activities and the corruption of data due to the activities of the testers, and its potential impacts on third parties;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_5-002-d"
+        },
+        {
+          "paragraph": "002",
+          "point": "e",
+          "text": "the blue team activity, including risks related to the interruption of critical activities and the corruption of data due to the activities of the blue team, and its potential impacts on third parties;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_5-002-e"
+        },
+        {
+          "paragraph": "002",
+          "point": "f",
+          "text": "the incomplete restoration of systems affected by the TLPT.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_5-002-f"
+        }
+      ]
+    },
+    {
+      "number": "6",
+      "title": "Risk management for pooled or joint TLPTs",
+      "chapter": null,
+      "chapter-title": null,
+      "section": null,
+      "section-title": null,
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_6",
+      "units": [
+        {
+          "paragraph": "001",
+          "point": null,
+          "text": "1. In the case of a joint TLPT or a pooled TLPT, the control team of each financial entity shall conduct its own risk assessment and establish its own risk management measures.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_6-001"
+        },
+        {
+          "paragraph": "002",
+          "point": null,
+          "text": "2. The control team of the designated financial entity referred to in Article 16(3), point (b), of this Regulation, or the financial entity designated in accordance with Article 26(4) of Regulation (EU) 2022/2554, shall assess the risks relating to the involvement in the TLPT of multiple financial entities. The control teams of the involved financial entities shall cooperate with the control team of the designated financial entity to identify potential joint risks.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_6-002"
+        }
+      ]
+    },
+    {
+      "number": "7",
+      "title": "Selection of TLPT providers",
+      "chapter": null,
+      "chapter-title": null,
+      "section": null,
+      "section-title": null,
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_7",
+      "units": [
+        {
+          "paragraph": "001",
+          "point": null,
+          "text": "1. The control team shall take measures to manage the risks relating to the TLPT and shall in particular ensure that, for each TLPT:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_7-001"
+        },
+        {
+          "paragraph": "001",
+          "point": "a",
+          "text": "the threat intelligence provider and external testers provide the control team with a detailed curriculum vitae and copies of certifications that, according to recognised market standards, are appropriate for the performance of their activities;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_7-001-a"
+        },
+        {
+          "paragraph": "001",
+          "point": "b",
+          "text": "the threat intelligence provider and external tester are duly and fully covered by proper professional indemnity insurances including against risks of misconduct and negligence;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_7-001-b"
+        },
+        {
+          "paragraph": "001",
+          "point": "c",
+          "text": "the threat intelligence provider provides at least three references from previous assignments in the context of penetration testing and red team testing;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_7-001-c"
+        },
+        {
+          "paragraph": "001",
+          "point": "d",
+          "text": "the external testers provide at least five references from previous assignments related to penetration testing and red team testing;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_7-001-d"
+        },
+        {
+          "paragraph": "001",
+          "point": "e",
+          "text": "the staff of the threat intelligence provider assigned to the TLPT:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_7-001-e"
+        },
+        {
+          "paragraph": "001",
+          "point": "e-i",
+          "text": "is composed of at least a manager with at least 5 years’ experience in threat intelligence and at least one additional member with at least 2 years’ experience in threat intelligence;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_7-001-e-i"
+        },
+        {
+          "paragraph": "001",
+          "point": "e-ii",
+          "text": "display a broad range and appropriate level of professional knowledge and skills, including:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_7-001-e-ii"
+        },
+        {
+          "paragraph": "001",
+          "point": "e-ii-1",
+          "text": "intelligence gathering tactics, techniques and procedures;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_7-001-e-ii-1"
+        },
+        {
+          "paragraph": "001",
+          "point": "e-ii-2",
+          "text": "geopolitical, technical and sectorial knowledge;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_7-001-e-ii-2"
+        },
+        {
+          "paragraph": "001",
+          "point": "e-ii-3",
+          "text": "adequate communication skills to clearly present and report on the result of the engagement;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_7-001-e-ii-3"
+        },
+        {
+          "paragraph": "001",
+          "point": "e-iii",
+          "text": "has a combined participation in at least three previous assignments in threat intelligence in the context of penetration testing and red team testing;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_7-001-e-iii"
+        },
+        {
+          "paragraph": "001",
+          "point": "e-iv",
+          "text": "does not simultaneously perform any blue team tasks or other services that may present a conflict of interest with respect to the financial entity, ICT third-party service provider or an ICT intra-group service provider involved in TLPT to which they are assigned;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_7-001-e-iv"
+        },
+        {
+          "paragraph": "001",
+          "point": "e-v",
+          "text": "is separated from and not reporting to staff of the same TLPT provider providing external testers for the same TLPT;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_7-001-e-v"
+        },
+        {
+          "paragraph": "001",
+          "point": "i",
+          "text": "is composed of at least a manager with at least 5 years’ experience in threat intelligence and at least one additional member with at least 2 years’ experience in threat intelligence;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_7-001-i"
+        },
+        {
+          "paragraph": "001",
+          "point": "ii",
+          "text": "display a broad range and appropriate level of professional knowledge and skills, including:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_7-001-ii"
+        },
+        {
+          "paragraph": "001",
+          "point": "ii-1",
+          "text": "intelligence gathering tactics, techniques and procedures;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_7-001-ii-1"
+        },
+        {
+          "paragraph": "001",
+          "point": "ii-2",
+          "text": "geopolitical, technical and sectorial knowledge;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_7-001-ii-2"
+        },
+        {
+          "paragraph": "001",
+          "point": "ii-3",
+          "text": "adequate communication skills to clearly present and report on the result of the engagement;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_7-001-ii-3"
+        },
+        {
+          "paragraph": "001",
+          "point": "1",
+          "text": "intelligence gathering tactics, techniques and procedures;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_7-001-1"
+        },
+        {
+          "paragraph": "001",
+          "point": "2",
+          "text": "geopolitical, technical and sectorial knowledge;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_7-001-2"
+        },
+        {
+          "paragraph": "001",
+          "point": "3",
+          "text": "adequate communication skills to clearly present and report on the result of the engagement;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_7-001-3"
+        },
+        {
+          "paragraph": "001",
+          "point": "iii",
+          "text": "has a combined participation in at least three previous assignments in threat intelligence in the context of penetration testing and red team testing;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_7-001-iii"
+        },
+        {
+          "paragraph": "001",
+          "point": "iv",
+          "text": "does not simultaneously perform any blue team tasks or other services that may present a conflict of interest with respect to the financial entity, ICT third-party service provider or an ICT intra-group service provider involved in TLPT to which they are assigned;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_7-001-iv"
+        },
+        {
+          "paragraph": "001",
+          "point": "v",
+          "text": "is separated from and not reporting to staff of the same TLPT provider providing external testers for the same TLPT;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_7-001-v"
+        },
+        {
+          "paragraph": "001",
+          "point": "f",
+          "text": "for external testers, the red team assigned to the TLPT:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_7-001-f"
+        },
+        {
+          "paragraph": "001",
+          "point": "f-i",
+          "text": "is composed of at least a manager, with at least 5 years of experience in penetration testing and red team testing as well as at least two additional testers, each with penetration testing and red team testing of at least 2 years;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_7-001-f-i"
+        },
+        {
+          "paragraph": "001",
+          "point": "f-ii",
+          "text": "displays a broad range and appropriate level of professional knowledge and skills, including knowledge about the business of the financial entity, reconnaissance, risk management, exploit development, physical penetration, social engineering, vulnerability analysis, as well as adequate communication skills to clearly present and report on the result of the engagement;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_7-001-f-ii"
+        },
+        {
+          "paragraph": "001",
+          "point": "f-iii",
+          "text": "has a combined participation in at least five previous assignments related to penetration testing and red team testing;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_7-001-f-iii"
+        },
+        {
+          "paragraph": "001",
+          "point": "f-iv",
+          "text": "is not employed by, nor provides services to, a threat intelligence provider that simultaneously performs blue team tasks for either a financial entity, an ICT third-party service provider, or an ICT intra-group service provider that is involved in the TLPT;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_7-001-f-iv"
+        },
+        {
+          "paragraph": "001",
+          "point": "f-v",
+          "text": "is separated from any staff of the same TLPT provider that simultaneously provides threat-intelligence services for the same TLPT;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_7-001-f-v"
+        },
+        {
+          "paragraph": "001",
+          "point": "i-02",
+          "text": "is composed of at least a manager, with at least 5 years of experience in penetration testing and red team testing as well as at least two additional testers, each with penetration testing and red team testing of at least 2 years;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_7-001-i"
+        },
+        {
+          "paragraph": "001",
+          "point": "ii-02",
+          "text": "displays a broad range and appropriate level of professional knowledge and skills, including knowledge about the business of the financial entity, reconnaissance, risk management, exploit development, physical penetration, social engineering, vulnerability analysis, as well as adequate communication skills to clearly present and report on the result of the engagement;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_7-001-ii"
+        },
+        {
+          "paragraph": "001",
+          "point": "iii-02",
+          "text": "has a combined participation in at least five previous assignments related to penetration testing and red team testing;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_7-001-iii"
+        },
+        {
+          "paragraph": "001",
+          "point": "iv-02",
+          "text": "is not employed by, nor provides services to, a threat intelligence provider that simultaneously performs blue team tasks for either a financial entity, an ICT third-party service provider, or an ICT intra-group service provider that is involved in the TLPT;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_7-001-iv"
+        },
+        {
+          "paragraph": "001",
+          "point": "v-02",
+          "text": "is separated from any staff of the same TLPT provider that simultaneously provides threat-intelligence services for the same TLPT;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_7-001-v"
+        },
+        {
+          "paragraph": "001",
+          "point": "g",
+          "text": "the testers and the threat intelligence provider carry out restoration procedures at the end of testing, including secure deletion of information related to passwords, credentials, and other secret keys compromised during the TLPT, secure communication to the financial entities of the accounts compromised, secure collection, storage, management, and disposal of other data collected during testing;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_7-001-g"
+        },
+        {
+          "paragraph": "001",
+          "point": "h",
+          "text": "testers, in addition to the restoration procedures at the end of testing as referred to in point (g), carry out the following restoration procedures:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_7-001-h"
+        },
+        {
+          "paragraph": "001",
+          "point": "h-i",
+          "text": "command and control deactivation;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_7-001-h-i"
+        },
+        {
+          "paragraph": "001",
+          "point": "h-ii",
+          "text": "scope and date kill switches;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_7-001-h-ii"
+        },
+        {
+          "paragraph": "001",
+          "point": "h-iii",
+          "text": "removal of backdoors and other malware;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_7-001-h-iii"
+        },
+        {
+          "paragraph": "001",
+          "point": "h-iv",
+          "text": "potential breach notification;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_7-001-h-iv"
+        },
+        {
+          "paragraph": "001",
+          "point": "h-v",
+          "text": "procedures for future back-up restoration which may concern malware or tools installed during the test;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_7-001-h-v"
+        },
+        {
+          "paragraph": "001",
+          "point": "h-vi",
+          "text": "monitoring of the blue team activities and informing the control team of any possible detections;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_7-001-h-vi"
+        },
+        {
+          "paragraph": "001",
+          "point": "i-03",
+          "text": "command and control deactivation;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_7-001-i"
+        },
+        {
+          "paragraph": "001",
+          "point": "ii-03",
+          "text": "scope and date kill switches;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_7-001-ii"
+        },
+        {
+          "paragraph": "001",
+          "point": "iii-03",
+          "text": "removal of backdoors and other malware;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_7-001-iii"
+        },
+        {
+          "paragraph": "001",
+          "point": "iv-03",
+          "text": "potential breach notification;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_7-001-iv"
+        },
+        {
+          "paragraph": "001",
+          "point": "v-03",
+          "text": "procedures for future back-up restoration which may concern malware or tools installed during the test;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_7-001-v"
+        },
+        {
+          "paragraph": "001",
+          "point": "vi",
+          "text": "monitoring of the blue team activities and informing the control team of any possible detections;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_7-001-vi"
+        },
+        {
+          "paragraph": "001",
+          "point": "i-04",
+          "text": "testers and the threat intelligence provider do not perform, or participate in, any of the following activities:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_7-001-i"
+        },
+        {
+          "paragraph": "001",
+          "point": "i-i",
+          "text": "unauthorised destruction of equipment of the financial entity and of its ICT third-party service providers, if any;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_7-001-i-i"
+        },
+        {
+          "paragraph": "001",
+          "point": "i-ii",
+          "text": "uncontrolled modification of information and ICT assets of the financial entity and of its ICT third-party service providers, if any;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_7-001-i-ii"
+        },
+        {
+          "paragraph": "001",
+          "point": "i-iii",
+          "text": "intentionally compromising the continuity of critical or important functions of the financial entity;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_7-001-i-iii"
+        },
+        {
+          "paragraph": "001",
+          "point": "i-iv",
+          "text": "unauthorised inclusion of out-of-scope systems;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_7-001-i-iv"
+        },
+        {
+          "paragraph": "001",
+          "point": "i-v",
+          "text": "unauthorised disclosure of test results.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_7-001-i-v"
+        },
+        {
+          "paragraph": "001",
+          "point": "i-05",
+          "text": "unauthorised destruction of equipment of the financial entity and of its ICT third-party service providers, if any;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_7-001-i"
+        },
+        {
+          "paragraph": "001",
+          "point": "ii-04",
+          "text": "uncontrolled modification of information and ICT assets of the financial entity and of its ICT third-party service providers, if any;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_7-001-ii"
+        },
+        {
+          "paragraph": "001",
+          "point": "iii-04",
+          "text": "intentionally compromising the continuity of critical or important functions of the financial entity;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_7-001-iii"
+        },
+        {
+          "paragraph": "001",
+          "point": "iv-04",
+          "text": "unauthorised inclusion of out-of-scope systems;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_7-001-iv"
+        },
+        {
+          "paragraph": "001",
+          "point": "v-04",
+          "text": "unauthorised disclosure of test results.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_7-001-v"
+        },
+        {
+          "paragraph": "002",
+          "point": null,
+          "text": "2. The control team shall keep record of the documentation provided by the testers and the threat intelligence providers to evidence compliance with paragraph 1, points (a) to (f). In exceptional circumstances, financial entities may contract external testers and threat intelligence providers that do not meet one or more of the requirements set out in paragraph 1, points (a) to (f), provided that those financial entities adopt measures that are appropriate to mitigate the risks relating to the lack of compliance with such points and record those measures.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_7-002"
+        }
+      ]
+    },
+    {
+      "number": "8",
+      "title": "Specificities for pooled or joint TLPTs",
+      "chapter": null,
+      "chapter-title": null,
+      "section": null,
+      "section-title": null,
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_8",
+      "units": [
+        {
+          "paragraph": "001",
+          "point": null,
+          "text": "1. Unless otherwise decided by the lead TLPT authority, where several financial entities, identified in accordance with Article 16(2) or (4), are involved in a pooled or joint TLPT, each financial entity shall follow each of the steps set out in Articles 9 to 15.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_8-001"
+        },
+        {
+          "paragraph": "002",
+          "point": null,
+          "text": "2. Unless otherwise provided in this Regulation, where several TLPT authorities are involved in a joint TLPT or in a pooled TLPT, as referred to in Article 16(3) or 16(5), references in Articles 9 to 15 to the ‘TLPT authority’ shall be understood as a reference to the lead TLPT authority for such pooled or joint TLPT.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_8-002"
+        }
+      ]
+    },
+    {
+      "number": "9",
+      "title": "Preparation phase",
+      "chapter": null,
+      "chapter-title": null,
+      "section": null,
+      "section-title": null,
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_9",
+      "units": [
+        {
+          "paragraph": "001",
+          "point": null,
+          "text": "1. A financial entity identified pursuant to Article 26, paragraph 8, third subparagraph of Regulation (EU) 2022/2554 shall initiate a TLPT following a notification from the TLPT authority that a TLPT is to be carried out.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_9-001"
+        },
+        {
+          "paragraph": "002",
+          "point": null,
+          "text": "2. A financial entity shall, within 3 months from having received the notification referred to in paragraph 1, submit to the test managers all of the following TLPT initiation information:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_9-002"
+        },
+        {
+          "paragraph": "002",
+          "point": "a",
+          "text": "a project charter including a high-level project plan, containing the information set out in Annex I;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_9-002-a"
+        },
+        {
+          "paragraph": "002",
+          "point": "b",
+          "text": "the contact details of the control team lead;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_9-002-b"
+        },
+        {
+          "paragraph": "002",
+          "point": "c",
+          "text": "information on the intended use of internal or external testers or both, where relevant as detailed in Article 15;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_9-002-c"
+        },
+        {
+          "paragraph": "002",
+          "point": "d",
+          "text": "information on the communication channels to be used during the TLPT;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_9-002-d"
+        },
+        {
+          "paragraph": "002",
+          "point": "e",
+          "text": "the code name for the TLPT.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_9-002-e"
+        },
+        {
+          "paragraph": "003",
+          "point": null,
+          "text": "3. Where the information referred to in paragraph 2, points (a) to (e), is complete and ensures the suitability and effective performance of the TLPT, the TLPT authority shall validate the TLPT initiation information of the financial entity and notify the financial entity thereof.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_9-003"
+        },
+        {
+          "paragraph": "004",
+          "point": null,
+          "text": "4. Following the validation of the TLPT initiation information by the TLPT authority, the financial entity shall set up a control team to support the control team lead in its tasks of:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_9-004"
+        },
+        {
+          "paragraph": "004",
+          "point": "a",
+          "text": "specifying communications channels and processes within the control team, with the testers and the threat intelligence providers in all matters related to the TLPT;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_9-004-a"
+        },
+        {
+          "paragraph": "004",
+          "point": "b",
+          "text": "informing the management body of the financial entity about the progress of the TLPT and the associated risks;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_9-004-b"
+        },
+        {
+          "paragraph": "004",
+          "point": "c",
+          "text": "taking decisions based on subject matter expertise throughout the TLPT;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_9-004-c"
+        },
+        {
+          "paragraph": "004",
+          "point": "d",
+          "text": "executing the TLPT in compliance with this Regulation;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_9-004-d"
+        },
+        {
+          "paragraph": "004",
+          "point": "e",
+          "text": "selecting the threat intelligence provider for the TLPT;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_9-004-e"
+        },
+        {
+          "paragraph": "004",
+          "point": "f",
+          "text": "selecting the external testers, the internal testers or both;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_9-004-f"
+        },
+        {
+          "paragraph": "004",
+          "point": "g",
+          "text": "preparing the scope specification document.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_9-004-g"
+        },
+        {
+          "paragraph": "005",
+          "point": null,
+          "text": "5. Where the TLPT authority considers that the initial composition of the control team and any subsequent changes to it are adequate for the performance of the tasks referred to in paragraph 4, the TLPT authority shall validate the control team and notify the control team lead thereof.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_9-005"
+        },
+        {
+          "paragraph": "006",
+          "point": null,
+          "text": "6. The financial entity shall submit a scope specification document containing all information set out in Annex II to the test managers within 6 months from the receipt of the notification from the TLPT authority referred to in paragraph 1. The management body of the financial entity shall approve the scope specification document.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_9-006"
+        },
+        {
+          "paragraph": "007",
+          "point": null,
+          "text": "7. Financial entities shall consider the following criteria for the inclusion of critical or important functions into the scope of the TLPT:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_9-007"
+        },
+        {
+          "paragraph": "007",
+          "point": "a",
+          "text": "the criticality or importance of the function and its possible impact on the financial sector and on financial stability at Union and national level;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_9-007-a"
+        },
+        {
+          "paragraph": "007",
+          "point": "b",
+          "text": "the importance of the function for the day-to-day business operations of the financial entity;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_9-007-b"
+        },
+        {
+          "paragraph": "007",
+          "point": "c",
+          "text": "the exchangeability of the function;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_9-007-c"
+        },
+        {
+          "paragraph": "007",
+          "point": "d",
+          "text": "the interconnectedness with other functions;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_9-007-d"
+        },
+        {
+          "paragraph": "007",
+          "point": "e",
+          "text": "the geographical location of the function;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_9-007-e"
+        },
+        {
+          "paragraph": "007",
+          "point": "f",
+          "text": "the sectoral dependence of other entities on the function;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_9-007-f"
+        },
+        {
+          "paragraph": "007",
+          "point": "g",
+          "text": "where available, threat intelligence concerning the function.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_9-007-g"
+        },
+        {
+          "paragraph": "008",
+          "point": null,
+          "text": "8. The control team shall share the TLPT initiation information and the scope specification document with the testers and threat intelligence providers once those are contracted. The control team shall inform the testers and threat intelligence providers about the testing process to be followed.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_9-008"
+        },
+        {
+          "paragraph": "009",
+          "point": null,
+          "text": "9. The financial entity shall ensure that the procurement or assignment of testers and threat intelligence providers is completed prior to the initiation of the testing phase.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_9-009"
+        },
+        {
+          "paragraph": "010",
+          "point": null,
+          "text": "10. Prior to the initiation of the testing phase, the control team shall consult the test managers on the TLPT risk assessment and on the risk management measures. The control team shall review the risk assessment or the risk management measures where the TLPT authority is of the opinion that they do not adequately address the risks of the TLPT.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_9-010"
+        },
+        {
+          "paragraph": "011",
+          "point": null,
+          "text": "11. The control team shall assess the compliance of threat intelligence providers and testers they consider involving in the TLPT with the requirements laid down in Article 27 of Regulation (EU) 2022/2554 and with Article 7(1) of this Regulation, and document the outcome of that assessment. The control team shall select threat intelligence providers in accordance with that assessment and with its risk management practices. Prior to contracting the selected threat intelligence providers and external testers, the control team shall provide to the test managers evidence of compliance of those threat intelligence providers and testers with the requirements laid down in Article 27 of Regulation (EU) 2022/2554 and with Article 7(1) of this Regulation. The control team shall not proceed with contracting the selected threat intelligence providers and external testers where the TLPT authority is of the opinion that the selected threat intelligence providers and external testers do not comply with the requirements laid down in Article 27 of Regulation (EU) 2022/2554, or with the requirements laid down in Article 7(1) of this Regulation or with additional requirements stemming from national security legislations in accordance with Union law, or where the financial entity does not comply with Article 7(2), first subparagraph, of this Regulation, or where the circumstances referred to in Article 7(2), second subparagraph, of this Regulation are not met.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_9-011"
+        },
+        {
+          "paragraph": "012",
+          "point": null,
+          "text": "12. Where the scope specification document is complete and ensures the performance of an appropriate and effective TLPT, the TLPT authority shall approve that document and inform the control team lead thereof.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_9-012"
+        }
+      ]
+    },
+    {
+      "number": "10",
+      "title": "Testing phase: threat intelligence",
+      "chapter": null,
+      "chapter-title": null,
+      "section": null,
+      "section-title": null,
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_10",
+      "units": [
+        {
+          "paragraph": "001",
+          "point": null,
+          "text": "1. Following the approval of the scope specification document by the TLPT authority, the threat intelligence provider shall analyse generic and sector-specific threat intelligence relevant for the financial entity. Where a generic threat landscape has been provided by the TLPT authority for the financial sector of a Member State, the threat intelligence provider may use that landscape as a baseline for the national threat landscape. The threat intelligence provider shall identify cyber threats and existing or potential vulnerabilities concerning the financial entity. Furthermore, the threat intelligence provider shall gather information on, and analyse concrete, actionable, and contextualised target and threat intelligence concerning the financial entity, including through consulting the control team and the test managers.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_10-001"
+        },
+        {
+          "paragraph": "002",
+          "point": null,
+          "text": "2. The threat intelligence provider shall present the relevant threats and targeted threat intelligence, and propose requisite scenarios to the control team, testers and test managers. The proposed scenarios shall differ with reference to the identified threat actors and associated tactics, techniques and procedures and shall target each critical or important function in the scope of the TLPT.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_10-002"
+        },
+        {
+          "paragraph": "003",
+          "point": null,
+          "text": "3. The control team lead shall select at least three scenarios to conduct the TLPT on the basis of all of the following elements:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_10-003"
+        },
+        {
+          "paragraph": "003",
+          "point": "a",
+          "text": "the recommendation by the threat intelligence provider and the threat-led nature of each scenario;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_10-003-a"
+        },
+        {
+          "paragraph": "003",
+          "point": "b",
+          "text": "the input provided by the test managers;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_10-003-b"
+        },
+        {
+          "paragraph": "003",
+          "point": "c",
+          "text": "the feasibility of the proposed scenarios for execution, based on the expert judgement of the testers;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_10-003-c"
+        },
+        {
+          "paragraph": "003",
+          "point": "d",
+          "text": "the size, complexity and overall risk profile of the financial entity and the nature, scale, and complexity of its services, activities, and operations.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_10-003-d"
+        },
+        {
+          "paragraph": "004",
+          "point": null,
+          "text": "4. No more than one of the selected scenarios may be non-threat-led and may be based on a forward-looking and potentially fictive threat with high predictive, anticipative, opportunistic, or prospective value given the anticipated developments of the threat landscape concerning the financial entity. For pooled TLPTs, without prejudice to the scenarios targeting directly the critical or important functions of the financial entities involved in the testing, at least one scenario shall include the ICT third-party services provider’s relevant underlying ICT systems, processes, and technologies supporting the critical or important functions of the financial entities in scope. Where the test is a joint TLPT involving an ICT intra-group service provider, without prejudice to the scenarios targeting directly the critical or important functions of the financial entities involved in the test, at least one scenario shall include the ICT intragroup services provider’s relevant underlying ICT systems, processes and technologies supporting the critical or important functions of the financial entities in scope.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_10-004"
+        },
+        {
+          "paragraph": "005",
+          "point": null,
+          "text": "5. The threat intelligence provider shall provide the targeted threat intelligence report to the control team, including the scenarios selected in accordance with paragraphs 3 and 4. The threat intelligence report shall contain the information set out in Annex III.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_10-005"
+        },
+        {
+          "paragraph": "006",
+          "point": null,
+          "text": "6. The control team shall submit the targeted threat intelligence report to the test manager for approval. Where the targeted threat intelligence report is complete and ensures the performance of an effective TLPT, the TLPT authority shall approve the targeted threat intelligence report and inform the control team lead thereof.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_10-006"
+        }
+      ]
+    },
+    {
+      "number": "11",
+      "title": "Testing phase: red team test",
+      "chapter": null,
+      "chapter-title": null,
+      "section": null,
+      "section-title": null,
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_11",
+      "units": [
+        {
+          "paragraph": "001",
+          "point": null,
+          "text": "1. Following approval of the targeted threat intelligence report by the TLPT authority, the testers shall prepare the red team test plan that shall contain the information set out in Annex IV. The testers shall use the scope specification document and the targeted threat intelligence report as a basis for producing the attack scenarios.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_11-001"
+        },
+        {
+          "paragraph": "002",
+          "point": null,
+          "text": "2. The testers shall consult the control team, the threat intelligence provider, and the test managers on the red team test plan, including the communication, procedural and project management arrangement, the preparation and use-cases for leg-up activation, and the reporting agreements to the control team and test managers.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_11-002"
+        },
+        {
+          "paragraph": "003",
+          "point": null,
+          "text": "3. Where the red team test plan is complete and ensures the performance of an effective TLPT, the control team and the TLPT authority shall approve the red team test plan and the TLPT shall inform the control team lead thereof.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_11-003"
+        },
+        {
+          "paragraph": "004",
+          "point": null,
+          "text": "4. Upon approval of the red team test plan in accordance with paragraph 3, the testers shall carry out the TLPT during the active red team testing phase.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_11-004"
+        },
+        {
+          "paragraph": "005",
+          "point": null,
+          "text": "5. The duration of the active red team testing phase shall be proportionate to the TLPT scope, to the scale, activity, complexity and number of the financial entities and ICT third-party or ICT intragroup service providers involved in the TLPT, and in any case shall last for at least 12 weeks. Attack scenarios may be executed in sequence or at the same time. The control team, the threat intelligence provider, the testers and the test managers shall agree on the end of the active red team testing phase.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_11-005"
+        },
+        {
+          "paragraph": "006",
+          "point": null,
+          "text": "6. Subject to ensuring that the red team test plan remains complete and allows for the performance of an effective TLPT, the control team lead and the test managers shall approve any changes to the red team test plan subsequent to its approval, including to the timeline, scope, target systems or flags.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_11-006"
+        },
+        {
+          "paragraph": "007",
+          "point": null,
+          "text": "7. During the entire active red team testing phase, testers shall report at least weekly to the control team and test managers on the progress made in the TLPT, and the threat intelligence provider shall remain available for consultation and additional threat intelligence when requested by the control team.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_11-007"
+        },
+        {
+          "paragraph": "008",
+          "point": null,
+          "text": "8. The control team shall timely provide leg-ups designed on the basis of the red team test plan. Leg-ups may be added or adapted upon approval by the control team and the test managers.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_11-008"
+        },
+        {
+          "paragraph": "009",
+          "point": null,
+          "text": "9. In the case of detection of the testing activities by any staff member of the financial entity or of its ICT third-party service providers or ICT intragroup service provider, where relevant, the control team, in consultation with the testers and without prejudice to paragraph 10, shall propose and submit measures allowing to continue the TLPT while ensuring its secrecy to the test managers for validation.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_11-009"
+        },
+        {
+          "paragraph": "010",
+          "point": null,
+          "text": "10. Under exceptional circumstances triggering risks of impact on data, damage to assets, and disruption to critical or important functions, services or operations of the financial entity itself, of its ICT third-party service providers or ICT intragroup services providers, or disruptions to its counterparts or to the financial sector, the control team lead may suspend the TLPT, or, as a last resort, where the continuation of the TLPT is not otherwise possible and subject to prior validation by the TLPT authority, continue the TLPT using a limited purple teaming exercise. The duration of the limited purple teaming exercise shall be counted for the purpose of the 12-week minimum duration of the active red team testing phase referred to in paragraph 5.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_11-010"
+        }
+      ]
+    },
+    {
+      "number": "12",
+      "title": "Closure phase",
+      "chapter": null,
+      "chapter-title": null,
+      "section": null,
+      "section-title": null,
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_12",
+      "units": [
+        {
+          "paragraph": "001",
+          "point": null,
+          "text": "1. Following the end of the active red team testing phase, the control team lead shall inform the blue team that a TLPT took place.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_12-001"
+        },
+        {
+          "paragraph": "002",
+          "point": null,
+          "text": "2. Within 4 weeks from the end of the active red team testing phase, the testers shall submit to the control team a red team test report containing the information set out in Annex V.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_12-002"
+        },
+        {
+          "paragraph": "003",
+          "point": null,
+          "text": "3. The control team shall provide the red team test report to the blue team and test managers without undue delay. At the request of the test managers, the report referred to in the first subparagraph shall not contain sensitive information.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_12-003"
+        },
+        {
+          "paragraph": "004",
+          "point": null,
+          "text": "4. Upon receipt of the red team test report, and no later than 10 weeks after the end of the active red team testing phase, the blue team shall submit to the control team a blue team test report containing the information set out in Annex VI. The control team shall provide the blue team test report to the testers and the test managers without undue delay. At the request of the test managers, the report referred to in the first subparagraph shall not contain sensitive information.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_12-004"
+        },
+        {
+          "paragraph": "005",
+          "point": null,
+          "text": "5. No later than 10 weeks after the end of the active red team testing phase, the blue team and the testers shall replay the offensive and defensive actions performed during the TLPT. The control team shall also conduct a purple teaming exercise on topics jointly identified by the blue team and the testers, based on vulnerabilities identified during the test and, where relevant, on issues that could not be tested during the active red team testing phase.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_12-005"
+        },
+        {
+          "paragraph": "006",
+          "point": null,
+          "text": "6. After completion of the replay and purple teaming exercises, the control team, the blue team, the testers, and threat intelligence providers shall provide feedback to each other on the TLPT process. The test managers may provide feedback.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_12-006"
+        },
+        {
+          "paragraph": "007",
+          "point": null,
+          "text": "7. Once the TLPT authority has notified the control team lead that it has assessed that the blue team test report and the red team test report contain the information set out in Annexes V and VI, the financial entity shall within 8 weeks submit the report summarising the relevant findings of the TLPT to the TLPT authority, as referred to in Article 26(6) of Regulation (EU) 2022/2554, containing the elements set out in Annex VII for approval. At the request of the TLPT authority, the report referred to in the first subparagraph shall not contain sensitive information.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_12-007"
+        }
+      ]
+    },
+    {
+      "number": "13",
+      "title": "Remediation plan",
+      "chapter": null,
+      "chapter-title": null,
+      "section": null,
+      "section-title": null,
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_13",
+      "units": [
+        {
+          "paragraph": "001",
+          "point": null,
+          "text": "1. Within 8 weeks from the notification referred to in Article 12(7) of this Regulation, the financial entity shall provide the remediation plans and the documentation referred to in Article 26(6) of Regulation (EU) 2022/2554 to the TLPT authority and, where different, to the financial entity’s competent authority.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_13-001"
+        },
+        {
+          "paragraph": "002",
+          "point": null,
+          "text": "2. The remediation plan referred in paragraph 1 shall include, for each finding occurred in the framework of the TLPT:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_13-002"
+        },
+        {
+          "paragraph": "002",
+          "point": "a",
+          "text": "a description of the identified shortcomings;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_13-002-a"
+        },
+        {
+          "paragraph": "002",
+          "point": "b",
+          "text": "a description of the proposed remediation measures and of their prioritisation and expected completion, including, where relevant, measures to improve the identification, protection, detection and response capabilities;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_13-002-b"
+        },
+        {
+          "paragraph": "002",
+          "point": "c",
+          "text": "a root cause analysis;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_13-002-c"
+        },
+        {
+          "paragraph": "002",
+          "point": "d",
+          "text": "the financial entity’s staff or functions responsible for the implementation of the proposed remediation measures or improvements;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_13-002-d"
+        },
+        {
+          "paragraph": "002",
+          "point": "e",
+          "text": "the risks associated to not implementing the measures referred to in point (b) and, where relevant, risks associated to the implementation of such measures.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_13-002-e"
+        }
+      ]
+    },
+    {
+      "number": "14",
+      "title": "Attestation",
+      "chapter": null,
+      "chapter-title": null,
+      "section": null,
+      "section-title": null,
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_14",
+      "units": [
+        {
+          "paragraph": "001",
+          "point": null,
+          "text": "1. The attestation referred to in Article 26(7) of Regulation (EU) 2022/2554 shall contain the information set out in Annex VIII.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_14-001"
+        },
+        {
+          "paragraph": "002",
+          "point": null,
+          "text": "2. Where several TLPT authorities have been involved in a TLPT, the lead TLPT authority shall provide the attestation referred to in Article 26(7) of Regulation (EU) 2022/2554 to the tested financial entities.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_14-002"
+        }
+      ]
+    },
+    {
+      "number": "15",
+      "title": "Use of internal testers",
+      "chapter": null,
+      "chapter-title": null,
+      "section": null,
+      "section-title": null,
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_15",
+      "units": [
+        {
+          "paragraph": "001",
+          "point": null,
+          "text": "1. Financial entities shall establish all of the following arrangements for the use of internal testers: The policy referred to in point (a) shall:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_15-001"
+        },
+        {
+          "paragraph": "001",
+          "point": "a",
+          "text": "the establishment and implementation of a policy for the management of internal testers in a TLPT;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_15-001-a"
+        },
+        {
+          "paragraph": "001",
+          "point": "b",
+          "text": "measures to ensure that the use of internal testers to perform a TLPT does not negatively impact the financial entity’s general defensive or resilience capabilities regarding ICT-related incidents or significantly impacts the availability of resources devoted to ICT-related tasks during a TLPT;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_15-001-b"
+        },
+        {
+          "paragraph": "001",
+          "point": "c",
+          "text": "measures to ensure that internal testers have sufficient resources and capabilities to perform a TLPT.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_15-001-c"
+        },
+        {
+          "paragraph": "001",
+          "point": "a-02",
+          "text": "contain criteria to assess suitability, competence, potential conflicts of interest of the internal testers and specify management responsibilities in the testing process;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_15-001-a"
+        },
+        {
+          "paragraph": "001",
+          "point": "b-02",
+          "text": "be documented and periodically reviewed;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_15-001-b"
+        },
+        {
+          "paragraph": "001",
+          "point": "c-02",
+          "text": "provide that the internal testing team includes a test lead, and at least two additional members;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_15-001-c"
+        },
+        {
+          "paragraph": "001",
+          "point": "d",
+          "text": "require that all members of the test team have been employed by the financial entity or by an ICT intra-group service provider for the preceding 12 months;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_15-001-d"
+        },
+        {
+          "paragraph": "001",
+          "point": "e",
+          "text": "include provisions on training on how to perform penetration testing and red team testing of the internal testers.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_15-001-e"
+        },
+        {
+          "paragraph": "002",
+          "point": null,
+          "text": "2. Where a TLPT authority approves the use of internal testers in accordance with Article 27(2), point (a), of Regulation (EU) 2022/2554, the TLPT authority shall consider the requirements laid down in Article 7(1) of this Regulation.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_15-002"
+        },
+        {
+          "paragraph": "003",
+          "point": null,
+          "text": "3. When using internal testers, the financial entity shall ensure that such use is mentioned in the following documents:",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_15-003"
+        },
+        {
+          "paragraph": "003",
+          "point": "a",
+          "text": "the test initiation information referred to in Article 9;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_15-003-a"
+        },
+        {
+          "paragraph": "003",
+          "point": "b",
+          "text": "the red team test report referred to in Article 12(2);",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_15-003-b"
+        },
+        {
+          "paragraph": "003",
+          "point": "c",
+          "text": "the report summarising the relevant findings of the TLPT referred to in Article 26(6) of Regulation (EU) 2022/2554.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_15-003-c"
+        },
+        {
+          "paragraph": "004",
+          "point": null,
+          "text": "4. Testers employed by an ICT intra-group service provider shall be considered as internal testers of the financial entity.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_15-004"
+        }
+      ]
+    },
+    {
+      "number": "16",
+      "title": "Cooperation and mutual recognition",
+      "chapter": null,
+      "chapter-title": null,
+      "section": null,
+      "section-title": null,
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_16",
+      "units": [
+        {
+          "paragraph": "001",
+          "point": null,
+          "text": "1. For the purposes of conducting a TLPT in relation to a financial entity providing services in more than one Member State, including through a branch, its TLPT authority shall: The TLPT authorities of the host Member States may, within 20 working days from the receipt of the information on a future conduct of a TLPT, either express their interest in following the TLPT as observers or assign a test manager to participate in the TLPT. The lead TLPT authority shall provide all TLPT authorities acting as observers in TLPT with the scope specification document, the test summary report, remediation plan and attestation. The lead TLPT authority shall coordinate all participating TLPT authorities throughout the test and adopt all the decisions necessary to carry out the TLPT appropriately and effectively. The lead TLPT authority may set a maximum number of participating TLPT authorities, where the efficient conduct of the TLPT might otherwise be compromised.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_16-001"
+        },
+        {
+          "paragraph": "001",
+          "point": "a",
+          "text": "determine which TLPT authorities in host Member States shall be involved, taking into account whether one or more critical or important functions are operated in, or shared across, host Member States;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_16-001-a"
+        },
+        {
+          "paragraph": "001",
+          "point": "b",
+          "text": "inform the TLPT authorities identified in accordance with point (a) of the decision to carry out a TLPT test on the financial entity;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_16-001-b"
+        },
+        {
+          "paragraph": "001",
+          "point": "c",
+          "text": "unless otherwise agreed by the TLPT authorities, the TLPT authority of the financial entity shall lead the TLPT.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_16-001-c"
+        },
+        {
+          "paragraph": "002",
+          "point": null,
+          "text": "2. Where a financial entity uses the same ICT intra-group service provider as financial entities established in other Member States, or belongs to a group and shares ICT systems with financial entities of the same group established in other Member States, the TLPT authority of the financial entity shall contact the TLPT authorities of the other financial entities using the same ICT intra-group service provider or sharing ICT systems as part of the group and assess with them the feasibility and suitability of conducting a joint TLPT in their respect. A joint TLPT shall be preferred to an individual TLPT where it may result in reduction of costs and resources for the financial entities and for the TLPT authorities, provided that the soundness and efficacy of the testing is not prejudiced.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_16-002"
+        },
+        {
+          "paragraph": "003",
+          "point": null,
+          "text": "3. For the purposes of conducting a joint TLPT: The lead TLPT authority shall coordinate all TLPT authorities involved in the joint TLPT and adopt all the decisions necessary to carry out the joint TLPT in a sound and effective way.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_16-003"
+        },
+        {
+          "paragraph": "003",
+          "point": "a",
+          "text": "the TLPT authorities of the financial entities shall agree on which financial entity shall be designated to conduct the TLPT, considering the group structure and the efficiency of the test;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_16-003-a"
+        },
+        {
+          "paragraph": "003",
+          "point": "b",
+          "text": "the TLPT authority of the financial entity designated in accordance with point (a) shall lead the TLPT, unless otherwise agreed by the TLPT authorities of the financial entities participating in the joint TLPT;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_16-003-b"
+        },
+        {
+          "paragraph": "003",
+          "point": "c",
+          "text": "the TLPT authorities of the financial entities other than the designated financial entity to lead the joint TLPT may either express their interest in following the TLPT as observers or assign a test manager for that TLPT.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_16-003-c"
+        },
+        {
+          "paragraph": "004",
+          "point": null,
+          "text": "4. Where a financial entity intends to conduct a pooled TLPT as referred to in Article 26(4) of Regulation (EU) 2022/2554 possibly involving financial entities established in other Member States, its TLPT authority shall contact the TLPT authorities of the other financial entities and assess with them the feasibility and suitability of conducting a pooled TLPT in their respect in accordance with Article 26(4) of Regulation (EU) 2022/2554.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_16-004"
+        },
+        {
+          "paragraph": "005",
+          "point": null,
+          "text": "5. For the purposes of conducting a pooled TLPT as referred to in Article 26(4) of Regulation (EU) 2022/2554: The lead TLPT authority shall coordinate all TLPT authorities involved in the pooled TLPT and adopt all the decisions necessary to carry out the pooled TLPT in a sound and effective way.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_16-005"
+        },
+        {
+          "paragraph": "005",
+          "point": "a",
+          "text": "the TLPT authorities of the financial entities shall agree on which financial entity shall be designated to conduct of the pooled TLPT, considering the ICT services provided by the ICT third-party service provider to the financial entities and the efficiency of the test;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_16-005-a"
+        },
+        {
+          "paragraph": "005",
+          "point": "b",
+          "text": "the TLPT authority of the financial entity designated in accordance with point (a) shall lead the TLPT, unless otherwise agreed by the TLPT authorities of the financial entities participating in the pooled TLPT;",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_16-005-b"
+        },
+        {
+          "paragraph": "005",
+          "point": "c",
+          "text": "the TLPT authorities of the financial entities other than the designated financial entity to lead the pooled TLPT may either express their interest in following the TLPT as observers or assign a test manager to that TLPT.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_16-005-c"
+        },
+        {
+          "paragraph": "006",
+          "point": null,
+          "text": "6. Where, in relation to a financial entity required to perform a TLPT, its TLPT authority differs from its competent authority as referred to in Article 46 of Regulation (EU) 2022/2554, those authorities shall share any relevant information in respect of all TLPT-related matters for the purposes of carrying out the TLPT or to carry out their duties in accordance with that Regulation.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_16-006"
+        }
+      ]
+    },
+    {
+      "number": "17",
+      "title": "Entry into force",
+      "chapter": null,
+      "chapter-title": null,
+      "section": null,
+      "section-title": null,
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_17",
+      "units": [
+        {
+          "paragraph": "001",
+          "point": null,
+          "text": "This Regulation shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union.",
+          "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng#art_17-001"
+        }
+      ]
+    }
+  ],
+  "supplemental-units": [
+    {
+      "id": "recitals",
+      "title": "Recitals",
+      "coverage": "All recitals in the official source; recorded as contextual material, not independently testable obligations.",
+      "disposition": "recital",
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng"
+    },
+    {
+      "id": "annexes",
+      "title": "Annexes, tables and prescribed templates",
+      "coverage": "All annex material in the official source; retained in its native legal format and linked rather than re-authored as OSCAL control prose.",
+      "disposition": "informative-material",
+      "source-anchor": "https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng"
+    }
+  ]
+}

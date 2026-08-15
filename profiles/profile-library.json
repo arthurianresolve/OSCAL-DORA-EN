@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "version": "1.0.0",
+  "contextSchema": "../rules/applicability-context.schema.json",
+  "profileMatrix": "profile-matrix.json",
+  "sourceRoots": ["src/eu", "src/catalogs", "generated/catalogs"],
+  "generatedProfiles": "profiles/generated",
+  "resolvedCatalogs": "profiles/resolved",
+  "decisionLedgers": "profiles/generated",
+  "materializationPolicy": {
+    "checkedInProfileCount": 3,
+    "matrixTemplateCount": 45,
+    "checkedInProfilePattern": "profiles/generated/<id>_profile.xml",
+    "checkedInResolvedPattern": "profiles/resolved/<id>.catalog.xml",
+    "matrixMaterializationCommand": "python tools/generate_profiles.py --all-matrix-profiles"
+  },
+  "supportedActors": [
+    "financial-entity",
+    "ict-third-party-service-provider",
+    "critical-ict-third-party-provider",
+    "competent-authority",
+    "lead-overseer",
+    "joint-examination-team",
+    "member-state",
+    "management-body",
+    "european-supervisory-authorities",
+    "tlpt-tester",
+    "tlpt-authority",
+    "tlpt-designated-financial-entity",
+    "european-commission"
+  ],
+  "supportedFinancialEntityTypes": [
+    "credit-institution",
+    "payment-institution",
+    "account-information-service-provider",
+    "electronic-money-institution",
+    "investment-firm",
+    "crypto-asset-service-provider",
+    "issuer-of-asset-referenced-tokens",
+    "central-securities-depository",
+    "central-counterparty",
+    "trading-venue",
+    "trade-repository",
+    "alternative-investment-fund-manager",
+    "management-company",
+    "data-reporting-service-provider",
+    "insurance-undertaking",
+    "reinsurance-undertaking",
+    "insurance-intermediary",
+    "reinsurance-intermediary",
+    "ancillary-insurance-intermediary",
+    "institution-for-occupational-retirement-provision",
+    "credit-rating-agency",
+    "administrator-of-critical-benchmarks",
+    "crowdfunding-service-provider",
+    "securitisation-repository"
+  ],
+  "independentDimensions": {
+    "framework": ["standard", "article-16"],
+    "enterpriseSize": ["microenterprise", "non-microenterprise"],
+    "groupLevel": ["entity", "sub-consolidated", "consolidated"],
+    "conditional": [
+      "payment-services",
+      "tlpt-designated",
+      "critical-ict-provider",
+      "article-45-participant",
+      "critical-or-important-functions"
+    ]
+  },
+  "exampleContexts": [
+    "contexts/full-scope-credit-institution.json",
+    "contexts/article-16-investment-firm.json",
+    "contexts/critical-provider.json"
+  ]
+}

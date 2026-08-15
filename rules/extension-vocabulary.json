@@ -1,0 +1,277 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "namespace": "https://arthurianresolve.github.io/OSCAL-DORA-EN/ns/dora",
+  "version": "1.0.0",
+  "terms": {
+    "legal-effect": {
+      "type": "token",
+      "cardinality": "one",
+      "values": [
+        "obligation",
+        "permission",
+        "condition",
+        "exemption",
+        "definition",
+        "recital",
+        "authority-duty",
+        "amendment",
+        "informative-material"
+      ]
+    },
+    "actor": {
+      "type": "token",
+      "cardinality": "one-or-more",
+      "values": [
+        "all",
+        "financial-entity",
+        "ict-third-party-service-provider",
+        "critical-ict-third-party-provider",
+        "competent-authority",
+        "lead-overseer",
+        "joint-examination-team",
+        "member-state",
+        "management-body",
+        "european-supervisory-authorities",
+        "tlpt-tester",
+        "tlpt-authority",
+        "tlpt-designated-financial-entity",
+        "european-commission"
+      ]
+    },
+    "instrument-id": {
+      "type": "string",
+      "cardinality": "one"
+    },
+    "instrument-kind": {
+      "type": "token",
+      "cardinality": "one",
+      "values": [
+        "regulation",
+        "directive",
+        "delegated-regulation",
+        "implementing-regulation",
+        "corrigendum",
+        "joint-guidelines",
+        "esa-decision",
+        "opinion",
+        "qa-collection",
+        "designation-list"
+      ]
+    },
+    "instrument-level": {
+      "type": "integer",
+      "cardinality": "one",
+      "minimum": 1,
+      "maximum": 3
+    },
+    "instrument-legal-effect": {
+      "type": "token",
+      "cardinality": "one",
+      "values": [
+        "binding-directly-applicable",
+        "binding-directive-requires-transposition",
+        "binding-on-addressees",
+        "binding-corrigendum",
+        "non-binding-guideline",
+        "non-binding-interpretive",
+        "non-binding-opinion",
+        "informative-publication"
+      ]
+    },
+    "normative-effect": {
+      "type": "string",
+      "cardinality": "one"
+    },
+    "article": {
+      "type": "string",
+      "cardinality": "one"
+    },
+    "paragraph": {
+      "type": "string",
+      "cardinality": "one"
+    },
+    "point": {
+      "type": "string",
+      "cardinality": "zero-or-one"
+    },
+    "source-unit-id": {
+      "type": "token",
+      "cardinality": "one"
+    },
+    "applicability-rule-id": {
+      "type": "token",
+      "cardinality": "zero-or-more",
+      "source": "rules/applicability-rules.json"
+    },
+    "effective-from": {
+      "type": "date",
+      "cardinality": "zero-or-one"
+    },
+    "application-from": {
+      "type": "date",
+      "cardinality": "zero-or-one"
+    },
+    "corpus-as-of": {
+      "type": "date",
+      "cardinality": "one"
+    },
+    "language": {
+      "type": "token",
+      "cardinality": "one"
+    },
+    "status": {
+      "type": "token",
+      "cardinality": "one",
+      "values": ["in-force", "final", "transposition-required", "current-dynamic-snapshot"]
+    },
+    "source-status": {
+      "type": "token",
+      "cardinality": "one",
+      "values": ["in-force", "final", "transposition-required", "current-dynamic-snapshot"]
+    },
+    "source-sha256": {
+      "type": "string",
+      "cardinality": "one",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "source-checksum-scope": {
+      "type": "token",
+      "cardinality": "one",
+      "values": ["normalized-extracted-source-units", "bounded-source-snapshot"]
+    },
+    "coverage-status": {
+      "type": "token",
+      "cardinality": "one",
+      "values": ["complete-operative-text", "bounded-curated-source", "bounded-dynamic-snapshot"]
+    },
+    "dynamic-source": {
+      "type": "boolean",
+      "cardinality": "zero-or-one"
+    },
+    "corrects": {
+      "type": "string",
+      "cardinality": "zero-or-one"
+    },
+    "release-readiness": {
+      "type": "token",
+      "cardinality": "one",
+      "values": ["ready", "blocked-pending-review"]
+    },
+    "pending-review-count": {
+      "type": "integer",
+      "cardinality": "one",
+      "minimum": 0
+    },
+    "review-decision": {
+      "type": "token",
+      "cardinality": "one",
+      "values": ["include", "exclude-as-non-control", "link-native-artifact"]
+    },
+    "review-status": {
+      "type": "token",
+      "cardinality": "one",
+      "values": ["accepted", "pending-review"]
+    },
+    "review-method": {
+      "type": "token",
+      "cardinality": "one"
+    },
+    "review-method-version": {
+      "type": "string",
+      "cardinality": "one"
+    },
+    "review-proposal-source": {
+      "type": "token",
+      "cardinality": "one",
+      "values": ["machine-proposed", "curated-source-seed"]
+    },
+    "proportionality": {
+      "type": "token",
+      "cardinality": "zero-or-one",
+      "values": ["fixed", "applies", "explicit-exemption"]
+    },
+    "deadline": {
+      "type": "string",
+      "cardinality": "zero-or-more"
+    },
+    "entity-type": {
+      "type": "token",
+      "cardinality": "zero-or-more",
+      "valuesFrom": "rules/applicability-context.schema.json#/$defs/financialEntityType",
+      "additionalValues": ["all-financial-entities"]
+    },
+    "group-level": {
+      "type": "token",
+      "cardinality": "zero-or-more",
+      "values": ["entity", "sub-consolidated", "consolidated"]
+    },
+    "member-state": {
+      "type": "string",
+      "cardinality": "zero-or-more"
+    },
+    "competent-authority": {
+      "type": "string",
+      "cardinality": "zero-or-more"
+    },
+    "external-artifact-id": {
+      "type": "string",
+      "cardinality": "zero-or-more"
+    },
+    "mapping-reviewer": {
+      "type": "string",
+      "cardinality": "zero-or-one"
+    },
+    "mapping-reviewed-at": {
+      "type": "date",
+      "cardinality": "zero-or-one"
+    },
+    "mapping-confidence": {
+      "type": "decimal",
+      "cardinality": "zero-or-one",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "residual-dora-gap": {
+      "type": "string",
+      "cardinality": "zero-or-one"
+    },
+    "residual-iso-gap": {
+      "type": "string",
+      "cardinality": "zero-or-one"
+    },
+    "mapping-direction": {
+      "type": "token",
+      "cardinality": "zero-or-one",
+      "values": ["dora-to-iso", "iso-to-dora"]
+    },
+    "mapping-authority": {
+      "type": "token",
+      "cardinality": "zero-or-one",
+      "values": ["authored-review", "derived-non-authoritative"]
+    },
+    "original-forward-relationship": {
+      "type": "token",
+      "cardinality": "zero-or-one",
+      "values": [
+        "equal-to",
+        "equivalent-to",
+        "subset-of",
+        "superset-of",
+        "intersects-with",
+        "no-relationship"
+      ]
+    },
+    "source-version": {
+      "type": "string",
+      "cardinality": "zero-or-one"
+    },
+    "target-version": {
+      "type": "string",
+      "cardinality": "zero-or-one"
+    },
+    "equality-justification": {
+      "type": "string",
+      "cardinality": "zero-or-one"
+    }
+  }
+}

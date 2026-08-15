@@ -1,0 +1,237 @@
+profile:
+  uuid: 80a7db04-2e57-55df-a3a0-12cd65d42d03
+  metadata:
+    title: DORA EU profile - critical ICT third-party service provider
+    last-modified: '2026-08-15T00:00:00Z'
+    version: 1.0.0
+    oscal-version: 1.2.3
+  imports:
+  - href: ../../src/eu/catalogs/dora-2022-2554-catalog.yaml
+    include-controls:
+    - with-ids:
+      - dora-2022-2554-art-005-par-002-pt-h
+      - dora-2022-2554-art-005-par-002-pt-i-02
+      - dora-2022-2554-art-005-par-002-pt-i-i
+      - dora-2022-2554-art-005-par-002-pt-i-ii
+      - dora-2022-2554-art-005-par-002-pt-ii
+      - dora-2022-2554-art-026-par-003
+      - dora-2022-2554-art-026-par-004
+      - dora-2022-2554-art-028-par-001-pt-b-ii
+      - dora-2022-2554-art-028-par-001-pt-ii
+      - dora-2022-2554-art-028-par-006
+      - dora-2022-2554-art-028-par-007-pt-a
+      - dora-2022-2554-art-028-par-007-pt-b
+      - dora-2022-2554-art-028-par-007-pt-c
+      - dora-2022-2554-art-028-par-010
+      - dora-2022-2554-art-029-par-001-pt-a
+      - dora-2022-2554-art-029-par-001-pt-b
+      - dora-2022-2554-art-029-par-002
+      - dora-2022-2554-art-030-par-001
+      - dora-2022-2554-art-030-par-002-pt-a
+      - dora-2022-2554-art-030-par-002-pt-d
+      - dora-2022-2554-art-030-par-002-pt-f
+      - dora-2022-2554-art-030-par-002-pt-g
+      - dora-2022-2554-art-030-par-002-pt-i
+      - dora-2022-2554-art-030-par-004
+      - dora-2022-2554-art-031-par-002-pt-a
+      - dora-2022-2554-art-031-par-002-pt-b
+      - dora-2022-2554-art-031-par-002-pt-b-i
+      - dora-2022-2554-art-031-par-002-pt-c
+      - dora-2022-2554-art-031-par-002-pt-d
+      - dora-2022-2554-art-031-par-002-pt-d-i
+      - dora-2022-2554-art-031-par-002-pt-i
+      - dora-2022-2554-art-031-par-002-pt-i-02
+      - dora-2022-2554-art-031-par-003
+      - dora-2022-2554-art-031-par-004
+      - dora-2022-2554-art-031-par-011
+      - dora-2022-2554-art-031-par-013
+      - dora-2022-2554-art-033-par-003-pt-a
+      - dora-2022-2554-art-035-par-001-pt-c
+      - dora-2022-2554-art-035-par-001-pt-d
+      - dora-2022-2554-art-035-par-001-pt-d-ii
+      - dora-2022-2554-art-035-par-001-pt-ii
+      - dora-2022-2554-art-035-par-005
+      - dora-2022-2554-art-035-par-006
+      - dora-2022-2554-art-035-par-008-pt-c
+      - dora-2022-2554-art-037-par-002-pt-e
+      - dora-2022-2554-art-037-par-004
+      - dora-2022-2554-art-038-par-002-pt-c
+      - dora-2022-2554-art-038-par-004
+      - dora-2022-2554-art-039-par-001
+      - dora-2022-2554-art-039-par-006
+      - dora-2022-2554-art-039-par-007
+      - dora-2022-2554-art-040-par-002-pt-b
+      - dora-2022-2554-art-042-par-001
+      - dora-2022-2554-art-042-par-008-pt-b
+      - dora-2022-2554-art-043-par-001
+      - dora-2022-2554-art-046-par-001
+      - dora-2022-2554-art-058-par-001-pt-a
+      - dora-2022-2554-art-058-par-001-pt-c
+  - href: ../../src/eu/catalogs/dora-2024-1502-catalog.yaml
+    include-controls:
+    - with-ids:
+      - dora-2024-1502-art-001-par-001-pt-b
+      - dora-2024-1502-art-002-par-004
+      - dora-2024-1502-art-002-par-005
+      - dora-2024-1502-art-002-par-005-pt-a
+      - dora-2024-1502-art-002-par-005-pt-b
+      - dora-2024-1502-art-003-par-002
+      - dora-2024-1502-art-003-par-002-pt-a
+      - dora-2024-1502-art-003-par-002-pt-b
+      - dora-2024-1502-art-003-par-002-pt-c
+      - dora-2024-1502-art-003-par-003
+      - dora-2024-1502-art-003-par-004
+      - dora-2024-1502-art-005-par-001-pt-a
+      - dora-2024-1502-art-005-par-001-pt-b
+      - dora-2024-1502-art-005-par-004
+      - dora-2024-1502-art-005-par-005
+  - href: ../../src/eu/catalogs/dora-2024-1505-catalog.yaml
+    include-controls:
+    - with-ids:
+      - dora-2024-1505-art-001-par-002-pt-a
+      - dora-2024-1505-art-001-par-002-pt-c
+      - dora-2024-1505-art-001-par-002-pt-c-ii
+      - dora-2024-1505-art-002-par-001
+      - dora-2024-1505-art-002-par-002
+      - dora-2024-1505-art-002-par-003
+      - dora-2024-1505-art-002-par-004
+      - dora-2024-1505-art-003-par-001
+      - dora-2024-1505-art-003-par-002
+      - dora-2024-1505-art-003-par-003
+      - dora-2024-1505-art-004-par-003
+      - dora-2024-1505-art-005-par-001
+      - dora-2024-1505-art-005-par-002
+      - dora-2024-1505-art-005-par-003
+      - dora-2024-1505-art-005-par-004
+      - dora-2024-1505-art-006-par-001
+      - dora-2024-1505-art-007-par-001
+  - href: ../../src/eu/catalogs/dora-2024-1773-catalog.yaml
+    include-controls:
+    - with-ids:
+      - dora-2024-1773-art-001-par-001
+      - dora-2024-1773-art-001-par-001-pt-a
+      - dora-2024-1773-art-001-par-001-pt-b
+      - dora-2024-1773-art-001-par-001-pt-d
+      - dora-2024-1773-art-001-par-001-pt-e
+      - dora-2024-1773-art-001-par-001-pt-f
+      - dora-2024-1773-art-001-par-001-pt-g
+      - dora-2024-1773-art-001-par-001-pt-h
+      - dora-2024-1773-art-001-par-001-pt-i
+      - dora-2024-1773-art-004-par-001-pt-a
+      - dora-2024-1773-art-005-par-002-pt-h
+      - dora-2024-1773-art-006-par-001-pt-e
+      - dora-2024-1773-art-006-par-003-pt-b
+      - dora-2024-1773-art-006-par-003-pt-c
+      - dora-2024-1773-art-006-par-003-pt-e
+      - dora-2024-1773-art-008-par-003-pt-a
+      - dora-2024-1773-art-009-par-002-pt-a
+      - dora-2024-1773-art-009-par-002-pt-b
+      - dora-2024-1773-art-009-par-002-pt-c
+  - href: ../../src/eu/catalogs/dora-2024-1774-catalog.yaml
+    include-controls:
+    - with-ids:
+      - dora-2024-1774-art-010-par-002-pt-c-i
+      - dora-2024-1774-art-010-par-002-pt-d-ii
+      - dora-2024-1774-art-010-par-002-pt-i
+      - dora-2024-1774-art-010-par-002-pt-i-02
+      - dora-2024-1774-art-010-par-002-pt-ii-02
+      - dora-2024-1774-art-011-par-002-pt-b-02
+      - dora-2024-1774-art-011-par-002-pt-d-02
+      - dora-2024-1774-art-011-par-002-pt-f-ii
+      - dora-2024-1774-art-011-par-002-pt-ii
+      - dora-2024-1774-art-011-par-002-pt-k
+      - dora-2024-1774-art-013-par-001-pt-ii-02
+      - dora-2024-1774-art-013-par-001-pt-m-ii
+      - dora-2024-1774-art-019-par-001-pt-b
+      - dora-2024-1774-art-025-par-002-pt-e
+      - dora-2024-1774-art-026-par-002-pt-b
+  - href: ../../src/eu/catalogs/dora-2024-2956-catalog.yaml
+    include-controls:
+    - with-ids:
+      - dora-2024-2956-art-003-par-006
+      - dora-2024-2956-art-005-par-001-pt-f
+      - dora-2024-2956-art-005-par-001-pt-g
+      - dora-2024-2956-art-005-par-001-pt-h
+      - dora-2024-2956-art-005-par-001-pt-j
+      - dora-2024-2956-art-005-par-001-pt-k
+      - dora-2024-2956-art-005-par-001-pt-n
+  - href: ../../src/eu/catalogs/dora-2025-1190-catalog.yaml
+    include-controls:
+    - with-ids:
+      - dora-2025-1190-art-002-par-001-pt-b-v
+      - dora-2025-1190-art-002-par-001-pt-v-02
+      - dora-2025-1190-art-007-par-001-pt-f-iv
+      - dora-2025-1190-art-011-par-009
+      - dora-2025-1190-art-011-par-010
+  - href: ../../src/eu/catalogs/dora-2025-295-catalog.yaml
+    include-controls:
+    - with-ids:
+      - dora-2025-295-art-001-par-001-pt-c
+      - dora-2025-295-art-001-par-001-pt-f
+      - dora-2025-295-art-001-par-001-pt-ii-04
+      - dora-2025-295-art-001-par-001-pt-j-ii
+      - dora-2025-295-art-001-par-001-pt-l
+      - dora-2025-295-art-001-par-001-pt-m
+      - dora-2025-295-art-001-par-002
+      - dora-2025-295-art-002-par-001
+      - dora-2025-295-art-003-par-001
+      - dora-2025-295-art-003-par-002
+      - dora-2025-295-art-003-par-002-pt-a
+      - dora-2025-295-art-003-par-002-pt-b
+      - dora-2025-295-art-004-par-001
+      - dora-2025-295-art-004-par-003
+      - dora-2025-295-art-005-par-001
+      - dora-2025-295-art-006-par-002-pt-d
+  - href: ../../src/eu/catalogs/dora-2025-420-catalog.yaml
+    include-controls:
+    - with-ids:
+      - dora-2025-420-art-001-par-001-pt-c
+      - dora-2025-420-art-001-par-001-pt-d
+      - dora-2025-420-art-001-par-001-pt-j
+      - dora-2025-420-art-002-par-001
+      - dora-2025-420-art-002-par-002
+      - dora-2025-420-art-002-par-002-pt-a
+      - dora-2025-420-art-002-par-002-pt-b
+      - dora-2025-420-art-002-par-002-pt-c
+      - dora-2025-420-art-003-par-002-pt-a
+      - dora-2025-420-art-003-par-002-pt-b
+      - dora-2025-420-art-003-par-003-pt-a
+      - dora-2025-420-art-003-par-003-pt-b
+      - dora-2025-420-art-003-par-003-pt-c
+      - dora-2025-420-art-003-par-003-pt-f
+      - dora-2025-420-art-003-par-003-pt-g
+      - dora-2025-420-art-003-par-003-pt-h
+  - href: ../../src/eu/catalogs/dora-2025-532-catalog.yaml
+    include-controls:
+    - with-ids:
+      - dora-2025-532-art-001-par-001-pt-a
+      - dora-2025-532-art-001-par-001-pt-d
+      - dora-2025-532-art-001-par-001-pt-i
+      - dora-2025-532-art-001-par-001-pt-j
+      - dora-2025-532-art-001-par-001-pt-k
+      - dora-2025-532-art-001-par-001-pt-l
+      - dora-2025-532-art-003-par-001
+      - dora-2025-532-art-003-par-001-pt-a
+      - dora-2025-532-art-003-par-001-pt-c
+      - dora-2025-532-art-003-par-001-pt-d
+      - dora-2025-532-art-003-par-001-pt-e
+      - dora-2025-532-art-003-par-001-pt-h
+      - dora-2025-532-art-003-par-002
+      - dora-2025-532-art-003-par-003
+      - dora-2025-532-art-004-par-001
+      - dora-2025-532-art-004-par-001-pt-a
+      - dora-2025-532-art-004-par-001-pt-b
+      - dora-2025-532-art-004-par-001-pt-c
+      - dora-2025-532-art-004-par-001-pt-g
+      - dora-2025-532-art-004-par-001-pt-h
+      - dora-2025-532-art-004-par-001-pt-i
+      - dora-2025-532-art-004-par-001-pt-k
+      - dora-2025-532-art-004-par-001-pt-l
+      - dora-2025-532-art-004-par-002
+      - dora-2025-532-art-005-par-001-pt-b
+      - dora-2025-532-art-005-par-003
+      - dora-2025-532-art-006-par-001-pt-a
+      - dora-2025-532-art-006-par-001-pt-b
+      - dora-2025-532-art-006-par-001-pt-c
+  merge:
+    as-is: true

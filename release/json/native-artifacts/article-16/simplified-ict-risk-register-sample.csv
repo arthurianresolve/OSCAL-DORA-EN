@@ -1,0 +1,2 @@
+artifact_id,entity_id,risk_ref,scenario,impact,treatment,sample,contains_real_data
+DORA-NATIVE-ART16-RISK-001,FICT-FE-016,RISK-EXAMPLE-016,Fictional backup restoration delay,medium,improve restoration evidence,true,false
